@@ -7101,3 +7101,237 @@ button, input, select, textarea {
   padding-top: 0;
   border-top: none;
 }
+
+/* ==========================================================================
+   SEQUENTIAL PROGRESSION LOCK UI (CB221 & ONB204)
+   ========================================================================== */
+.lock-roadmap-pill {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 9px 15px;
+  background: #FEF3C7;
+  border: 2px solid #18181B;
+  box-shadow: 3px 3px 0px #18181B;
+  font-size: 13px;
+  font-weight: 600;
+  color: #18181B;
+  line-height: 1.5;
+}
+
+.progression-lock-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  padding: 18px 22px;
+  margin-bottom: 22px;
+  border: 2.5px solid #18181B;
+  box-shadow: 4px 4px 0px #18181B;
+  background: #FFFBEB;
+}
+
+.progression-lock-banner.is-unlocked {
+  background: #F0FDF4;
+}
+
+.prog-lock-banner-main {
+  flex: 1;
+  min-width: 260px;
+}
+
+.prog-lock-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 3px 9px;
+  border: 1.5px solid #18181B;
+  background: #FFE55C;
+  color: #18181B;
+  margin-bottom: 8px;
+}
+
+.progression-lock-banner.is-unlocked .prog-lock-badge {
+  background: #BBF7D0;
+  color: #166534;
+}
+
+.prog-lock-title {
+  font-size: 16px;
+  font-weight: 900;
+  color: #18181B;
+  margin-bottom: 5px;
+  line-height: 1.35;
+}
+
+.prog-lock-sub {
+  font-size: 13px;
+  color: #3F3F46;
+  line-height: 1.55;
+  margin-bottom: 10px;
+}
+
+.prog-lock-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 420px;
+}
+
+.prog-lock-bar-track {
+  flex: 1;
+  height: 10px;
+  background: #E4E4E7;
+  border: 1.5px solid #18181B;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.prog-lock-bar-fill {
+  height: 100%;
+  background: #F59E0B;
+  transition: width 0.25s ease;
+}
+
+.progression-lock-banner.is-unlocked .prog-lock-bar-fill {
+  background: #16A34A;
+}
+
+.prog-lock-bar-label {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 800;
+  color: #18181B;
+  white-space: nowrap;
+}
+
+.prog-lock-cta {
+  flex-shrink: 0;
+}
+
+/* Locked Topic Cards */
+.topic-card.is-locked {
+  background: #F4F4F5;
+  border-color: #71717A;
+  box-shadow: 3px 3px 0px #A1A1AA;
+  opacity: 0.86;
+}
+
+.topic-card.is-locked:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #71717A;
+}
+
+.topic-card.is-locked .topic-num-badge {
+  background: #E4E4E7;
+  border-color: #71717A;
+  color: #52525B;
+}
+
+.topic-card.is-locked .topic-card-title {
+  color: #52525B;
+}
+
+.topic-card.is-locked .topic-questions-preview {
+  background: #ECECEE;
+  border-color: #D4D4D8;
+  color: #71717A;
+}
+
+.topic-progress-tag.locked {
+  border-color: #71717A;
+  background: #E4E4E7;
+  color: #3F3F46;
+}
+
+.locked-footer-reason {
+  color: #92400E;
+  font-size: 12.2px;
+  font-weight: 700;
+}
+
+/* Locked Sidebar Items & Quick Search */
+.vs-sb-lesson-btn.is-locked {
+  color: #71717A;
+  opacity: 0.78;
+}
+
+.vs-sb-lesson-btn.is-locked:hover {
+  background: #F4F4F5;
+  border-color: #A1A1AA;
+  color: #3F3F46;
+}
+
+.vs-sb-lesson-btn.is-locked .vs-sb-num {
+  background: #E4E4E7;
+  color: #71717A;
+}
+
+.vs-sb-card.is-locked-group .vs-sb-task-pill {
+  background: #E4E4E7;
+  color: #52525B;
+}
+
+.ej-search-result-btn.is-locked {
+  opacity: 0.72;
+  background: #F4F4F5;
+}
+
+.nb-back-btn.is-locked-btn {
+  background: #F4F4F5;
+  border-color: #71717A;
+  color: #52525B;
+}
+
+/* Lock Notice Modal */
+.lock-modal-panel {
+  max-width: 480px;
+}
+
+.lock-modal-header {
+  background: #FFFBEB;
+}
+
+.lock-modal-ico {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #18181B;
+  background: #FFE55C;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.lock-modal-desc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #27272A;
+  margin-bottom: 14px;
+}
+
+.lock-modal-progress-box {
+  background: #FAF9F6;
+  border: 1.5px solid #D4D4D8;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+}
+
+.lock-modal-progress-text {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #18181B;
+  margin-bottom: 8px;
+}
+
+.lock-modal-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}

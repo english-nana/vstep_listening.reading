@@ -122,6 +122,8 @@
       theoryQuiz: base.theoryQuiz || { answers: {}, submitted: false, score: 0 },
       questionTypePractice: base.questionTypePractice && typeof base.questionTypePractice === "object" ? base.questionTypePractice : {},
       listeningPractice: base.listeningPractice && typeof base.listeningPractice === "object" ? base.listeningPractice : {},
+      completedTestIds: base.completedTestIds && typeof base.completedTestIds === "object" ? base.completedTestIds : {},
+      completedListeningIds: base.completedListeningIds && typeof base.completedListeningIds === "object" ? base.completedListeningIds : {},
       passages: base.passages || {}, // partId -> { answers, submitted, score, total, submittedAt, highlightedSentences, textHighlights }
       fullTests: base.fullTests || {}, // testId -> { submitted, score, total, score10, bandCode, submittedAt, partScores }
       pageHighlights: base.pageHighlights && typeof base.pageHighlights === "object" ? base.pageHighlights : {},
@@ -192,6 +194,8 @@
     if (!stu.theoryQuiz) stu.theoryQuiz = { answers: {}, submitted: false, score: 0 };
     if (!stu.questionTypePractice || typeof stu.questionTypePractice !== "object") stu.questionTypePractice = {};
     if (!stu.listeningPractice || typeof stu.listeningPractice !== "object") stu.listeningPractice = {};
+    if (!stu.completedTestIds || typeof stu.completedTestIds !== "object") stu.completedTestIds = {};
+    if (!stu.completedListeningIds || typeof stu.completedListeningIds !== "object") stu.completedListeningIds = {};
     if (!stu.notifications) stu.notifications = [];
     return stu;
   }
@@ -370,6 +374,7 @@
     vocabSearchQuery: "",
     flashcardIndex: 0,
     flashcardFlipped: false,
+    lockModal: null, // { title, message, progressText, progressPct, ctaLabel, ctaType, ctaId }
     // Keyword / Paraphrase Hub (simple & clean)
     kwHubFilter: "all",       // "all" | "synonym" | "phrase" | "inference" | "saved"
     kwHubSearch: "",
@@ -600,6 +605,216 @@
     };
   }
 
+  // --------------------------------------------------------------------------
+  // SEQUENTIAL PROGRESSION LOCK ENGINE (CLASSES: CB221, ONB204)
+  // - Reading: Finish all 8 Question Types -> Unlock 8 Tests sequentially (Test 1 -> 2 -> ... -> 8)
+  // - Listening: Finish all 5 Question Types -> Unlock 3 Parts sequentially (Part 1 -> Part 2 -> Part 3)
+  // - Teacher / Admin & other classes always have full access
+  // --------------------------------------------------------------------------
+  const STRICT_PROGRESS_CLASSES = ["CB221", "ONB204"];
+
+  function isStrictProgressionActive() {
+    if (cloudState.isTeacher) return false;
+    if (!currentAccount) return false;
+    if (CLOUD && typeof CLOUD.isAdminEmail === "function" && CLOUD.isAdminEmail(currentAccount.email)) return false;
+    const cls = String(currentAccount.className || "").trim().toUpperCase();
+    return STRICT_PROGRESS_CLASSES.includes(cls);
+  }
+
+  function getActiveStudentClassLabel() {
+    const cls = String((currentAccount && currentAccount.className) || "").trim().toUpperCase();
+    return cls ? `Lớp ${cls}` : "Lớp của bạn";
+  }
+
+  function getReadingQTypesUnlockStats() {
+    let doneCount = 0;
+    let firstUndoneQt = null;
+    QUESTION_TYPES.forEach(qt => {
+      const done = getQuestionTypeProgress(qt).isDone;
+      if (done) doneCount++;
+      else if (!firstUndoneQt) firstUndoneQt = qt;
+    });
+    const totalCount = QUESTION_TYPES.length;
+    return {
+      doneCount,
+      totalCount,
+      allDone: totalCount > 0 && doneCount >= totalCount,
+      firstUndoneQt
+    };
+  }
+
+  function isReadingTestCompleted(test) {
+    if (!test) return false;
+    const stu = getActiveStudent();
+    if (stu.completedTestIds && stu.completedTestIds[test.id]) return true;
+    if (cloudState.submissionsByKey && cloudState.submissionsByKey[`${test.id}__full`]) return true;
+    return getTestProgressSummary(test).isFullDone;
+  }
+
+  function getReadingTestsUnlockStats() {
+    let doneCount = 0;
+    let firstUndoneTest = null;
+    TESTS.forEach(t => {
+      if (isReadingTestCompleted(t)) doneCount++;
+      else if (!firstUndoneTest) firstUndoneTest = t;
+    });
+    return { doneCount, totalCount: TESTS.length, firstUndoneTest };
+  }
+
+  function getReadingTestLockInfo(testOrId) {
+    const test = typeof testOrId === "string" ? TEST_BY_ID[testOrId] : testOrId;
+    if (!test || !isStrictProgressionActive()) {
+      return { locked: false, gate: "", reason: "", shortReason: "", ctaLabel: "", ctaType: "", ctaId: "" };
+    }
+    const idx = TESTS.findIndex(t => t.id === test.id);
+    if (idx < 0) {
+      return { locked: false, gate: "", reason: "", shortReason: "", ctaLabel: "", ctaType: "", ctaId: "" };
+    }
+
+    const qtStats = getReadingQTypesUnlockStats();
+    const clsLabel = getActiveStudentClassLabel();
+    if (!qtStats.allDone) {
+      const targetQt = qtStats.firstUndoneQt || QUESTION_TYPES[0];
+      const cleanName = targetQt ? String(targetQt.shortName || "").replace(/\s*\([^)]*\)/g, "").trim() : "";
+      return {
+        locked: true,
+        gate: "reading-qtypes",
+        title: `Đề Reading ${test.testNumber} đang tạm khoá`,
+        reason: `${clsLabel} cần hoàn thành hết bài tập của cả ${qtStats.totalCount} dạng câu hỏi Reading (${qtStats.doneCount}/${qtStats.totalCount}) trước khi mở khoá Bộ ${TESTS.length} Đề Thi.`,
+        shortReason: `Hoàn thành ${qtStats.totalCount} dạng câu hỏi (${qtStats.doneCount}/${qtStats.totalCount})`,
+        progressText: `Tiến độ 8 dạng câu hỏi: ${qtStats.doneCount}/${qtStats.totalCount} dạng đã hoàn thành`,
+        progressPct: qtStats.totalCount ? Math.round((qtStats.doneCount / qtStats.totalCount) * 100) : 0,
+        ctaLabel: targetQt ? `Làm tiếp Dạng ${targetQt.num}: ${cleanName} →` : "Vào học 8 Dạng Câu Hỏi →",
+        ctaType: targetQt ? "qtype" : "nav",
+        ctaId: targetQt ? targetQt.id : "question-types"
+      };
+    }
+
+    for (let i = 0; i < idx; i++) {
+      const prevTest = TESTS[i];
+      if (!isReadingTestCompleted(prevTest)) {
+        const testStats = getReadingTestsUnlockStats();
+        return {
+          locked: true,
+          gate: "reading-prev-test",
+          prevTest,
+          title: `Đề Reading ${test.testNumber} đang tạm khoá`,
+          reason: `${clsLabel} cần hoàn thành và nộp đủ 40/40 câu của Đề Reading ${prevTest.testNumber} trước khi mở khoá Đề Reading ${test.testNumber}.`,
+          shortReason: `Cần hoàn thành Đề ${prevTest.testNumber} trước`,
+          progressText: `Tiến độ luyện đề: ${testStats.doneCount}/${testStats.totalCount} đề đã hoàn thành`,
+          progressPct: testStats.totalCount ? Math.round((testStats.doneCount / testStats.totalCount) * 100) : 0,
+          ctaLabel: `Vào làm Đề Reading ${prevTest.testNumber} →`,
+          ctaType: "test",
+          ctaId: prevTest.id
+        };
+      }
+    }
+
+    return { locked: false, gate: "", reason: "", shortReason: "", ctaLabel: "", ctaType: "", ctaId: "" };
+  }
+
+  function isListeningUnitCompleted(unit) {
+    if (!unit) return false;
+    const stu = getActiveStudent();
+    if (stu.completedListeningIds && stu.completedListeningIds[unit.id]) return true;
+    return getListeningPartProgress(unit).isDone;
+  }
+
+  function getListeningQTypesUnlockStats() {
+    let doneCount = 0;
+    let firstUndoneLq = null;
+    LISTENING_QTYPES.forEach(lq => {
+      if (isListeningUnitCompleted(lq)) doneCount++;
+      else if (!firstUndoneLq) firstUndoneLq = lq;
+    });
+    const totalCount = LISTENING_QTYPES.length;
+    return {
+      doneCount,
+      totalCount,
+      allDone: totalCount > 0 && doneCount >= totalCount,
+      firstUndoneLq
+    };
+  }
+
+  function getListeningPartsUnlockStats() {
+    let doneCount = 0;
+    let firstUndonePart = null;
+    LISTENING_PARTS.forEach(lp => {
+      if (isListeningUnitCompleted(lp)) doneCount++;
+      else if (!firstUndonePart) firstUndonePart = lp;
+    });
+    return { doneCount, totalCount: LISTENING_PARTS.length, firstUndonePart };
+  }
+
+  function getListeningPartLockInfo(partOrId) {
+    const lp = typeof partOrId === "string" ? LS_PART_BY_ID[partOrId] : partOrId;
+    if (!lp || !isStrictProgressionActive()) {
+      return { locked: false, gate: "", reason: "", shortReason: "", ctaLabel: "", ctaType: "", ctaId: "" };
+    }
+    const idx = LISTENING_PARTS.findIndex(x => x.id === lp.id);
+    if (idx < 0) {
+      return { locked: false, gate: "", reason: "", shortReason: "", ctaLabel: "", ctaType: "", ctaId: "" };
+    }
+
+    const lsQtStats = getListeningQTypesUnlockStats();
+    const clsLabel = getActiveStudentClassLabel();
+    if (!lsQtStats.allDone) {
+      const targetLq = lsQtStats.firstUndoneLq || LISTENING_QTYPES[0];
+      return {
+        locked: true,
+        gate: "listening-qtypes",
+        title: `${lp.shortName} Listening đang tạm khoá`,
+        reason: `${clsLabel} cần hoàn thành hết bài tập của cả ${lsQtStats.totalCount} dạng câu hỏi Listening (${lsQtStats.doneCount}/${lsQtStats.totalCount}) trước khi mở khoá phần 3 Bài học theo Part.`,
+        shortReason: `Hoàn thành ${lsQtStats.totalCount} dạng câu hỏi (${lsQtStats.doneCount}/${lsQtStats.totalCount})`,
+        progressText: `Tiến độ 5 dạng câu hỏi Listening: ${lsQtStats.doneCount}/${lsQtStats.totalCount} dạng đã hoàn thành`,
+        progressPct: lsQtStats.totalCount ? Math.round((lsQtStats.doneCount / lsQtStats.totalCount) * 100) : 0,
+        ctaLabel: targetLq ? `Làm tiếp Dạng ${targetLq.num}: ${targetLq.shortName} →` : "Vào học 5 Dạng Câu Hỏi →",
+        ctaType: targetLq ? "ls-qtype" : "nav",
+        ctaId: targetLq ? targetLq.id : "listening-qtypes"
+      };
+    }
+
+    for (let i = 0; i < idx; i++) {
+      const prevLp = LISTENING_PARTS[i];
+      if (!isListeningUnitCompleted(prevLp)) {
+        const partStats = getListeningPartsUnlockStats();
+        return {
+          locked: true,
+          gate: "listening-prev-part",
+          prevPart: prevLp,
+          title: `${lp.shortName} Listening đang tạm khoá`,
+          reason: `${clsLabel} cần hoàn thành hết bài tập của ${prevLp.shortName} trước khi mở khoá ${lp.shortName}.`,
+          shortReason: `Cần hoàn thành ${prevLp.shortName} trước`,
+          progressText: `Tiến độ 3 Part Listening: ${partStats.doneCount}/${partStats.totalCount} Part đã hoàn thành`,
+          progressPct: partStats.totalCount ? Math.round((partStats.doneCount / partStats.totalCount) * 100) : 0,
+          ctaLabel: `Vào học ${prevLp.shortName} →`,
+          ctaType: "ls-part",
+          ctaId: prevLp.id
+        };
+      }
+    }
+
+    return { locked: false, gate: "", reason: "", shortReason: "", ctaLabel: "", ctaType: "", ctaId: "" };
+  }
+
+  function openLockModal(lockInfo) {
+    if (!lockInfo || !lockInfo.locked) return;
+    state.lockModal = {
+      title: lockInfo.title || "Nội dung đang tạm khoá",
+      message: lockInfo.reason || "Bạn cần hoàn thành bài học trước đó để mở khoá phần này.",
+      progressText: lockInfo.progressText || "",
+      progressPct: typeof lockInfo.progressPct === "number" ? lockInfo.progressPct : 0,
+      ctaLabel: lockInfo.ctaLabel || "",
+      ctaType: lockInfo.ctaType || "",
+      ctaId: lockInfo.ctaId || ""
+    };
+    state.mobileSidebarOpen = false;
+    state.notifOpen = false;
+    state.accountMenuOpen = false;
+    state.searchOpen = false;
+    renderApp();
+  }
+
   function getMasterKeywordList() {
     const list = [];
     const seen = new Set();
@@ -725,6 +940,7 @@
         submittedAt: nowIso,
         partScores
       };
+      stu.completedTestIds[test.id] = true;
       syncSubmissionToCloud({
         testId: test.id,
         testTitle: test.title,
@@ -846,6 +1062,7 @@
       submittedAt: nowIso,
       partScores
     };
+    stu.completedTestIds[test.id] = true;
 
     stu.notifications.unshift({
       id: "full_" + Date.now(),
@@ -1834,6 +2051,9 @@
     if (isListening) {
       const lsProg = getTotalListeningProgress();
       const lsPct = lsProg.totalEx ? Math.min(100, Math.round((lsProg.checkedEx / lsProg.totalEx) * 100)) : 0;
+      const strictOn = isStrictProgressionActive();
+      const lsQtStats = getListeningQTypesUnlockStats();
+      const lsPartsGroupLocked = strictOn && !lsQtStats.allDone;
       return `
         <div class="ej-sidebar-backdrop" id="ej-sidebar-backdrop"></div>
 
@@ -1895,10 +2115,10 @@
             </div>
 
             <!-- CARD 2: 3 LISTENING PARTS -->
-            <div class="vs-sb-card ${state.sbLsPartsCollapsed ? "collapsed" : ""}">
+            <div class="vs-sb-card ${state.sbLsPartsCollapsed ? "collapsed" : ""} ${lsPartsGroupLocked ? "is-locked-group" : ""}">
               <div class="vs-sb-card-head">
                 <button type="button" class="ej-sb-item vs-sb-head-btn ${state.view === "listening-home" ? "active" : ""}" data-sb-nav="listening-home">
-                  <span class="vs-sb-task-pill">PART</span>
+                  <span class="vs-sb-task-pill">${lsPartsGroupLocked ? "🔒" : "PART"}</span>
                   <span class="ej-sb-label">3 Bài học theo Part</span>
                 </button>
                 <button type="button" class="vs-sb-acc-toggle" id="btn-sb-ls-parts-acc" aria-expanded="${state.sbLsPartsCollapsed ? "false" : "true"}">
@@ -1908,17 +2128,19 @@
               <div class="vs-sb-card-list">
                 ${LISTENING_PARTS.map(lp => {
                   const p = getListeningPartProgress(lp);
-                  const isAct = state.view === "listening-home" && state.currentListeningPartId === lp.id;
+                  const lockInfo = getListeningPartLockInfo(lp);
+                  const isDone = isListeningUnitCompleted(lp);
+                  const isAct = !lockInfo.locked && state.view === "listening-home" && state.currentListeningPartId === lp.id;
                   return `
                     <button
                       type="button"
-                      class="vs-sb-lesson-btn ${p.isDone ? "submitted" : ""} ${isAct ? "active" : ""}"
+                      class="vs-sb-lesson-btn ${lockInfo.locked ? "is-locked" : ""} ${isDone ? "submitted" : ""} ${isAct ? "active" : ""}"
                       data-open-ls-part="${escapeHtml(lp.id)}"
-                      title="${escapeHtml(lp.name)}"
+                      title="${escapeHtml(lockInfo.locked ? lockInfo.reason : lp.name)}"
                     >
                       <span class="vs-sb-num">${escapeHtml(lp.num)}</span>
                       <span class="vs-sb-topic-text">${escapeHtml(lp.shortName)}</span>
-                      <span class="vs-sb-mini-prog">${p.checkedQ > 0 ? `${p.correctQ}/${p.totalQ}${p.isDone ? " ✓" : ""}` : `0/${p.totalEx}`}</span>
+                      <span class="vs-sb-mini-prog">${lockInfo.locked ? "🔒" : (p.checkedQ > 0 ? `${p.correctQ}/${p.totalQ}${isDone ? " ✓" : ""}` : `0/${p.totalEx}`)}</span>
                     </button>
                   `;
                 }).join("")}
@@ -2023,10 +2245,15 @@
           </div>
 
           <!-- CARD 2: 8 FULL TESTS -->
-          <div class="vs-sb-card ${state.sbTestsCollapsed ? "collapsed" : ""}">
+          ${(() => {
+            const strictOn = isStrictProgressionActive();
+            const qtStats = getReadingQTypesUnlockStats();
+            const testsGroupLocked = strictOn && !qtStats.allDone;
+            return `
+          <div class="vs-sb-card ${state.sbTestsCollapsed ? "collapsed" : ""} ${testsGroupLocked ? "is-locked-group" : ""}">
             <div class="vs-sb-card-head">
               <button type="button" class="ej-sb-item vs-sb-head-btn ${state.view === "home" || state.view === "practice" ? "active" : ""}" data-sb-nav="home">
-                <span class="vs-sb-task-pill">ĐỀ</span>
+                <span class="vs-sb-task-pill">${testsGroupLocked ? "🔒" : "ĐỀ"}</span>
                 <span class="ej-sb-label">8 Đề Thi Chuẩn</span>
               </button>
               <button type="button" class="vs-sb-acc-toggle" id="btn-sb-tests-acc" aria-expanded="${state.sbTestsCollapsed ? "false" : "true"}">
@@ -2036,23 +2263,26 @@
             <div class="vs-sb-card-list">
               ${TESTS.map(t => {
                 const prog = getTestProgressSummary(t);
-                const isAct = state.view === "practice" && state.currentTestId === t.id;
+                const lockInfo = getReadingTestLockInfo(t);
+                const isDone = isReadingTestCompleted(t);
+                const isAct = !lockInfo.locked && state.view === "practice" && state.currentTestId === t.id;
                 return `
                   <button
                     type="button"
-                    class="vs-sb-lesson-btn ${prog.isFullDone ? "submitted" : ""} ${isAct ? "active" : ""}"
+                    class="vs-sb-lesson-btn ${lockInfo.locked ? "is-locked" : ""} ${isDone ? "submitted" : ""} ${isAct ? "active" : ""}"
                     data-open-test="${escapeHtml(t.id)}"
                     data-open-part-num="1"
-                    title="${escapeHtml(t.title)}"
+                    title="${escapeHtml(lockInfo.locked ? lockInfo.reason : t.title)}"
                   >
                     <span class="vs-sb-num">${escapeHtml(t.testNumber)}</span>
                     <span class="vs-sb-topic-text">Đề Reading ${escapeHtml(t.testNumber)}</span>
-                    <span class="vs-sb-mini-prog">${prog.score10 !== null ? `${prog.score10.toFixed(1)}đ${prog.isFullDone ? " ✓" : ""}` : `${prog.submittedParts}/4`}</span>
+                    <span class="vs-sb-mini-prog">${lockInfo.locked ? "🔒" : (prog.score10 !== null ? `${prog.score10.toFixed(1)}đ${isDone ? " ✓" : ""}` : `${prog.submittedParts}/4`)}</span>
                   </button>
                 `;
               }).join("")}
             </div>
-          </div>
+          </div>`;
+          })()}
         </nav>
 
         <div class="vs-sb-footer">
@@ -2086,15 +2316,18 @@
       <div class="ej-search-dropdown" id="ej-search-dropdown">
         ${matches.length === 0
           ? `<div class="ej-search-empty">Không tìm thấy bài đọc khớp với “${escapeHtml(state.searchQuery)}”.</div>`
-          : matches.map(p => `
-              <button type="button" class="ej-search-result-btn" data-open-test="${escapeHtml(p.testId)}" data-open-part-num="${p.part}">
+          : matches.map(p => {
+              const lockInfo = getReadingTestLockInfo(p.testId);
+              return `
+              <button type="button" class="ej-search-result-btn ${lockInfo.locked ? "is-locked" : ""}" data-open-test="${escapeHtml(p.testId)}" data-open-part-num="${p.part}" title="${escapeHtml(lockInfo.locked ? lockInfo.reason : p.title)}">
                 <div>
-                  <div class="ej-search-res-title">${escapeHtml(p.title)}</div>
-                  <div class="ej-search-res-sub">${escapeHtml(p.titleVi || p.badge)}</div>
+                  <div class="ej-search-res-title">${lockInfo.locked ? "🔒 " : ""}${escapeHtml(p.title)}</div>
+                  <div class="ej-search-res-sub">${escapeHtml(lockInfo.locked ? lockInfo.shortReason : (p.titleVi || p.badge))}</div>
                 </div>
-                <span class="ej-search-res-tag">Đề ${escapeHtml(p.testNumber)} - P${p.part}</span>
+                <span class="ej-search-res-tag">${lockInfo.locked ? "🔒 " : ""}Đề ${escapeHtml(p.testNumber)} - P${p.part}</span>
               </button>
-            `).join("")}
+            `;
+            }).join("")}
       </div>
     `;
   }
@@ -2236,8 +2469,14 @@
   function renderSkillsHubView() {
     const donePassages = getCompletedPassagesCount();
     const totalPassages = ALL_PASSAGES.length || 32;
-    const doneQtCount = QUESTION_TYPES.filter(qt => getQuestionTypeProgress(qt).isDone).length;
+    const rdQtStats = getReadingQTypesUnlockStats();
+    const lsQtStats = getListeningQTypesUnlockStats();
+    const doneQtCount = rdQtStats.doneCount;
     const lsProg = getTotalListeningProgress();
+    const strictOn = isStrictProgressionActive();
+    const clsLabel = getActiveStudentClassLabel();
+    const listeningTargetNav = strictOn && !lsQtStats.allDone ? "listening-qtypes" : "listening-home";
+    const readingTargetNav = strictOn && !rdQtStats.allDone ? "question-types" : "home";
 
     return `
       <main class="home-container skills-hub-container">
@@ -2247,11 +2486,16 @@
           <p class="home-desc">
             Chọn kỹ năng bên dưới để mở danh sách bài học, dạng câu hỏi, ví dụ mẫu và bài tập thực hành chuẩn VSTEP.
           </p>
+          ${strictOn ? `
+            <div class="lock-roadmap-pill">
+              🔒 <strong>Lộ trình mở khoá ${escapeHtml(clsLabel)}:</strong> Hoàn thành hết bài tập các dạng câu hỏi trước để mở khoá phần luyện đề / luyện theo Part lần lượt theo thứ tự.
+            </div>
+          ` : ""}
         </div>
 
         <div class="skills-hub-grid">
           <!-- SKILL 1: LISTENING -->
-          <article class="skill-entry-card is-listening" data-sb-nav="listening-home" role="button" tabindex="0">
+          <article class="skill-entry-card is-listening" data-sb-nav="${listeningTargetNav}" role="button" tabindex="0">
             <div class="skill-card-top">
               <div class="skill-icon-box listening">
                 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -2282,7 +2526,7 @@
           </article>
 
           <!-- SKILL 2: READING -->
-          <article class="skill-entry-card is-reading" data-sb-nav="home" role="button" tabindex="0">
+          <article class="skill-entry-card is-reading" data-sb-nav="${readingTargetNav}" role="button" tabindex="0">
             <div class="skill-card-top">
               <div class="skill-icon-box reading">
                 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -2807,11 +3051,28 @@
           ${prevUnit
             ? `<button type="button" class="nb-back-btn" ${openAttr}="${escapeHtml(prevUnit.id)}">← ${escapeHtml(prevUnit.shortName)}</button>`
             : `<button type="button" class="nb-back-btn" data-sb-nav="${backNav}">← Về danh sách</button>`}
-          ${nextUnit
-            ? `<button type="button" class="submit-take-btn" ${openAttr}="${escapeHtml(nextUnit.id)}">Sang ${escapeHtml(nextUnit.shortName)} →</button>`
-            : isQtMode
-              ? `<button type="button" class="submit-take-btn" data-sb-nav="listening-home">Sang luyện theo 3 Part →</button>`
-              : `<button type="button" class="submit-take-btn" data-sb-nav="home">Chuyển sang học Reading →</button>`}
+          ${(() => {
+            if (nextUnit) {
+              const nextLock = !isQtMode ? getListeningPartLockInfo(nextUnit) : { locked: false };
+              if (nextLock.locked) {
+                return `<button type="button" class="nb-back-btn is-locked-btn" ${openAttr}="${escapeHtml(nextUnit.id)}" title="${escapeHtml(nextLock.reason)}">🔒 Sang ${escapeHtml(nextUnit.shortName)} (Hoàn thành ${escapeHtml(unit.shortName)} trước)</button>`;
+              }
+              return `<button type="button" class="submit-take-btn" ${openAttr}="${escapeHtml(nextUnit.id)}">Sang ${escapeHtml(nextUnit.shortName)} →</button>`;
+            }
+            if (isQtMode) {
+              const lsQtStats = getListeningQTypesUnlockStats();
+              if (isStrictProgressionActive() && !lsQtStats.allDone) {
+                if (lsQtStats.firstUndoneLq && lsQtStats.firstUndoneLq.id !== unit.id) {
+                  return `<button type="button" class="submit-take-btn" data-open-ls-qtype="${escapeHtml(lsQtStats.firstUndoneLq.id)}">Làm tiếp Dạng ${escapeHtml(lsQtStats.firstUndoneLq.num)}: ${escapeHtml(lsQtStats.firstUndoneLq.shortName)} →</button>`;
+                }
+                return `<button type="button" class="nb-back-btn is-locked-btn" data-sb-nav="listening-home">🔒 Hoàn thành đủ ${lsQtStats.totalCount}/${lsQtStats.totalCount} dạng (${lsQtStats.doneCount}/${lsQtStats.totalCount}) để mở 3 Part</button>`;
+              }
+              return `<button type="button" class="submit-take-btn" data-sb-nav="listening-home">Sang luyện theo 3 Part →</button>`;
+            }
+            const rdQtStats = getReadingQTypesUnlockStats();
+            const rdTarget = isStrictProgressionActive() && !rdQtStats.allDone ? "question-types" : "home";
+            return `<button type="button" class="submit-take-btn" data-sb-nav="${rdTarget}">Chuyển sang học Reading →</button>`;
+          })()}
         </div>
       </main>
     `;
@@ -2876,7 +3137,19 @@
 
   function renderListeningHomeView() {
     const activePart = state.currentListeningPartId ? LS_PART_BY_ID[state.currentListeningPartId] : null;
-    if (activePart) return renderListeningUnitDetailHtml(activePart, "part");
+    if (activePart && !getListeningPartLockInfo(activePart).locked) {
+      return renderListeningUnitDetailHtml(activePart, "part");
+    }
+    if (activePart && getListeningPartLockInfo(activePart).locked) {
+      state.currentListeningPartId = "";
+    }
+
+    const strictOn = isStrictProgressionActive();
+    const lsQtStats = getListeningQTypesUnlockStats();
+    const lsPartStats = getListeningPartsUnlockStats();
+    const clsLabel = getActiveStudentClassLabel();
+    const lsQtPct = lsQtStats.totalCount ? Math.round((lsQtStats.doneCount / lsQtStats.totalCount) * 100) : 0;
+    const lsPartPct = lsPartStats.totalCount ? Math.round((lsPartStats.doneCount / lsPartStats.totalCount) * 100) : 0;
 
     // OVERVIEW HUB: 3 LISTENING PARTS
     return `
@@ -2894,19 +3167,56 @@
           </button>
         </div>
 
+        ${strictOn ? `
+          <section class="progression-lock-banner ${lsQtStats.allDone ? "is-unlocked" : "is-locked"}">
+            <div class="prog-lock-banner-main">
+              <div class="prog-lock-badge">${lsQtStats.allDone ? "✓ ĐÃ MỞ KHOÁ 3 PART" : `🔒 LỘ TRÌNH ${escapeHtml(clsLabel).toUpperCase()}`}</div>
+              <h2 class="prog-lock-title">
+                ${lsQtStats.allDone
+                  ? `Đã hoàn thành ${lsQtStats.totalCount}/${lsQtStats.totalCount} dạng câu hỏi Listening — Luyện lần lượt Part 1 → Part 2 → Part 3`
+                  : `Hoàn thành hết bài tập của ${lsQtStats.totalCount} dạng câu hỏi Listening để mở khoá 3 Bài học theo Part`}
+              </h2>
+              <p class="prog-lock-sub">
+                ${lsQtStats.allDone
+                  ? `Bạn đã hoàn thành <strong>${lsPartStats.doneCount}/${lsPartStats.totalCount} Part</strong>. Hoàn thành hết bài tập của mỗi Part để mở khoá Part kế tiếp.`
+                  : `Tiến độ hiện tại: <strong>${lsQtStats.doneCount}/${lsQtStats.totalCount} dạng câu hỏi</strong> đã làm xong hết bài tập. Sau khi xong cả ${lsQtStats.totalCount} dạng, Part 1 sẽ mở khoá trước, tiếp theo là Part 2 và Part 3.`}
+              </p>
+              <div class="prog-lock-bar-wrap">
+                <div class="prog-lock-bar-track">
+                  <div class="prog-lock-bar-fill" style="width:${lsQtStats.allDone ? lsPartPct : lsQtPct}%;"></div>
+                </div>
+                <span class="prog-lock-bar-label">${lsQtStats.allDone ? `${lsPartStats.doneCount}/${lsPartStats.totalCount} Part` : `${lsQtStats.doneCount}/${lsQtStats.totalCount} dạng`}</span>
+              </div>
+            </div>
+            ${!lsQtStats.allDone && lsQtStats.firstUndoneLq ? `
+              <button type="button" class="submit-take-btn prog-lock-cta" data-open-ls-qtype="${escapeHtml(lsQtStats.firstUndoneLq.id)}">
+                Làm tiếp Dạng ${escapeHtml(lsQtStats.firstUndoneLq.num)}: ${escapeHtml(lsQtStats.firstUndoneLq.shortName)} →
+              </button>
+            ` : lsQtStats.allDone && lsPartStats.firstUndonePart ? `
+              <button type="button" class="submit-take-btn prog-lock-cta" data-open-ls-part="${escapeHtml(lsPartStats.firstUndonePart.id)}">
+                Vào học ${escapeHtml(lsPartStats.firstUndonePart.shortName)} →
+              </button>
+            ` : ""}
+          </section>
+        ` : ""}
+
         <div class="topics-grid">
           ${LISTENING_PARTS.map(lp => {
             const p = getListeningPartProgress(lp);
+            const isDone = isListeningUnitCompleted(lp);
+            const lockInfo = getListeningPartLockInfo(lp);
             return `
-              <article class="topic-card" data-open-ls-part="${escapeHtml(lp.id)}">
+              <article class="topic-card ${lockInfo.locked ? "is-locked" : ""}" data-open-ls-part="${escapeHtml(lp.id)}" title="${escapeHtml(lockInfo.locked ? lockInfo.reason : lp.name)}">
                 <div class="topic-card-top">
-                  <div class="topic-num-badge">${escapeHtml(lp.num)}</div>
-                  <span class="topic-progress-tag ${p.isDone ? "done" : p.checkedExCount > 0 ? "warn" : ""}">
-                    ${p.isDone
-                      ? `Đúng ${p.correctQ}/${p.totalQ} câu ✓`
-                      : p.checkedExCount > 0
-                        ? `Đã làm ${p.checkedExCount}/${p.totalEx} bài tập`
-                        : "3 Ví dụ · 4 Bài tập"}
+                  <div class="topic-num-badge">${lockInfo.locked ? "🔒" : escapeHtml(lp.num)}</div>
+                  <span class="topic-progress-tag ${lockInfo.locked ? "locked" : (isDone ? "done" : p.checkedExCount > 0 ? "warn" : "")}">
+                    ${lockInfo.locked
+                      ? "🔒 Đang khoá"
+                      : isDone
+                        ? `Đúng ${p.correctQ}/${p.totalQ} câu ✓`
+                        : p.checkedExCount > 0
+                          ? `Đã làm ${p.checkedExCount}/${p.totalEx} bài tập`
+                          : "3 Ví dụ · 4 Bài tập"}
                   </span>
                 </div>
 
@@ -2924,8 +3234,9 @@
                 ` : ""}
 
                 <div class="topic-card-footer">
-                  <span>${p.checkedQ > 0 ? `Kết quả: ${p.correctQ}/${p.totalQ} câu đúng` : `Lý thuyết + 3 Ví dụ + 4 Bài tập (${p.totalQ} câu)`}</span>
-                  <span>Vào học &amp; nghe →</span>
+                  ${lockInfo.locked
+                    ? `<span class="locked-footer-reason">🔒 ${escapeHtml(lockInfo.shortReason)}</span><span>Chưa mở khoá</span>`
+                    : `<span>${p.checkedQ > 0 ? `Kết quả: ${p.correctQ}/${p.totalQ} câu đúng` : `Lý thuyết + 3 Ví dụ + 4 Bài tập (${p.totalQ} câu)`}</span><span>Vào học &amp; nghe →</span>`}
                 </div>
               </article>
             `;
@@ -2939,6 +3250,13 @@
   // VIEW 1: HOME HUB (8 VSTEP READING FULL TESTS)
   // --------------------------------------------------------------------------
   function renderHomeView() {
+    const strictOn = isStrictProgressionActive();
+    const qtStats = getReadingQTypesUnlockStats();
+    const testStats = getReadingTestsUnlockStats();
+    const clsLabel = getActiveStudentClassLabel();
+    const qtPct = qtStats.totalCount ? Math.round((qtStats.doneCount / qtStats.totalCount) * 100) : 0;
+    const testPct = testStats.totalCount ? Math.round((testStats.doneCount / testStats.totalCount) * 100) : 0;
+
     return `
       <main class="home-container">
         <div class="home-header-block">
@@ -2951,19 +3269,56 @@
           </div>
         </div>
 
+        ${strictOn ? `
+          <section class="progression-lock-banner ${qtStats.allDone ? "is-unlocked" : "is-locked"}">
+            <div class="prog-lock-banner-main">
+              <div class="prog-lock-badge">${qtStats.allDone ? "✓ ĐÃ MỞ KHOÁ BỘ ĐỀ THI" : `🔒 LỘ TRÌNH ${escapeHtml(clsLabel).toUpperCase()}`}</div>
+              <h2 class="prog-lock-title">
+                ${qtStats.allDone
+                  ? `Đã hoàn thành ${qtStats.totalCount}/${qtStats.totalCount} dạng câu hỏi — Làm lần lượt từng đề từ Đề 1 → Đề ${TESTS.length}`
+                  : `Hoàn thành hết bài tập của ${qtStats.totalCount} dạng câu hỏi Reading để mở khoá Bộ ${TESTS.length} Đề Thi`}
+              </h2>
+              <p class="prog-lock-sub">
+                ${qtStats.allDone
+                  ? `Bạn đã hoàn thành <strong>${testStats.doneCount}/${testStats.totalCount} đề thi</strong>. Hoàn thành và nộp đủ 40/40 câu của mỗi đề để mở khoá đề tiếp theo.`
+                  : `Tiến độ hiện tại: <strong>${qtStats.doneCount}/${qtStats.totalCount} dạng câu hỏi</strong> đã hoàn thành bài tập. Sau khi xong cả ${qtStats.totalCount} dạng, Đề 01 sẽ mở khoá trước, xong Đề 01 mới mở Đề 02 và tiếp tục cho tới Đề 08.`}
+              </p>
+              <div class="prog-lock-bar-wrap">
+                <div class="prog-lock-bar-track">
+                  <div class="prog-lock-bar-fill" style="width:${qtStats.allDone ? testPct : qtPct}%;"></div>
+                </div>
+                <span class="prog-lock-bar-label">${qtStats.allDone ? `${testStats.doneCount}/${testStats.totalCount} đề` : `${qtStats.doneCount}/${qtStats.totalCount} dạng`}</span>
+              </div>
+            </div>
+            ${!qtStats.allDone && qtStats.firstUndoneQt ? `
+              <button type="button" class="submit-take-btn prog-lock-cta" data-open-qtype="${escapeHtml(qtStats.firstUndoneQt.id)}">
+                Làm tiếp Dạng ${escapeHtml(qtStats.firstUndoneQt.num)}: ${escapeHtml(String(qtStats.firstUndoneQt.shortName || "").replace(/\s*\([^)]*\)/g, "").trim())} →
+              </button>
+            ` : qtStats.allDone && testStats.firstUndoneTest ? `
+              <button type="button" class="submit-take-btn prog-lock-cta" data-open-test="${escapeHtml(testStats.firstUndoneTest.id)}" data-open-part-num="1">
+                Vào làm Đề Reading ${escapeHtml(testStats.firstUndoneTest.testNumber)} →
+              </button>
+            ` : ""}
+          </section>
+        ` : ""}
+
         <div class="topics-grid">
           ${TESTS.map(test => {
             const prog = getTestProgressSummary(test);
+            const isDone = isReadingTestCompleted(test);
+            const lockInfo = getReadingTestLockInfo(test);
             return `
-              <article class="topic-card" data-open-test="${escapeHtml(test.id)}" data-open-part-num="1">
+              <article class="topic-card ${lockInfo.locked ? "is-locked" : ""}" data-open-test="${escapeHtml(test.id)}" data-open-part-num="1" title="${escapeHtml(lockInfo.locked ? lockInfo.reason : test.title)}">
                 <div class="topic-card-top">
-                  <div class="topic-num-badge">${escapeHtml(test.testNumber)}</div>
-                  <span class="topic-progress-tag ${prog.isFullDone ? "done" : prog.submittedParts > 0 ? "warn" : ""}">
-                    ${prog.isFullDone
-                      ? `${prog.score10.toFixed(1)}/10 - ${prog.band.code} ✓`
-                      : prog.submittedParts > 0
-                        ? `Đã làm ${prog.submittedParts}/4 Part`
-                        : "40 câu - 60 phút"}
+                  <div class="topic-num-badge">${lockInfo.locked ? "🔒" : escapeHtml(test.testNumber)}</div>
+                  <span class="topic-progress-tag ${lockInfo.locked ? "locked" : (isDone ? "done" : prog.submittedParts > 0 ? "warn" : "")}">
+                    ${lockInfo.locked
+                      ? "🔒 Đang khoá"
+                      : isDone
+                        ? `${prog.score10 !== null ? `${prog.score10.toFixed(1)}/10 - ${prog.band.code}` : "Đã hoàn thành"} ✓`
+                        : prog.submittedParts > 0
+                          ? `Đã làm ${prog.submittedParts}/4 Part`
+                          : "40 câu - 60 phút"}
                   </span>
                 </div>
 
@@ -2979,8 +3334,9 @@
                 </ul>
 
                 <div class="topic-card-footer">
-                  <span>${prog.answered > 0 ? `Đã chọn ${prog.answered}/40 câu` : ""}</span>
-                  <span>${prog.isFullDone ? "Xem lại bài làm →" : "Vào làm đề →"}</span>
+                  ${lockInfo.locked
+                    ? `<span class="locked-footer-reason">🔒 ${escapeHtml(lockInfo.shortReason)}</span><span>Chưa mở khoá</span>`
+                    : `<span>${prog.answered > 0 ? `Đã chọn ${prog.answered}/40 câu` : ""}</span><span>${isDone ? "Xem lại bài làm →" : "Vào làm đề →"}</span>`}
                 </div>
               </article>
             `;
@@ -3374,7 +3730,16 @@
             : `<button type="button" class="nb-back-btn" id="btn-back-qtypes-hub-bottom">← Về danh sách 8 dạng</button>`}
           ${nextQt
             ? `<button type="button" class="submit-take-btn" data-open-qtype="${escapeHtml(nextQt.id)}">Sang Dạng ${escapeHtml(nextQt.num)}: ${escapeHtml(nextQt.shortName)} →</button>`
-            : `<button type="button" class="submit-take-btn" data-sb-nav="home">Chuyển sang làm Bộ 8 Đề VSTEP →</button>`}
+            : (() => {
+                const qtStats = getReadingQTypesUnlockStats();
+                if (isStrictProgressionActive() && !qtStats.allDone) {
+                  if (qtStats.firstUndoneQt && qtStats.firstUndoneQt.id !== activeQt.id) {
+                    return `<button type="button" class="submit-take-btn" data-open-qtype="${escapeHtml(qtStats.firstUndoneQt.id)}">Làm tiếp Dạng ${escapeHtml(qtStats.firstUndoneQt.num)}: ${escapeHtml(qtStats.firstUndoneQt.shortName)} →</button>`;
+                  }
+                  return `<button type="button" class="nb-back-btn is-locked-btn" data-sb-nav="home">🔒 Hoàn thành đủ ${qtStats.totalCount}/${qtStats.totalCount} dạng (${qtStats.doneCount}/${qtStats.totalCount}) để mở 8 Đề</button>`;
+                }
+                return `<button type="button" class="submit-take-btn" data-sb-nav="home">Chuyển sang làm Bộ 8 Đề VSTEP →</button>`;
+              })()}
         </div>
       </main>
     `;
@@ -3572,7 +3937,10 @@
   function renderPracticeView() {
     const test = getCurrentTest();
     const p = getCurrentPassage();
-    if (!test || !p) return renderHomeView();
+    if (!test || !p || getReadingTestLockInfo(test).locked) {
+      state.view = "home";
+      return renderHomeView();
+    }
     const pState = ensurePassageState(p.id);
     const testProg = getTestProgressSummary(test);
 
@@ -4268,6 +4636,40 @@
       `;
     }
 
+    if (state.lockModal) {
+      const lm = state.lockModal;
+      html += `
+        <div class="modal-backdrop" id="lock-modal-backdrop">
+          <div class="modal-panel lock-modal-panel" onclick="event.stopPropagation()">
+            <div class="modal-header lock-modal-header">
+              <div style="display:flex;align-items:center;gap:10px;">
+                <span class="lock-modal-ico">🔒</span>
+                <h2 style="font-size:16.5px;font-weight:900;color:#18181B;">${escapeHtml(lm.title)}</h2>
+              </div>
+              <button type="button" class="close-modal-btn" id="btn-close-lock-modal">✕</button>
+            </div>
+            <div class="modal-body">
+              <p class="lock-modal-desc">${escapeHtml(lm.message)}</p>
+              ${lm.progressText ? `
+                <div class="lock-modal-progress-box">
+                  <div class="lock-modal-progress-text">${escapeHtml(lm.progressText)}</div>
+                  <div class="prog-lock-bar-track">
+                    <div class="prog-lock-bar-fill" style="width:${Math.max(0, Math.min(100, lm.progressPct || 0))}%;"></div>
+                  </div>
+                </div>
+              ` : ""}
+              <div class="lock-modal-actions">
+                <button type="button" class="nb-back-btn" id="btn-cancel-lock-modal">Để sau</button>
+                ${lm.ctaLabel ? `
+                  <button type="button" class="submit-take-btn" id="btn-lock-modal-cta">${escapeHtml(lm.ctaLabel)}</button>
+                ` : ""}
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
     return html;
   }
 
@@ -4277,6 +4679,11 @@
   function openTestPart(testId, partNum, focusEvidenceSentenceId) {
     const targetTest = TEST_BY_ID[testId] || TESTS[0];
     if (!targetTest) return;
+    const lockInfo = getReadingTestLockInfo(targetTest);
+    if (lockInfo.locked) {
+      openLockModal(lockInfo);
+      return;
+    }
     if (state.view !== "practice") state.prevDashboardView = state.view;
     state.currentTestId = targetTest.id;
     state.currentPartNum = Number(partNum) || 1;
@@ -4551,6 +4958,14 @@
       currentAccount.className = chosenClass;
       cloudState.needsProfileSetup = false;
       if (closeModalOnDone) state.profileModalOpen = false;
+      if (state.view === "practice" && getReadingTestLockInfo(state.currentTestId).locked) {
+        stopExamTimer();
+        state.view = "home";
+      }
+      if (state.view === "listening-home" && state.currentListeningPartId && getListeningPartLockInfo(state.currentListeningPartId).locked) {
+        stopAllListeningAudio();
+        state.currentListeningPartId = "";
+      }
       store.profile.name = cleanName;
       persist();
       renderApp();
@@ -4610,6 +5025,11 @@
         e.stopPropagation();
         const partId = btn.getAttribute("data-open-ls-part") || "";
         if (!LS_PART_BY_ID[partId]) return;
+        const lockInfo = getListeningPartLockInfo(partId);
+        if (lockInfo.locked) {
+          openLockModal(lockInfo);
+          return;
+        }
         stopAllListeningAudio();
         state.view = "listening-home";
         state.currentListeningPartId = partId;
@@ -4865,6 +5285,28 @@
           const exId = btn.getAttribute("data-ls-check-ex");
           lsRec.checkedEx[exId] = true;
           state.lsTranscriptOpen[exId] = true;
+          const unitProg = getListeningPartProgress(activePart);
+          if (unitProg.isDone) {
+            lsRec.submitted = true;
+            stu.completedListeningIds[activePart.id] = true;
+            const isLsQt = Boolean(LS_QT_BY_ID[activePart.id]);
+            const score10 = computeVstepScore10(unitProg.correctQ, unitProg.totalQ || 1);
+            const band = getVstepBand(score10);
+            syncSubmissionToCloud({
+              testId: isLsQt ? `ls-qtype-${activePart.id}` : `ls-part-${activePart.id}`,
+              testTitle: isLsQt
+                ? `Listening Dạng ${activePart.num}: ${activePart.shortName}`
+                : `Listening ${activePart.shortName}`,
+              partId: "ls-practice",
+              partTitle: `${unitProg.totalEx} Bài tập Listening`,
+              score: unitProg.correctQ,
+              total: unitProg.totalQ,
+              score10,
+              vstepBand: band.code,
+              answers: { ...lsRec.answers },
+              partScores: { practice: { score: unitProg.correctQ, total: unitProg.totalQ } }
+            });
+          }
           persist();
           renderApp();
         };
@@ -5111,6 +5553,7 @@
         stopExamTimer();
         state.accountMenuOpen = false;
         state.notifOpen = false;
+        state.lockModal = null;
         const client = CLOUD ? CLOUD.getClient() : null;
         if (client && !state.localPreviewMode) {
           try { await client.auth.signOut(); } catch (e) {}
@@ -5380,6 +5823,50 @@
       const el = document.getElementById(id);
       if (el) el.onclick = () => { state.profileModalOpen = false; renderApp(); };
     });
+    ["lock-modal-backdrop", "btn-close-lock-modal", "btn-cancel-lock-modal"].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.onclick = () => { state.lockModal = null; renderApp(); };
+    });
+    const btnLockCta = document.getElementById("btn-lock-modal-cta");
+    if (btnLockCta && state.lockModal) {
+      btnLockCta.onclick = () => {
+        const lm = state.lockModal;
+        state.lockModal = null;
+        if (lm.ctaType === "qtype" && QT_BY_ID[lm.ctaId]) {
+          stopAllListeningAudio();
+          state.view = "question-types";
+          state.prevDashboardView = "question-types";
+          state.currentQuestionTypeId = lm.ctaId;
+          renderApp(true);
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        } else if (lm.ctaType === "test" && TEST_BY_ID[lm.ctaId]) {
+          openTestPart(lm.ctaId, 1);
+        } else if (lm.ctaType === "ls-qtype" && LS_QT_BY_ID[lm.ctaId]) {
+          stopAllListeningAudio();
+          state.view = "listening-qtypes";
+          state.currentListeningQtId = lm.ctaId;
+          renderApp(true);
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        } else if (lm.ctaType === "ls-part" && LS_PART_BY_ID[lm.ctaId]) {
+          stopAllListeningAudio();
+          state.view = "listening-home";
+          state.currentListeningPartId = lm.ctaId;
+          renderApp(true);
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        } else if (lm.ctaType === "nav" && lm.ctaId) {
+          stopAllListeningAudio();
+          state.view = lm.ctaId;
+          state.prevDashboardView = lm.ctaId;
+          if (lm.ctaId === "question-types") state.currentQuestionTypeId = "";
+          if (lm.ctaId === "listening-qtypes") state.currentListeningQtId = "";
+          if (lm.ctaId === "listening-home") state.currentListeningPartId = "";
+          renderApp(true);
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        } else {
+          renderApp();
+        }
+      };
+    }
     document.querySelectorAll("[data-vocab-tab]").forEach(btn => {
       btn.onclick = () => { state.vocabModalTab = btn.getAttribute("data-vocab-tab"); state.flashcardFlipped = false; renderApp(); };
     });
@@ -5440,12 +5927,13 @@
   document.addEventListener("keydown", e => {
     if (e.key === "Escape") {
       if (hlMenuEl) closeHighlightContextMenu();
-      if (state.notifOpen || state.accountMenuOpen || state.vocabModalOpen || state.profileModalOpen || state.searchOpen) {
+      if (state.notifOpen || state.accountMenuOpen || state.vocabModalOpen || state.profileModalOpen || state.searchOpen || state.lockModal) {
         state.notifOpen = false;
         state.accountMenuOpen = false;
         state.vocabModalOpen = false;
         state.profileModalOpen = false;
         state.searchOpen = false;
+        state.lockModal = null;
         renderApp();
       }
     }
@@ -5549,16 +6037,34 @@
       // Hydrate cloud submissions into local store if local doesn't have them yet
       const stu = getActiveStudent();
       Object.values(subsMap).forEach(row => {
-        if (row.part_id === "full" && !stu.fullTests[row.test_id]) {
-          stu.fullTests[row.test_id] = {
-            submitted: true,
-            score: row.score || 0,
-            total: row.total || 40,
-            score10: Number(row.score_10 || 0),
-            bandCode: row.vstep_band || "",
-            submittedAt: row.submitted_at || row.updated_at || "",
-            partScores: row.part_scores_json || {}
-          };
+        if (row.part_id === "full") {
+          stu.completedTestIds[row.test_id] = true;
+          if (!stu.fullTests[row.test_id]) {
+            stu.fullTests[row.test_id] = {
+              submitted: true,
+              score: row.score || 0,
+              total: row.total || 40,
+              score10: Number(row.score_10 || 0),
+              bandCode: row.vstep_band || "",
+              submittedAt: row.submitted_at || row.updated_at || "",
+              partScores: row.part_scores_json || {}
+            };
+          }
+        } else if (row.part_id === "ls-practice" && (String(row.test_id || "").startsWith("ls-qtype-") || String(row.test_id || "").startsWith("ls-part-"))) {
+          const lsId = String(row.test_id).replace(/^ls-(?:qtype|part)-/, "");
+          const lsUnit = LS_QT_BY_ID[lsId] || LS_PART_BY_ID[lsId];
+          if (lsUnit) {
+            stu.completedListeningIds[lsId] = true;
+            if (!stu.listeningPractice[lsId] || !stu.listeningPractice[lsId].submitted) {
+              const checkedMap = {};
+              (lsUnit.exercises || []).forEach(ex => { checkedMap[ex.id] = true; });
+              stu.listeningPractice[lsId] = {
+                answers: row.answers_json || {},
+                checkedEx: checkedMap,
+                submitted: true
+              };
+            }
+          }
         } else if (row.part_id === "practice-4" && String(row.test_id || "").startsWith("qtype-")) {
           const qtId = String(row.test_id).replace(/^qtype-/, "");
           const qtObj = QT_BY_ID[qtId];
