@@ -421,6 +421,109 @@ button, input, select, textarea {
   border-bottom-color: #18181B;
 }
 
+.vs-sb-section-header.is-static {
+  cursor: default;
+}
+
+.vs-sb-section-header.is-static:hover {
+  color: #71717A;
+  border-bottom-color: #E4E4E7;
+}
+
+/* Skills Hub Sidebar Skill Switcher Cards */
+.vs-sb-hub-skills {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.vs-sb-hub-skill-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 11px;
+  background: #FFFFFF;
+  color: #18181B;
+  border: 1.5px solid #18181B;
+  border-radius: 2px;
+  box-shadow: 3px 3px 0px #18181B;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.12s ease, color 0.12s ease, transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.vs-sb-hub-skill-btn:hover {
+  background: #18181B;
+  color: #FFFFFF;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #D4D4D8;
+}
+
+.vs-sb-hub-skill-badge {
+  width: 26px;
+  height: 26px;
+  border-radius: 2px;
+  background: #18181B;
+  color: #FFFFFF;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.vs-sb-hub-skill-btn:hover .vs-sb-hub-skill-badge {
+  background: #FFFFFF;
+  color: #18181B;
+}
+
+.vs-sb-hub-skill-meta {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.vs-sb-hub-skill-name {
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vs-sb-hub-skill-sub {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  color: #71717A;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vs-sb-hub-skill-btn:hover .vs-sb-hub-skill-sub {
+  color: #D4D4D8;
+}
+
+.vs-sb-hub-skill-arrow {
+  color: #71717A;
+  flex-shrink: 0;
+  transition: transform 0.12s ease, color 0.12s ease;
+}
+
+.vs-sb-hub-skill-btn:hover .vs-sb-hub-skill-arrow {
+  color: #FFFFFF;
+  transform: translateX(2px);
+}
+
 .vs-sb-lesson-list {
   display: flex;
   flex-direction: column;
@@ -608,8 +711,17 @@ button, input, select, textarea {
 .app-layout.sidebar-collapsed .vs-sb-skill-title,
 .app-layout.sidebar-collapsed .vs-sb-skill-toggle,
 .app-layout.sidebar-collapsed .vs-sb-skill-body,
+.app-layout.sidebar-collapsed .vs-sb-section-header,
+.app-layout.sidebar-collapsed .vs-sb-hub-skill-meta,
+.app-layout.sidebar-collapsed .vs-sb-hub-skill-arrow,
 .app-layout.sidebar-collapsed .vs-sb-progress-card {
   display: none;
+}
+
+.app-layout.sidebar-collapsed .vs-sb-hub-skill-btn {
+  justify-content: center;
+  padding: 7px;
+  box-shadow: 2px 2px 0px #18181B;
 }
 
 .app-layout.sidebar-collapsed .ej-sidebar-header {
@@ -6712,13 +6824,9 @@ button, input, select, textarea {
    2-SKILL LANDING HUB (LISTENING & READING) + LISTENING PLACEHOLDER
    ========================================================================== */
 
-.app-layout.skills-hub-mode .ej-main-shell {
-  width: 100%;
-}
-
 .skills-hub-container {
-  max-width: 1040px;
-  padding-top: 40px;
+  max-width: 1020px;
+  padding-top: 32px;
   padding-bottom: 64px;
 }
 

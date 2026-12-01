@@ -606,14 +606,12 @@
   }
 
   // --------------------------------------------------------------------------
-  // SEQUENTIAL PROGRESSION LOCK ENGINE (CLASSES: CB221, ONB204)
-  // - Reading: Finish all 8 Question Types -> Unlock 8 Tests sequentially (Test 1 -> 2 -> ... -> 8)
-  // - Listening: Finish all 5 Question Types -> Unlock 3 Parts sequentially (Part 1 -> Part 2 -> Part 3)
-  // - Teacher / Admin & other classes always have full access
+  // SEQUENTIAL PROGRESSION LOCK ENGINE (ALL CLASSES UNLOCKED)
   // --------------------------------------------------------------------------
-  const STRICT_PROGRESS_CLASSES = ["CB221", "ONB204"];
+  const STRICT_PROGRESS_CLASSES = [];
 
   function isStrictProgressionActive() {
+    if (STRICT_PROGRESS_CLASSES.length === 0) return false;
     if (cloudState.isTeacher) return false;
     if (!currentAccount) return false;
     if (CLOUD && typeof CLOUD.isAdminEmail === "function" && CLOUD.isAdminEmail(currentAccount.email)) return false;
@@ -2041,8 +2039,7 @@
   // RENDER: SIDEBAR & TOPBAR (FOCUSED SKILL NEO-BRUTALIST STUDIO)
   // --------------------------------------------------------------------------
   function renderSidebarHtml() {
-    if (state.view === "skills-hub") return "";
-
+    const isSkillsHub = state.view === "skills-hub";
     const isListening =
       state.view === "listening-home" ||
       state.view === "listening-qtypes" ||
@@ -2084,6 +2081,110 @@
         </svg>
       </span>
     `;
+
+    if (isSkillsHub) {
+      const lsQtStats = getListeningQTypesUnlockStats();
+      const lsPartStats = getListeningPartsUnlockStats();
+      const lsDoneUnits = lsQtStats.doneCount + lsPartStats.doneCount;
+      const lsTotalUnits = LISTENING_QTYPES.length + LISTENING_PARTS.length;
+
+      const donePassages = getCompletedPassagesCount();
+      const rdQtStats = getReadingQTypesUnlockStats();
+      const rdTestStats = getReadingTestsUnlockStats();
+      const rdDoneUnits = rdQtStats.doneCount + rdTestStats.doneCount;
+      const rdTotalUnits = QUESTION_TYPES.length + TESTS.length;
+
+      const totalDone = lsDoneUnits + rdDoneUnits;
+      const totalAll = lsTotalUnits + rdTotalUnits;
+      const totalPct = totalAll ? Math.min(100, Math.round((totalDone / totalAll) * 100)) : 0;
+
+      const lsSubmittedCount = [...LISTENING_QTYPES, ...LISTENING_PARTS].filter(u => {
+        const p = getListeningPartProgress(u);
+        return isListeningUnitCompleted(u) || p.checkedExCount > 0;
+      }).length;
+      const totalSubmitted = rdQtStats.doneCount + donePassages + lsSubmittedCount;
+
+      return `
+        <div class="ej-sidebar-backdrop" id="ej-sidebar-backdrop"></div>
+
+        <aside class="ej-sidebar" id="ej-sidebar" aria-label="Điều hướng VSTEP Studio">
+          <div class="ej-sidebar-header">
+            <button type="button" class="ej-sb-logo-btn" data-sb-nav="skills-hub" title="Tổng quan VSTEP">
+              <span class="ej-sb-logo-badge">${capIconSvg}</span>
+              <div class="ej-sb-logo-text">
+                <span class="ej-sb-logo-main">VSTEP Studio</span>
+                <span class="ej-sb-logo-sub">VSTEP with Mr. Tung</span>
+              </div>
+            </button>
+          </div>
+
+          <nav class="ej-sidebar-nav">
+            <div class="ej-sb-group">
+              <button type="button" class="ej-sb-item active" data-sb-nav="skills-hub" title="Tổng quan &amp; Chọn kỹ năng">
+                <span class="ej-sb-ico">${compassIconSvg}</span>
+                <span class="ej-sb-label">Tổng quan</span>
+              </button>
+
+              <button type="button" class="ej-sb-item" data-sb-nav="my-submissions" title="Lịch sử bài đã nộp">
+                <span class="ej-sb-ico">${historyIconSvg}</span>
+                <span class="ej-sb-label">Lịch sử bài đã nộp</span>
+                <span class="ej-sb-count">${totalSubmitted}</span>
+              </button>
+
+              <button type="button" class="ej-sb-item" data-sb-nav="keyword-hub" title="Bảng Từ đồng nghĩa &amp; Paraphrase Reading">
+                <span class="ej-sb-ico">${bookIconSvg}</span>
+                <span class="ej-sb-label">Từ vựng Reading</span>
+                <span class="ej-sb-count">${PARAPHRASE_BANK.length || MASTER_KEYWORDS.length}</span>
+              </button>
+            </div>
+
+            <div class="vs-sb-divider"></div>
+
+            <div class="vs-sb-section">
+              <div class="vs-sb-section-header is-static">
+                <span>KỸ NĂNG LUYỆN THI</span>
+              </div>
+
+              <div class="vs-sb-hub-skills">
+                <button type="button" class="vs-sb-hub-skill-btn" data-sb-nav="listening-home" title="Vào luyện kỹ năng Listening">
+                  <span class="vs-sb-hub-skill-badge">L</span>
+                  <span class="vs-sb-hub-skill-meta">
+                    <span class="vs-sb-hub-skill-name">Listening (${lsDoneUnits}/${lsTotalUnits})</span>
+                    <span class="vs-sb-hub-skill-sub">${LISTENING_QTYPES.length} Dạng · ${LISTENING_PARTS.length} Part</span>
+                  </span>
+                  <svg class="vs-sb-hub-skill-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+
+                <button type="button" class="vs-sb-hub-skill-btn" data-sb-nav="home" title="Vào luyện kỹ năng Reading">
+                  <span class="vs-sb-hub-skill-badge">R</span>
+                  <span class="vs-sb-hub-skill-meta">
+                    <span class="vs-sb-hub-skill-name">Reading (${rdDoneUnits}/${rdTotalUnits})</span>
+                    <span class="vs-sb-hub-skill-sub">${QUESTION_TYPES.length} Dạng · ${TESTS.length} Đề thi</span>
+                  </span>
+                  <svg class="vs-sb-hub-skill-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+              </div>
+            </div>
+          </nav>
+
+          <div class="vs-sb-footer">
+            <div class="vs-sb-progress-card">
+              <div class="vs-sb-progress-top">
+                <span>Tiến độ tổng</span>
+                <strong>${totalDone}/${totalAll} bài</strong>
+              </div>
+              <div class="vs-sb-progress-track">
+                <div class="vs-sb-progress-fill" style="width:${totalPct}%;"></div>
+              </div>
+            </div>
+            <button type="button" class="vs-sb-collapse-footer-btn" id="ej-sidebar-collapse-btn" title="Thu gọn / mở rộng menu">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="11 17 6 12 11 7"/><polyline points="18 17 13 12 18 7"/></svg>
+              <span class="ej-sb-label">Thu gọn menu</span>
+            </button>
+          </div>
+        </aside>
+      `;
+    }
 
     if (isListening) {
       const strictOn = isStrictProgressionActive();
@@ -2412,21 +2513,6 @@
             <span>Danh sách đề</span>
           </button>
           <h1 class="header-topic-name">${escapeHtml(test.title)}</h1>
-        </div>
-      `;
-    } else if (state.view === "skills-hub") {
-      leftGroupHtml = `
-        <div class="ej-sb-logo-btn" style="cursor:default;">
-          <span class="ej-sb-logo-badge">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
-              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
-            </svg>
-          </span>
-          <div class="ej-sb-logo-text">
-            <span class="ej-sb-logo-main">VSTEP Reading &amp; Listening</span>
-            <span class="ej-sb-logo-sub">VSTEP with Mr. Tung</span>
-          </div>
         </div>
       `;
     } else {
