@@ -90,9 +90,9 @@ button, input, select, textarea {
 
 /* Sidebar */
 .ej-sidebar {
-  width: 274px;
-  flex: 0 0 274px;
-  background: #F4F1EA;
+  width: 282px;
+  flex: 0 0 282px;
+  background: #FFFFFF;
   border-right: 2px solid #18181B;
   display: flex;
   flex-direction: column;
@@ -124,7 +124,7 @@ button, input, select, textarea {
   border-bottom: 2px solid #18181B;
   display: flex;
   align-items: center;
-  background: #F4F1EA;
+  background: #FAF8F3;
   flex-shrink: 0;
 }
 
@@ -141,13 +141,13 @@ button, input, select, textarea {
 }
 
 .ej-sb-logo-badge {
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
+  width: 34px;
+  height: 34px;
+  border-radius: 3px;
   background: #18181B;
-  border: 2px solid #18181B;
-  box-shadow: 3px 3px 0px var(--accent-yellow-bright);
-  color: var(--accent-yellow-bright);
+  border: 1.5px solid #18181B;
+  box-shadow: 2px 2px 0px #D4D4D8;
+  color: #FFFFFF;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -162,7 +162,7 @@ button, input, select, textarea {
 .ej-sb-logo-text {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 2px;
   line-height: 1.15;
   overflow: hidden;
 }
@@ -170,7 +170,7 @@ button, input, select, textarea {
 .ej-sb-logo-main {
   font-size: 15px;
   font-weight: 900;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.015em;
   color: #18181B;
   white-space: nowrap;
 }
@@ -178,8 +178,8 @@ button, input, select, textarea {
 .ej-sb-logo-sub {
   font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.015em;
-  color: #71717A;
+  letter-spacing: 0.01em;
+  color: #52525B;
   white-space: nowrap;
 }
 
@@ -188,20 +188,26 @@ button, input, select, textarea {
   min-height: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: 14px 12px 24px;
+  padding: 10px 14px 20px;
+  background: #FFFFFF;
   display: flex;
   flex-direction: column;
-  gap: 11px;
+  gap: 4px;
+}
+
+.ej-sidebar-nav::-webkit-scrollbar {
+  width: 5px;
 }
 
 .ej-sidebar-nav::-webkit-scrollbar-thumb {
-  background: #C7C2B8;
+  background: #C5BEB1;
+  border-radius: 999px;
 }
 
 .ej-sb-group {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 2px;
   flex-shrink: 0;
 }
 
@@ -209,39 +215,39 @@ button, input, select, textarea {
   width: 100%;
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 9px 11px;
-  border: 2px solid transparent;
-  border-radius: 10px;
+  gap: 11px;
+  padding: 9px 10px;
+  border: 1.5px solid transparent;
+  border-radius: 7px;
   background: transparent;
-  color: #27272A;
-  font-size: 13.2px;
+  color: #18181B;
+  font-size: 13.5px;
   font-weight: 700;
   text-align: left;
   cursor: pointer;
-  transition: background-color 0.12s ease, border-color 0.12s ease, transform 0.12s ease, box-shadow 0.12s ease;
+  transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
 }
 
 .ej-sb-item:hover {
-  background: #EAE5DA;
+  background: #FAF8F5;
+  border-color: #E4E4E7;
   color: #18181B;
 }
 
 .ej-sb-item.active {
-  background: #18181B;
-  border: 2px solid #18181B;
-  box-shadow: 3px 3px 0px var(--accent-yellow-bright);
-  color: #FFFFFF;
+  background: #F3EFE6;
+  border: 1.5px solid #18181B;
+  color: #18181B;
   font-weight: 800;
 }
 
 .ej-sb-item.active .ej-sb-ico {
-  color: var(--accent-yellow-bright);
+  color: #18181B;
 }
 
 .ej-sb-item.active .ej-sb-count {
-  background: var(--accent-yellow-bright);
-  color: #18181B;
+  background: #18181B;
+  color: #FFFFFF;
 }
 
 .ej-sb-ico {
@@ -250,7 +256,7 @@ button, input, select, textarea {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: #3F3F46;
+  color: #27272A;
   flex-shrink: 0;
 }
 
@@ -263,136 +269,218 @@ button, input, select, textarea {
 
 .ej-sb-count {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 800;
-  padding: 2px 7px;
-  border-radius: 999px;
-  background: #18181B;
-  color: #FFFFFF;
-  flex-shrink: 0;
-}
-
-/* Sidebar Accordion Cards */
-.vs-sb-card {
-  flex-shrink: 0;
+  min-width: 24px;
+  padding: 1px 6px;
+  border-radius: 2px;
   background: #FFFFFF;
-  border: 2px solid #18181B;
-  border-radius: 12px;
-  box-shadow: 3px 3px 0px #18181B;
-  overflow: hidden;
+  color: #18181B;
+  border: 1.5px solid #18181B;
+  text-align: center;
+  line-height: 1.45;
+  flex-shrink: 0;
 }
 
-.vs-sb-card-head {
+.vs-sb-divider {
+  height: 1px;
+  background: #E4E4E7;
+  margin: 8px 0 10px;
+  flex-shrink: 0;
+}
+
+/* Focused Active Skill Block & Flat Section Lists */
+.vs-sb-skill-block {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.vs-sb-skill-head {
   display: flex;
   align-items: center;
-  padding: 4px;
-  gap: 4px;
-  border-bottom: 1.5px solid #E4E4E7;
-  background: #FFFFFF;
+  gap: 8px;
+  margin-bottom: 14px;
 }
 
-.vs-sb-card.collapsed .vs-sb-card-head {
-  border-bottom: none;
+.vs-sb-skill-block.collapsed .vs-sb-skill-head {
+  margin-bottom: 0;
 }
 
-.vs-sb-head-btn {
+.vs-sb-skill-bar {
   flex: 1;
   min-width: 0;
-  padding: 7px 6px;
-  border-radius: 8px;
-  font-size: 12.5px;
-}
-
-.vs-sb-task-pill {
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  font-weight: 800;
-  padding: 2px 6px;
-  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  background: #18181B;
+  color: #FFFFFF;
   border: 1.5px solid #18181B;
-  background: var(--accent-yellow-bright);
-  color: #18181B;
-  flex-shrink: 0;
-  line-height: 1.2;
+  border-radius: 2px;
+  box-shadow: 3px 3px 0px #D4D4D8;
+  cursor: pointer;
+  text-align: left;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
 }
 
-.vs-sb-acc-toggle {
+.vs-sb-skill-bar:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #C4C4CC;
+}
+
+.vs-sb-skill-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 2px;
+  background: #FFFFFF;
+  color: #18181B;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.vs-sb-skill-title {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: #FFFFFF;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  letter-spacing: -0.01em;
+}
+
+.vs-sb-skill-toggle {
   width: 28px;
   height: 28px;
   border: none;
-  border-radius: 7px;
+  border-radius: 6px;
   background: transparent;
-  color: #52525B;
+  color: #3F3F46;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   flex-shrink: 0;
-  transition: background-color 0.12s ease, transform 0.18s ease;
+  transition: background-color 0.12s ease, color 0.12s ease, transform 0.18s ease;
 }
 
-.vs-sb-acc-toggle:hover {
+.vs-sb-skill-toggle:hover {
   background: #F4F4F5;
   color: #18181B;
 }
 
-.vs-sb-card.collapsed .vs-sb-acc-toggle svg {
+.vs-sb-skill-block.collapsed .vs-sb-skill-toggle svg {
   transform: rotate(-90deg);
 }
 
-.vs-sb-card-list {
-  padding: 6px;
+.vs-sb-skill-body {
   display: flex;
   flex-direction: column;
-  gap: 2px;
-  background: #FFFFFF;
+  gap: 16px;
 }
 
-.vs-sb-card.collapsed .vs-sb-card-list {
+.vs-sb-skill-block.collapsed .vs-sb-skill-body {
   display: none;
+}
+
+.vs-sb-section {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.vs-sb-section-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 2px 7px;
+  margin-bottom: 4px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #E4E4E7;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #71717A;
+  cursor: pointer;
+  text-align: left;
+  transition: color 0.12s ease, border-color 0.12s ease;
+}
+
+.vs-sb-section-header:hover,
+.vs-sb-section-header.active {
+  color: #18181B;
+  border-bottom-color: #18181B;
+}
+
+.vs-sb-lesson-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
 }
 
 .vs-sb-lesson-btn {
   width: 100%;
   display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 6px 8px;
+  gap: 10px;
+  padding: 7px 9px;
   border: 1.5px solid transparent;
   border-radius: 7px;
   background: transparent;
-  color: #3F3F46;
-  font-size: 12.3px;
-  font-weight: 500;
+  color: #18181B;
+  font-size: 13px;
+  font-weight: 600;
   text-align: left;
   cursor: pointer;
   line-height: 1.3;
   transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
 }
 
-.vs-sb-lesson-btn:hover,
+.vs-sb-lesson-btn:hover {
+  background: #FAF8F5;
+  border-color: #D4D4D8;
+  color: #18181B;
+}
+
 .vs-sb-lesson-btn.active {
-  background: #FAF8F3;
+  background: #F3EFE6;
   border-color: #18181B;
   color: #18181B;
-  font-weight: 700;
+  font-weight: 800;
 }
 
 .vs-sb-num {
   font-family: var(--font-mono);
-  font-size: 10px;
-  font-weight: 800;
-  padding: 2px 5px;
-  border-radius: 5px;
-  background: #F4F1EA;
-  color: #52525B;
+  font-size: 10.5px;
+  font-weight: 700;
+  min-width: 24px;
+  height: 22px;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: #F4F4F5;
+  border: 1px solid #E4E4E7;
+  color: #71717A;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   flex-shrink: 0;
+  transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
 }
 
 .vs-sb-lesson-btn:hover .vs-sb-num,
 .vs-sb-lesson-btn.active .vs-sb-num {
-  background: var(--accent-yellow-bright);
-  color: #18181B;
+  background: #18181B;
+  border-color: #18181B;
+  color: #FFFFFF;
 }
 
 .vs-sb-topic-text {
@@ -403,6 +491,18 @@ button, input, select, textarea {
   white-space: nowrap;
 }
 
+.vs-sb-done-check {
+  width: 19px;
+  height: 19px;
+  border-radius: 4px;
+  background: #18181B;
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
 .vs-sb-mini-prog {
   font-family: var(--font-mono);
   font-size: 10px;
@@ -411,81 +511,89 @@ button, input, select, textarea {
   flex-shrink: 0;
 }
 
-.vs-sb-lesson-btn.submitted .vs-sb-mini-prog {
-  color: #16A34A;
-  font-weight: 800;
+.vs-sb-mini-prog.is-lock {
+  font-size: 11px;
 }
 
 /* Sidebar Footer */
 .vs-sb-footer {
-  padding: 12px;
+  padding: 12px 14px;
   border-top: 2px solid #18181B;
-  background: #EDE8DC;
+  background: #FAF8F3;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 10px;
   flex-shrink: 0;
 }
 
 .vs-sb-progress-card {
   background: #FFFFFF;
   border: 2px solid #18181B;
-  border-radius: 10px;
-  box-shadow: 2px 2px 0px #18181B;
-  padding: 9px 11px;
+  border-radius: 2px;
+  box-shadow: 3px 3px 0px #18181B;
+  padding: 10px 12px;
 }
 
 .vs-sb-progress-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 700;
-  color: #3F3F46;
-  margin-bottom: 6px;
+  color: #27272A;
+  margin-bottom: 8px;
 }
 
 .vs-sb-progress-top strong {
   font-family: var(--font-mono);
+  font-weight: 800;
   color: #18181B;
 }
 
 .vs-sb-progress-track {
   width: 100%;
   height: 8px;
-  border-radius: 999px;
-  background: #F4F1EA;
+  border-radius: 0px;
+  background: #FFFFFF;
   border: 1.5px solid #18181B;
   overflow: hidden;
 }
 
 .vs-sb-progress-fill {
   height: 100%;
-  background: #22C55E;
+  background: #18181B;
   transition: width 0.25s ease;
 }
 
 .vs-sb-collapse-footer-btn {
+  position: relative;
   width: 100%;
-  height: 34px;
-  padding: 0 11px;
+  height: 38px;
+  padding: 0 12px;
   border: 2px solid #18181B;
-  border-radius: 9px;
+  border-radius: 2px;
   background: #FFFFFF;
   color: #18181B;
   font-size: 12.5px;
-  font-weight: 700;
+  font-weight: 800;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
   cursor: pointer;
-  box-shadow: 2px 2px 0px #18181B;
-  transition: background-color 0.12s ease;
+  box-shadow: 3px 3px 0px #18181B;
+  transition: background-color 0.12s ease, transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.vs-sb-collapse-footer-btn svg {
+  position: absolute;
+  left: 12px;
 }
 
 .vs-sb-collapse-footer-btn:hover {
-  background: var(--accent-yellow-bright);
+  background: #F3EFE6;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #18181B;
 }
 
 /* Collapsed Desktop Icon Rail */
@@ -497,8 +605,9 @@ button, input, select, textarea {
 .app-layout.sidebar-collapsed .ej-sb-logo-text,
 .app-layout.sidebar-collapsed .ej-sb-label,
 .app-layout.sidebar-collapsed .ej-sb-count,
-.app-layout.sidebar-collapsed .vs-sb-acc-toggle,
-.app-layout.sidebar-collapsed .vs-sb-card-list,
+.app-layout.sidebar-collapsed .vs-sb-skill-title,
+.app-layout.sidebar-collapsed .vs-sb-skill-toggle,
+.app-layout.sidebar-collapsed .vs-sb-skill-body,
 .app-layout.sidebar-collapsed .vs-sb-progress-card {
   display: none;
 }
@@ -508,21 +617,38 @@ button, input, select, textarea {
   padding: 0;
 }
 
+.app-layout.sidebar-collapsed .ej-sidebar-nav {
+  padding: 10px 8px;
+}
+
 .app-layout.sidebar-collapsed .ej-sb-item {
   justify-content: center;
   padding: 10px 0;
 }
 
-.app-layout.sidebar-collapsed .vs-sb-card {
+.app-layout.sidebar-collapsed .vs-sb-skill-head {
+  justify-content: center;
+  margin-bottom: 0;
+}
+
+.app-layout.sidebar-collapsed .vs-sb-skill-bar {
+  flex: 0 0 auto;
+  justify-content: center;
+  padding: 7px;
+  box-shadow: 2px 2px 0px #D4D4D8;
+}
+
+.app-layout.sidebar-collapsed .vs-sb-footer {
+  padding: 10px 8px;
+}
+
+.app-layout.sidebar-collapsed .vs-sb-collapse-footer-btn {
+  padding: 0;
   box-shadow: 2px 2px 0px #18181B;
 }
 
-.app-layout.sidebar-collapsed .vs-sb-card-head {
-  border-bottom: none;
-  justify-content: center;
-}
-
 .app-layout.sidebar-collapsed .vs-sb-collapse-footer-btn svg {
+  position: static;
   transform: rotate(180deg);
 }
 
@@ -7255,23 +7381,24 @@ button, input, select, textarea {
 /* Locked Sidebar Items & Quick Search */
 .vs-sb-lesson-btn.is-locked {
   color: #71717A;
-  opacity: 0.78;
+  opacity: 0.72;
 }
 
 .vs-sb-lesson-btn.is-locked:hover {
   background: #F4F4F5;
-  border-color: #A1A1AA;
-  color: #3F3F46;
+  border-color: #D4D4D8;
+  color: #52525B;
 }
 
-.vs-sb-lesson-btn.is-locked .vs-sb-num {
+.vs-sb-lesson-btn.is-locked .vs-sb-num,
+.vs-sb-lesson-btn.is-locked:hover .vs-sb-num {
   background: #E4E4E7;
+  border-color: #D4D4D8;
   color: #71717A;
 }
 
-.vs-sb-card.is-locked-group .vs-sb-task-pill {
-  background: #E4E4E7;
-  color: #52525B;
+.vs-sb-section.is-locked-group .vs-sb-section-header {
+  color: #A1A1AA;
 }
 
 .ej-search-result-btn.is-locked {

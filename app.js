@@ -324,15 +324,15 @@
   } catch (e) {}
 
   const state = {
-    view: "skills-hub", // "skills-hub" | "listening-home" | "home" | "question-types" | "theory" | "practice" | "keyword-hub" | "my-submissions"
+    view: "skills-hub", // "skills-hub" | "listening-home" | "listening-qtypes" | "listening-submissions" | "home" | "question-types" | "theory" | "practice" | "keyword-hub" | "my-submissions"
     prevDashboardView: "home",
     currentTestId: TESTS[0] ? TESTS[0].id : "",
     currentPartNum: 1,
     currentQuestionTypeId: "", // "" = overview of 8 types, else qt.id
     currentListeningPartId: "", // "" = overview of 3 parts, else "part-1" | "part-2" | "part-3"
     currentListeningQtId: "",   // "" = overview of 5 listening qtypes, else ls-qt-*
-    sbLsQTypesCollapsed: false,
-    sbLsPartsCollapsed: false,
+    sbLsSkillCollapsed: false,
+    sbRdSkillCollapsed: false,
     lsTranscriptOpen: {},      // itemId -> boolean (hidden by default)
     lsTranslateMode: {},       // itemId -> boolean
     lsRevealedSents: {},       // sentId -> boolean
@@ -2038,34 +2038,74 @@
   }
 
   // --------------------------------------------------------------------------
-  // RENDER: SIDEBAR & TOPBAR (IELTS READING SOFT NEO-BRUTALIST STUDIO)
+  // RENDER: SIDEBAR & TOPBAR (FOCUSED SKILL NEO-BRUTALIST STUDIO)
   // --------------------------------------------------------------------------
   function renderSidebarHtml() {
     if (state.view === "skills-hub") return "";
 
-    const isListening = state.view === "listening-home" || state.view === "listening-qtypes";
-    const donePassages = getCompletedPassagesCount();
-    const totalPassages = ALL_PASSAGES.length || 32;
-    const pct = Math.min(100, Math.round((donePassages / totalPassages) * 100));
+    const isListening =
+      state.view === "listening-home" ||
+      state.view === "listening-qtypes" ||
+      state.view === "listening-submissions";
+
+    const capIconSvg = `
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+      </svg>
+    `;
+
+    const compassIconSvg = `
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/>
+        <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+      </svg>
+    `;
+
+    const historyIconSvg = `
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+        <path d="M3 3v5h5"/>
+        <path d="M12 7v5l4 2"/>
+      </svg>
+    `;
+
+    const bookIconSvg = `
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+      </svg>
+    `;
+
+    const doneCheckSvg = `
+      <span class="vs-sb-done-check" title="Đã hoàn thành">
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"/>
+        </svg>
+      </span>
+    `;
 
     if (isListening) {
-      const lsProg = getTotalListeningProgress();
-      const lsPct = lsProg.totalEx ? Math.min(100, Math.round((lsProg.checkedEx / lsProg.totalEx) * 100)) : 0;
       const strictOn = isStrictProgressionActive();
       const lsQtStats = getListeningQTypesUnlockStats();
+      const lsPartStats = getListeningPartsUnlockStats();
       const lsPartsGroupLocked = strictOn && !lsQtStats.allDone;
+      const lsDoneUnits = lsQtStats.doneCount + lsPartStats.doneCount;
+      const lsTotalUnits = LISTENING_QTYPES.length + LISTENING_PARTS.length;
+      const lsPct = lsTotalUnits ? Math.min(100, Math.round((lsDoneUnits / lsTotalUnits) * 100)) : 0;
+      const lsSubmittedCount = [...LISTENING_QTYPES, ...LISTENING_PARTS].filter(u => {
+        const p = getListeningPartProgress(u);
+        return isListeningUnitCompleted(u) || p.checkedExCount > 0;
+      }).length;
+      const lsPrimaryNav = lsPartsGroupLocked ? "listening-qtypes" : "listening-home";
+
       return `
         <div class="ej-sidebar-backdrop" id="ej-sidebar-backdrop"></div>
 
         <aside class="ej-sidebar" id="ej-sidebar" aria-label="Điều hướng VSTEP Listening">
           <div class="ej-sidebar-header">
             <button type="button" class="ej-sb-logo-btn" data-sb-nav="skills-hub" title="Về trang chọn kỹ năng">
-              <span class="ej-sb-logo-badge">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
-                  <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
-                </svg>
-              </span>
+              <span class="ej-sb-logo-badge">${capIconSvg}</span>
               <div class="ej-sb-logo-text">
                 <span class="ej-sb-logo-main">VSTEP Listening</span>
                 <span class="ej-sb-logo-sub">VSTEP with Mr. Tung</span>
@@ -2075,75 +2115,90 @@
 
           <nav class="ej-sidebar-nav">
             <div class="ej-sb-group">
-              <button type="button" class="ej-sb-item vs-sb-switch-skill-btn" data-sb-nav="skills-hub">
-                <span class="ej-sb-ico">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-                </span>
-                <span class="ej-sb-label">Chọn kỹ năng khác</span>
+              <button type="button" class="ej-sb-item" data-sb-nav="skills-hub" title="Tổng quan &amp; Chọn kỹ năng">
+                <span class="ej-sb-ico">${compassIconSvg}</span>
+                <span class="ej-sb-label">Tổng quan</span>
+              </button>
+
+              <button type="button" class="ej-sb-item ${state.view === "listening-submissions" ? "active" : ""}" data-sb-nav="listening-submissions" title="Lịch sử bài Listening đã nộp">
+                <span class="ej-sb-ico">${historyIconSvg}</span>
+                <span class="ej-sb-label">Lịch sử bài đã nộp</span>
+                <span class="ej-sb-count">${lsSubmittedCount}</span>
               </button>
             </div>
 
-            <!-- CARD 1: 5 LISTENING QUESTION TYPES -->
-            <div class="vs-sb-card ${state.sbLsQTypesCollapsed ? "collapsed" : ""}">
-              <div class="vs-sb-card-head">
-                <button type="button" class="ej-sb-item vs-sb-head-btn ${state.view === "listening-qtypes" ? "active" : ""}" data-sb-nav="listening-qtypes">
-                  <span class="vs-sb-task-pill">DẠNG</span>
-                  <span class="ej-sb-label">${LISTENING_QTYPES.length} Dạng Câu Hỏi</span>
-                </button>
-                <button type="button" class="vs-sb-acc-toggle" id="btn-sb-ls-qtypes-acc" aria-expanded="${state.sbLsQTypesCollapsed ? "false" : "true"}">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-                </button>
-              </div>
-              <div class="vs-sb-card-list">
-                ${LISTENING_QTYPES.map(lq => {
-                  const p = getListeningPartProgress(lq);
-                  const isAct = state.view === "listening-qtypes" && state.currentListeningQtId === lq.id;
-                  return `
-                    <button
-                      type="button"
-                      class="vs-sb-lesson-btn ${p.isDone ? "submitted" : ""} ${isAct ? "active" : ""}"
-                      data-open-ls-qtype="${escapeHtml(lq.id)}"
-                      title="${escapeHtml(lq.name)}"
-                    >
-                      <span class="vs-sb-num">${escapeHtml(lq.num)}</span>
-                      <span class="vs-sb-topic-text">${escapeHtml(lq.shortName)}</span>
-                      <span class="vs-sb-mini-prog">${p.checkedQ > 0 ? `${p.correctQ}/${p.totalQ}${p.isDone ? " ✓" : ""}` : `0/${p.totalEx}`}</span>
-                    </button>
-                  `;
-                }).join("")}
-              </div>
-            </div>
+            <div class="vs-sb-divider"></div>
 
-            <!-- CARD 2: 3 LISTENING PARTS -->
-            <div class="vs-sb-card ${state.sbLsPartsCollapsed ? "collapsed" : ""} ${lsPartsGroupLocked ? "is-locked-group" : ""}">
-              <div class="vs-sb-card-head">
-                <button type="button" class="ej-sb-item vs-sb-head-btn ${state.view === "listening-home" ? "active" : ""}" data-sb-nav="listening-home">
-                  <span class="vs-sb-task-pill">${lsPartsGroupLocked ? "🔒" : "PART"}</span>
-                  <span class="ej-sb-label">3 Bài học theo Part</span>
+            <div class="vs-sb-skill-block ${state.sbLsSkillCollapsed ? "collapsed" : ""}">
+              <div class="vs-sb-skill-head">
+                <button type="button" class="vs-sb-skill-bar" data-sb-nav="${lsPrimaryNav}" title="Kỹ năng Listening (${lsDoneUnits}/${lsTotalUnits} bài)">
+                  <span class="vs-sb-skill-badge">L</span>
+                  <span class="vs-sb-skill-title">Listening (${lsDoneUnits}/${lsTotalUnits})</span>
                 </button>
-                <button type="button" class="vs-sb-acc-toggle" id="btn-sb-ls-parts-acc" aria-expanded="${state.sbLsPartsCollapsed ? "false" : "true"}">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                <button type="button" class="vs-sb-skill-toggle" id="btn-sb-ls-skill-acc" aria-expanded="${state.sbLsSkillCollapsed ? "false" : "true"}" title="Thu gọn / mở rộng danh sách">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
                 </button>
               </div>
-              <div class="vs-sb-card-list">
-                ${LISTENING_PARTS.map(lp => {
-                  const p = getListeningPartProgress(lp);
-                  const lockInfo = getListeningPartLockInfo(lp);
-                  const isDone = isListeningUnitCompleted(lp);
-                  const isAct = !lockInfo.locked && state.view === "listening-home" && state.currentListeningPartId === lp.id;
-                  return `
-                    <button
-                      type="button"
-                      class="vs-sb-lesson-btn ${lockInfo.locked ? "is-locked" : ""} ${isDone ? "submitted" : ""} ${isAct ? "active" : ""}"
-                      data-open-ls-part="${escapeHtml(lp.id)}"
-                      title="${escapeHtml(lockInfo.locked ? lockInfo.reason : lp.name)}"
-                    >
-                      <span class="vs-sb-num">${escapeHtml(lp.num)}</span>
-                      <span class="vs-sb-topic-text">${escapeHtml(lp.shortName)}</span>
-                      <span class="vs-sb-mini-prog">${lockInfo.locked ? "🔒" : (p.checkedQ > 0 ? `${p.correctQ}/${p.totalQ}${isDone ? " ✓" : ""}` : `0/${p.totalEx}`)}</span>
-                    </button>
-                  `;
-                }).join("")}
+
+              <div class="vs-sb-skill-body">
+                <div class="vs-sb-section">
+                  <button type="button" class="vs-sb-section-header ${state.view === "listening-qtypes" && !state.currentListeningQtId ? "active" : ""}" data-sb-nav="listening-qtypes">
+                    <span>PHẦN 1 · ${LISTENING_QTYPES.length} DẠNG CÂU HỎI</span>
+                  </button>
+                  <div class="vs-sb-lesson-list">
+                    ${LISTENING_QTYPES.map(lq => {
+                      const p = getListeningPartProgress(lq);
+                      const isDone = isListeningUnitCompleted(lq);
+                      const isAct = state.view === "listening-qtypes" && state.currentListeningQtId === lq.id;
+                      const rightMeta = isDone
+                        ? doneCheckSvg
+                        : (p.checkedExCount > 0 ? `<span class="vs-sb-mini-prog">${p.checkedExCount}/${p.totalEx}</span>` : "");
+                      return `
+                        <button
+                          type="button"
+                          class="vs-sb-lesson-btn ${isDone ? "submitted" : ""} ${isAct ? "active" : ""}"
+                          data-open-ls-qtype="${escapeHtml(lq.id)}"
+                          title="${escapeHtml(lq.name)}"
+                        >
+                          <span class="vs-sb-num">${escapeHtml(lq.num)}</span>
+                          <span class="vs-sb-topic-text">${escapeHtml(lq.shortName)}</span>
+                          ${rightMeta}
+                        </button>
+                      `;
+                    }).join("")}
+                  </div>
+                </div>
+
+                <div class="vs-sb-section ${lsPartsGroupLocked ? "is-locked-group" : ""}">
+                  <button type="button" class="vs-sb-section-header ${state.view === "listening-home" && !state.currentListeningPartId ? "active" : ""}" data-sb-nav="listening-home">
+                    <span>PHẦN 2 · 3 PART LUYỆN NGHE${lsPartsGroupLocked ? " 🔒" : ""}</span>
+                  </button>
+                  <div class="vs-sb-lesson-list">
+                    ${LISTENING_PARTS.map(lp => {
+                      const p = getListeningPartProgress(lp);
+                      const lockInfo = getListeningPartLockInfo(lp);
+                      const isDone = isListeningUnitCompleted(lp);
+                      const isAct = !lockInfo.locked && state.view === "listening-home" && state.currentListeningPartId === lp.id;
+                      const rightMeta = lockInfo.locked
+                        ? `<span class="vs-sb-mini-prog is-lock">🔒</span>`
+                        : isDone
+                          ? doneCheckSvg
+                          : (p.checkedExCount > 0 ? `<span class="vs-sb-mini-prog">${p.checkedExCount}/${p.totalEx}</span>` : "");
+                      return `
+                        <button
+                          type="button"
+                          class="vs-sb-lesson-btn ${lockInfo.locked ? "is-locked" : ""} ${isDone ? "submitted" : ""} ${isAct ? "active" : ""}"
+                          data-open-ls-part="${escapeHtml(lp.id)}"
+                          title="${escapeHtml(lockInfo.locked ? lockInfo.reason : lp.name)}"
+                        >
+                          <span class="vs-sb-num">${escapeHtml(lp.num)}</span>
+                          <span class="vs-sb-topic-text">${escapeHtml(lp.shortName)}</span>
+                          ${rightMeta}
+                        </button>
+                      `;
+                    }).join("")}
+                  </div>
+                </div>
               </div>
             </div>
           </nav>
@@ -2151,15 +2206,15 @@
           <div class="vs-sb-footer">
             <div class="vs-sb-progress-card">
               <div class="vs-sb-progress-top">
-                <span>Bài tập Listening</span>
-                <strong>${lsProg.checkedEx}/${lsProg.totalEx}</strong>
+                <span>Tiến độ Listening</span>
+                <strong>${lsDoneUnits}/${lsTotalUnits} bài</strong>
               </div>
               <div class="vs-sb-progress-track">
                 <div class="vs-sb-progress-fill" style="width:${lsPct}%;"></div>
               </div>
             </div>
-            <button type="button" class="vs-sb-collapse-footer-btn" id="ej-sidebar-collapse-btn">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="11 17 6 12 11 7"/><polyline points="18 17 13 12 18 7"/></svg>
+            <button type="button" class="vs-sb-collapse-footer-btn" id="ej-sidebar-collapse-btn" title="Thu gọn / mở rộng menu">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="11 17 6 12 11 7"/><polyline points="18 17 13 12 18 7"/></svg>
               <span class="ej-sb-label">Thu gọn menu</span>
             </button>
           </div>
@@ -2167,18 +2222,24 @@
       `;
     }
 
+    const donePassages = getCompletedPassagesCount();
+    const strictOn = isStrictProgressionActive();
+    const qtStats = getReadingQTypesUnlockStats();
+    const testStats = getReadingTestsUnlockStats();
+    const testsGroupLocked = strictOn && !qtStats.allDone;
+    const rdDoneUnits = qtStats.doneCount + testStats.doneCount;
+    const rdTotalUnits = QUESTION_TYPES.length + TESTS.length;
+    const rdPct = rdTotalUnits ? Math.min(100, Math.round((rdDoneUnits / rdTotalUnits) * 100)) : 0;
+    const rdSubmittedCount = qtStats.doneCount + donePassages;
+    const rdPrimaryNav = testsGroupLocked ? "question-types" : "home";
+
     return `
       <div class="ej-sidebar-backdrop" id="ej-sidebar-backdrop"></div>
 
       <aside class="ej-sidebar" id="ej-sidebar" aria-label="Điều hướng VSTEP Reading">
         <div class="ej-sidebar-header">
           <button type="button" class="ej-sb-logo-btn" data-sb-nav="skills-hub" title="Về trang chọn kỹ năng">
-            <span class="ej-sb-logo-badge">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
-                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
-              </svg>
-            </span>
+            <span class="ej-sb-logo-badge">${capIconSvg}</span>
             <div class="ej-sb-logo-text">
               <span class="ej-sb-logo-main">VSTEP Reading</span>
               <span class="ej-sb-logo-sub">VSTEP with Mr. Tung</span>
@@ -2188,115 +2249,113 @@
 
         <nav class="ej-sidebar-nav">
           <div class="ej-sb-group">
-            <button type="button" class="ej-sb-item vs-sb-switch-skill-btn" data-sb-nav="skills-hub">
-              <span class="ej-sb-ico">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-              </span>
-              <span class="ej-sb-label">Chọn kỹ năng khác</span>
+            <button type="button" class="ej-sb-item" data-sb-nav="skills-hub" title="Tổng quan &amp; Chọn kỹ năng">
+              <span class="ej-sb-ico">${compassIconSvg}</span>
+              <span class="ej-sb-label">Tổng quan</span>
             </button>
 
-            <button type="button" class="ej-sb-item ${state.view === "keyword-hub" ? "active" : ""}" data-sb-nav="keyword-hub">
-              <span class="ej-sb-ico">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
-              </span>
-              <span class="ej-sb-label">Bảng Từ đồng nghĩa</span>
+            <button type="button" class="ej-sb-item ${state.view === "my-submissions" ? "active" : ""}" data-sb-nav="my-submissions" title="Lịch sử bài Reading đã nộp">
+              <span class="ej-sb-ico">${historyIconSvg}</span>
+              <span class="ej-sb-label">Lịch sử bài đã nộp</span>
+              <span class="ej-sb-count">${rdSubmittedCount}</span>
+            </button>
+
+            <button type="button" class="ej-sb-item ${state.view === "keyword-hub" ? "active" : ""}" data-sb-nav="keyword-hub" title="Bảng Từ đồng nghĩa &amp; Paraphrase Reading">
+              <span class="ej-sb-ico">${bookIconSvg}</span>
+              <span class="ej-sb-label">Từ vựng Reading</span>
               <span class="ej-sb-count">${PARAPHRASE_BANK.length || MASTER_KEYWORDS.length}</span>
             </button>
-
-            <button type="button" class="ej-sb-item ${state.view === "my-submissions" ? "active" : ""}" data-sb-nav="my-submissions">
-              <span class="ej-sb-ico">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
-              </span>
-              <span class="ej-sb-label">Lịch sử bài làm</span>
-              ${donePassages > 0 ? `<span class="ej-sb-count">${donePassages}</span>` : ""}
-            </button>
           </div>
 
-          <!-- CARD 1: 8 QUESTION TYPES (MOVED TO TOP) -->
-          <div class="vs-sb-card ${state.sbQTypesCollapsed ? "collapsed" : ""}">
-            <div class="vs-sb-card-head">
-              <button type="button" class="ej-sb-item vs-sb-head-btn ${state.view === "question-types" ? "active" : ""}" data-sb-nav="question-types">
-                <span class="vs-sb-task-pill">DẠNG</span>
-                <span class="ej-sb-label">8 Dạng Câu Hỏi</span>
+          <div class="vs-sb-divider"></div>
+
+          <div class="vs-sb-skill-block ${state.sbRdSkillCollapsed ? "collapsed" : ""}">
+            <div class="vs-sb-skill-head">
+              <button type="button" class="vs-sb-skill-bar" data-sb-nav="${rdPrimaryNav}" title="Kỹ năng Reading (${rdDoneUnits}/${rdTotalUnits} bài)">
+                <span class="vs-sb-skill-badge">R</span>
+                <span class="vs-sb-skill-title">Reading (${rdDoneUnits}/${rdTotalUnits})</span>
               </button>
-              <button type="button" class="vs-sb-acc-toggle" id="btn-sb-qtypes-acc" aria-expanded="${state.sbQTypesCollapsed ? "false" : "true"}">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              <button type="button" class="vs-sb-skill-toggle" id="btn-sb-rd-skill-acc" aria-expanded="${state.sbRdSkillCollapsed ? "false" : "true"}" title="Thu gọn / mở rộng danh sách">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
               </button>
             </div>
-            <div class="vs-sb-card-list">
-              ${QUESTION_TYPES.map(qt => {
-                const prog = getQuestionTypeProgress(qt);
-                const isAct = state.view === "question-types" && state.currentQuestionTypeId === qt.id;
-                const cleanLabel = String(qt.shortName || "").replace(/\s*\([^)]*\)/g, "").trim();
-                return `
-                  <button
-                    type="button"
-                    class="vs-sb-lesson-btn ${prog.isDone ? "submitted" : ""} ${isAct ? "active" : ""}"
-                    data-open-qtype="${escapeHtml(qt.id)}"
-                    title="${escapeHtml(cleanLabel)}"
-                  >
-                    <span class="vs-sb-num">${escapeHtml(qt.num)}</span>
-                    <span class="vs-sb-topic-text">${escapeHtml(cleanLabel)}</span>
-                    <span class="vs-sb-mini-prog">${prog.checked > 0 ? `${prog.correct}/${prog.total}${prog.isDone ? " ✓" : ""}` : `0/${prog.total}`}</span>
-                  </button>
-                `;
-              }).join("")}
+
+            <div class="vs-sb-skill-body">
+              <div class="vs-sb-section">
+                <button type="button" class="vs-sb-section-header ${state.view === "question-types" && !state.currentQuestionTypeId ? "active" : ""}" data-sb-nav="question-types">
+                  <span>PHẦN 1 · ${QUESTION_TYPES.length} DẠNG CÂU HỎI</span>
+                </button>
+                <div class="vs-sb-lesson-list">
+                  ${QUESTION_TYPES.map(qt => {
+                    const prog = getQuestionTypeProgress(qt);
+                    const isAct = state.view === "question-types" && state.currentQuestionTypeId === qt.id;
+                    const cleanLabel = String(qt.shortName || "").replace(/\s*\([^)]*\)/g, "").trim();
+                    const rightMeta = prog.isDone
+                      ? doneCheckSvg
+                      : (prog.checked > 0 ? `<span class="vs-sb-mini-prog">${prog.checked}/${prog.total}</span>` : "");
+                    return `
+                      <button
+                        type="button"
+                        class="vs-sb-lesson-btn ${prog.isDone ? "submitted" : ""} ${isAct ? "active" : ""}"
+                        data-open-qtype="${escapeHtml(qt.id)}"
+                        title="${escapeHtml(cleanLabel)}"
+                      >
+                        <span class="vs-sb-num">${escapeHtml(qt.num)}</span>
+                        <span class="vs-sb-topic-text">${escapeHtml(cleanLabel)}</span>
+                        ${rightMeta}
+                      </button>
+                    `;
+                  }).join("")}
+                </div>
+              </div>
+
+              <div class="vs-sb-section ${testsGroupLocked ? "is-locked-group" : ""}">
+                <button type="button" class="vs-sb-section-header ${state.view === "home" ? "active" : ""}" data-sb-nav="home">
+                  <span>PHẦN 2 · ${TESTS.length} ĐỀ THI CHUẨN${testsGroupLocked ? " 🔒" : ""}</span>
+                </button>
+                <div class="vs-sb-lesson-list">
+                  ${TESTS.map(t => {
+                    const prog = getTestProgressSummary(t);
+                    const lockInfo = getReadingTestLockInfo(t);
+                    const isDone = isReadingTestCompleted(t);
+                    const isAct = !lockInfo.locked && state.view === "practice" && state.currentTestId === t.id;
+                    const rightMeta = lockInfo.locked
+                      ? `<span class="vs-sb-mini-prog is-lock">🔒</span>`
+                      : isDone
+                        ? doneCheckSvg
+                        : (prog.submittedParts > 0 ? `<span class="vs-sb-mini-prog">${prog.submittedParts}/4</span>` : "");
+                    return `
+                      <button
+                        type="button"
+                        class="vs-sb-lesson-btn ${lockInfo.locked ? "is-locked" : ""} ${isDone ? "submitted" : ""} ${isAct ? "active" : ""}"
+                        data-open-test="${escapeHtml(t.id)}"
+                        data-open-part-num="1"
+                        title="${escapeHtml(lockInfo.locked ? lockInfo.reason : t.title)}"
+                      >
+                        <span class="vs-sb-num">${escapeHtml(t.testNumber)}</span>
+                        <span class="vs-sb-topic-text">Đề Reading ${escapeHtml(t.testNumber)}</span>
+                        ${rightMeta}
+                      </button>
+                    `;
+                  }).join("")}
+                </div>
+              </div>
             </div>
           </div>
-
-          <!-- CARD 2: 8 FULL TESTS -->
-          ${(() => {
-            const strictOn = isStrictProgressionActive();
-            const qtStats = getReadingQTypesUnlockStats();
-            const testsGroupLocked = strictOn && !qtStats.allDone;
-            return `
-          <div class="vs-sb-card ${state.sbTestsCollapsed ? "collapsed" : ""} ${testsGroupLocked ? "is-locked-group" : ""}">
-            <div class="vs-sb-card-head">
-              <button type="button" class="ej-sb-item vs-sb-head-btn ${state.view === "home" || state.view === "practice" ? "active" : ""}" data-sb-nav="home">
-                <span class="vs-sb-task-pill">${testsGroupLocked ? "🔒" : "ĐỀ"}</span>
-                <span class="ej-sb-label">8 Đề Thi Chuẩn</span>
-              </button>
-              <button type="button" class="vs-sb-acc-toggle" id="btn-sb-tests-acc" aria-expanded="${state.sbTestsCollapsed ? "false" : "true"}">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-              </button>
-            </div>
-            <div class="vs-sb-card-list">
-              ${TESTS.map(t => {
-                const prog = getTestProgressSummary(t);
-                const lockInfo = getReadingTestLockInfo(t);
-                const isDone = isReadingTestCompleted(t);
-                const isAct = !lockInfo.locked && state.view === "practice" && state.currentTestId === t.id;
-                return `
-                  <button
-                    type="button"
-                    class="vs-sb-lesson-btn ${lockInfo.locked ? "is-locked" : ""} ${isDone ? "submitted" : ""} ${isAct ? "active" : ""}"
-                    data-open-test="${escapeHtml(t.id)}"
-                    data-open-part-num="1"
-                    title="${escapeHtml(lockInfo.locked ? lockInfo.reason : t.title)}"
-                  >
-                    <span class="vs-sb-num">${escapeHtml(t.testNumber)}</span>
-                    <span class="vs-sb-topic-text">Đề Reading ${escapeHtml(t.testNumber)}</span>
-                    <span class="vs-sb-mini-prog">${lockInfo.locked ? "🔒" : (prog.score10 !== null ? `${prog.score10.toFixed(1)}đ${isDone ? " ✓" : ""}` : `${prog.submittedParts}/4`)}</span>
-                  </button>
-                `;
-              }).join("")}
-            </div>
-          </div>`;
-          })()}
         </nav>
 
         <div class="vs-sb-footer">
           <div class="vs-sb-progress-card">
             <div class="vs-sb-progress-top">
-              <span>Tiến độ bài đọc</span>
-              <strong>${donePassages}/${totalPassages}</strong>
+              <span>Tiến độ Reading</span>
+              <strong>${rdDoneUnits}/${rdTotalUnits} bài</strong>
             </div>
             <div class="vs-sb-progress-track">
-              <div class="vs-sb-progress-fill" style="width:${pct}%;"></div>
+              <div class="vs-sb-progress-fill" style="width:${rdPct}%;"></div>
             </div>
           </div>
-          <button type="button" class="vs-sb-collapse-footer-btn" id="ej-sidebar-collapse-btn">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="11 17 6 12 11 7"/><polyline points="18 17 13 12 18 7"/></svg>
+          <button type="button" class="vs-sb-collapse-footer-btn" id="ej-sidebar-collapse-btn" title="Thu gọn / mở rộng menu">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="11 17 6 12 11 7"/><polyline points="18 17 13 12 18 7"/></svg>
             <span class="ej-sb-label">Thu gọn menu</span>
           </button>
         </div>
@@ -4512,6 +4571,97 @@
     `;
   }
 
+  function renderListeningSubmissionsView() {
+    const lsQtList = LISTENING_QTYPES.map(lq => {
+      const rec = ensureListeningPartState(lq.id);
+      const prog = getListeningPartProgress(lq);
+      const isDone = isListeningUnitCompleted(lq);
+      return { unit: lq, rec, prog, isDone };
+    }).filter(x => x.isDone || x.prog.checkedExCount > 0);
+
+    const lsPartList = LISTENING_PARTS.map(lp => {
+      const rec = ensureListeningPartState(lp.id);
+      const prog = getListeningPartProgress(lp);
+      const isDone = isListeningUnitCompleted(lp);
+      return { unit: lp, rec, prog, isDone };
+    }).filter(x => x.isDone || x.prog.checkedExCount > 0);
+
+    return `
+      <main class="home-container">
+        <div class="home-header-block">
+          <div>
+            <div class="home-eyebrow">VSTEP LISTENING - LỊCH SỬ BÀI ĐÃ NỘP</div>
+            <h1 class="home-h1">KẾT QUẢ &amp; TIẾN ĐỘ LUYỆN NGHE</h1>
+            <p class="home-desc">
+              Theo dõi toàn bộ bài tập 5 Dạng Câu Hỏi Listening và 3 Part theo format đề thi VSTEP đã làm.
+            </p>
+          </div>
+          <button type="button" class="top-pill-btn yellow" id="btn-export-student-json">
+            📤 Xuất lịch sử (.json)
+          </button>
+        </div>
+
+        ${lsQtList.length === 0 && lsPartList.length === 0 ? `
+          <div class="ej-history-empty">
+            <p style="font-size:15.5px;font-weight:800;color:#18181B;margin-bottom:6px;">Bạn chưa hoàn thành bài luyện Listening nào.</p>
+            <p style="font-size:13.5px;margin-bottom:14px;">Chọn một trong ${LISTENING_QTYPES.length} dạng câu hỏi Listening hoặc 3 Part luyện nghe để bắt đầu!</p>
+            <button type="button" class="submit-take-btn" data-sb-nav="listening-qtypes">Vào luyện ${LISTENING_QTYPES.length} Dạng Listening →</button>
+          </div>
+        ` : `
+          ${lsQtList.length > 0 ? `
+            <h2 class="wr-history-group-title">🎯 5 Dạng Câu Hỏi Listening (${lsQtList.length}/${LISTENING_QTYPES.length})</h2>
+            <div class="ej-history-list" style="margin-bottom:22px;">
+              ${lsQtList.map(({ unit, rec, prog, isDone }) => {
+                const pct = prog.totalQ ? Math.round((prog.correctQ / prog.totalQ) * 100) : 0;
+                return `
+                  <div class="ej-history-card">
+                    <div class="ej-history-left">
+                      <div class="ej-history-badges">
+                        <span class="class-badge-pill">Dạng ${escapeHtml(unit.num)}</span>
+                        <span class="vstep-band-pill ${pct >= 75 ? "c1" : pct >= 50 ? "b2" : "b1"}">${prog.correctQ}/${prog.totalQ} câu đúng (${pct}%)</span>
+                        <span class="notif-item-tag">${isDone ? "✓ Hoàn thành" : `${prog.checkedExCount}/${prog.totalEx} bài tập`}</span>
+                      </div>
+                      <div class="ej-history-title">${escapeHtml(unit.name)}</div>
+                      ${rec.submittedAt ? `<div class="ej-history-meta">Cập nhật lúc ${escapeHtml(formatDateTime(rec.submittedAt))}</div>` : ""}
+                    </div>
+                    <button type="button" class="nb-back-btn" data-open-ls-qtype="${escapeHtml(unit.id)}">
+                      Xem lại &amp; Nghe lại →
+                    </button>
+                  </div>
+                `;
+              }).join("")}
+            </div>
+          ` : ""}
+
+          ${lsPartList.length > 0 ? `
+            <h2 class="wr-history-group-title">🎧 3 Part Listening (${lsPartList.length}/${LISTENING_PARTS.length})</h2>
+            <div class="ej-history-list">
+              ${lsPartList.map(({ unit, rec, prog, isDone }) => {
+                const pct = prog.totalQ ? Math.round((prog.correctQ / prog.totalQ) * 100) : 0;
+                return `
+                  <div class="ej-history-card">
+                    <div class="ej-history-left">
+                      <div class="ej-history-badges">
+                        <span class="class-badge-pill">${escapeHtml(unit.shortName)}</span>
+                        <span class="vstep-band-pill ${pct >= 75 ? "c1" : pct >= 50 ? "b2" : "b1"}">${prog.correctQ}/${prog.totalQ} câu đúng (${pct}%)</span>
+                        <span class="notif-item-tag">${isDone ? "✓ Hoàn thành" : `${prog.checkedExCount}/${prog.totalEx} bài tập`}</span>
+                      </div>
+                      <div class="ej-history-title">${escapeHtml(unit.name)}</div>
+                      ${rec.submittedAt ? `<div class="ej-history-meta">Cập nhật lúc ${escapeHtml(formatDateTime(rec.submittedAt))}</div>` : ""}
+                    </div>
+                    <button type="button" class="nb-back-btn" data-open-ls-part="${escapeHtml(unit.id)}">
+                      Xem lại &amp; Nghe lại →
+                    </button>
+                  </div>
+                `;
+              }).join("")}
+            </div>
+          ` : ""}
+        `}
+      </main>
+    `;
+  }
+
   // --------------------------------------------------------------------------
   // MODALS: VOCAB BANK + EDIT PROFILE (NAME & CLASS)
   // --------------------------------------------------------------------------
@@ -4742,6 +4892,7 @@
     else if (isSkillsHub) bodyHtml = renderSkillsHubView();
     else if (state.view === "listening-qtypes") bodyHtml = renderListeningQuestionTypesView();
     else if (state.view === "listening-home") bodyHtml = renderListeningHomeView();
+    else if (state.view === "listening-submissions") bodyHtml = renderListeningSubmissionsView();
     else if (state.view === "question-types") bodyHtml = renderQuestionTypesView();
     else if (state.view === "theory") bodyHtml = renderTheoryView();
     else if (state.view === "keyword-hub") bodyHtml = renderKeywordHubView();
@@ -4990,6 +5141,8 @@
         if (target === "question-types") state.currentQuestionTypeId = "";
         if (target === "listening-home") state.currentListeningPartId = "";
         if (target === "listening-qtypes") state.currentListeningQtId = "";
+        if (target === "listening-home" || target === "listening-qtypes") state.sbLsSkillCollapsed = false;
+        if (target === "home" || target === "question-types") state.sbRdSkillCollapsed = false;
         state.mobileSidebarOpen = false;
         state.notifOpen = false;
         state.accountMenuOpen = false;
@@ -4998,11 +5151,9 @@
       };
     });
 
-    // Listening Sidebar Accordions & Navigation
-    const btnSbLsQtAcc = document.getElementById("btn-sb-ls-qtypes-acc");
-    if (btnSbLsQtAcc) btnSbLsQtAcc.onclick = () => { state.sbLsQTypesCollapsed = !state.sbLsQTypesCollapsed; renderApp(); };
-    const btnSbLsPtAcc = document.getElementById("btn-sb-ls-parts-acc");
-    if (btnSbLsPtAcc) btnSbLsPtAcc.onclick = () => { state.sbLsPartsCollapsed = !state.sbLsPartsCollapsed; renderApp(); };
+    // Listening Sidebar Skill Accordion & Navigation
+    const btnSbLsSkillAcc = document.getElementById("btn-sb-ls-skill-acc");
+    if (btnSbLsSkillAcc) btnSbLsSkillAcc.onclick = e => { e.stopPropagation(); state.sbLsSkillCollapsed = !state.sbLsSkillCollapsed; renderApp(); };
 
     document.querySelectorAll("[data-open-ls-qtype]").forEach(btn => {
       btn.onclick = e => {
@@ -5507,10 +5658,8 @@
         renderApp();
       };
     }
-    const btnTestsAcc = document.getElementById("btn-sb-tests-acc");
-    if (btnTestsAcc) btnTestsAcc.onclick = e => { e.stopPropagation(); state.sbTestsCollapsed = !state.sbTestsCollapsed; renderApp(); };
-    const btnQTypesAcc = document.getElementById("btn-sb-qtypes-acc");
-    if (btnQTypesAcc) btnQTypesAcc.onclick = e => { e.stopPropagation(); state.sbQTypesCollapsed = !state.sbQTypesCollapsed; renderApp(); };
+    const btnRdSkillAcc = document.getElementById("btn-sb-rd-skill-acc");
+    if (btnRdSkillAcc) btnRdSkillAcc.onclick = e => { e.stopPropagation(); state.sbRdSkillCollapsed = !state.sbRdSkillCollapsed; renderApp(); };
 
     const btnMobMenu = document.getElementById("ej-mobile-menu-btn");
     if (btnMobMenu) btnMobMenu.onclick = () => { state.mobileSidebarOpen = !state.mobileSidebarOpen; renderApp(); };
