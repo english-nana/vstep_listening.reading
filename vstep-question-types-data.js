@@ -3231,553 +3231,531 @@ window.VSTEP_QUESTION_TYPES = [
     "shortName": "Thái độ tác giả",
     "name": "Thái độ & Quan điểm tác giả (Attitude / Tone / Stance)",
     "frequency": "Đều đặn (~5–8% đề thi, thường ở câu cuối mỗi Part)",
-    "targetLevel": "B2 – C1",
-    "meaning": "Dạng câu hỏi đánh giá khả năng cảm nhận lập trường, thái độ hoặc giọng điệu tổng thể của tác giả (tích cực, tiêu cực, cân bằng, thận trọng hay hoài nghi) đối với vấn đề bàn luận trong bài.",
+    "targetLevel": "B1 – B2",
+    "meaning": "Dạng câu hỏi đánh giá khả năng cảm nhận lập trường, thái độ hoặc giọng điệu tổng thể của tác giả (ủng hộ, cân bằng, lo ngại, khích lệ hay hoài nghi) đối với vấn đề bàn luận trong bài.",
     "recognition": [
       "Chứa các từ khóa: [[author's / writer's attitude, overall stance, tone of the passage]], best describes the author's attitude...",
-      "4 phương án thường mở đầu bằng [[tính từ chỉ sắc thái]]: Balanced, Cautious, Sceptical, Admiring, Understanding, Critical, Indifferent..."
+      "4 phương án thường mở đầu bằng [[tính từ chỉ sắc thái]]: Supportive, Balanced, Encouraging, Appreciative, Concerned, Cautiously positive, Sceptical..."
     ],
     "sampleStems": [
-      "What is the writer's overall attitude towards...?",
+      "What is the author's overall attitude toward...?",
       "Which of the following best describes the author's attitude toward...?",
-      "What is the author's attitude toward claims about...?",
+      "What is the writer's attitude toward...?",
       "What is the tone of the passage?"
     ],
     "steps": [
       {
         "title": "Đọc kỹ Đoạn kết bài (và Đoạn mở bài) trước tiên",
-        "desc": "Tác giả bài đọc học thuật VSTEP gần như luôn thể hiện lập trường rõ nhất ở [[đoạn kết bài]] ('What remains is...', 'What emerges is...')."
+        "desc": "Tác giả bài đọc VSTEP gần như luôn thể hiện lập trường rõ nhất ở [[đoạn kết bài]] ('Overall...', 'In the end...', 'Every town should...')."
       },
       {
-        "title": "Gạch chân các từ chỉ sắc thái & mức độ (Hedging / Evaluative words)",
-        "desc": "Chú ý các cụm như [['however', 'though', 'remains tentative', 'not everyone agrees... still']] → dấu hiệu cái nhìn đa chiều, thận trọng."
+        "title": "Gạch chân các từ chỉ sắc thái & cảm xúc (Evaluative / Signal words)",
+        "desc": "Chú ý các cụm như [['strongly encourage', 'helpful tool', 'unfortunately', 'at the same time', 'question']] → dấu hiệu trực tiếp của thái độ tác giả."
       },
       {
-        "title": "Xác định nhóm thái độ: Ủng hộ thận trọng / Cân bằng / Hoài nghi / Cảm thông",
-        "desc": "Nếu bài nêu cả lợi ích lẫn rủi ro → [[Balanced / Cautiously positive]]. Nếu khen nhưng vẫn nêu tranh cãi → [[Admiring but aware...]]."
+        "title": "Xác định nhóm thái độ: Ủng hộ / Cân bằng / Lo ngại / Hoài nghi",
+        "desc": "Nếu bài khen rõ ràng → [[Supportive / Appreciative / Encouraging]]. Nếu nêu cả lợi ích lẫn hạn chế → [[Balanced / Cautiously positive]]. Nếu cảnh báo tác hại → [[Concerned]]."
       },
       {
         "title": "Loại ngay 2 nhóm đáp án 'cực đoan' và 'thờ ơ'",
-        "desc": "Các phương án như [[Indifferent (thờ ơ), Hostile, Entirely dismissive, Uncritical]] hầu như luôn sai trong bài học thuật VSTEP."
+        "desc": "Các phương án như [[Indifferent / Uninterested (thờ ơ), Angry, Completely against]] hầu như luôn sai nếu tác giả không thể hiện sự cực đoan."
       }
     ],
     "traps": [
-      "Bẫy 'Indifferent / Neutral' (Thờ ơ): Tác giả bỏ công viết bài phân tích dài 500–700 từ thì KHÔNG BAO GIỜ 'indifferent' (thờ ơ, không quan tâm)!",
-      "Bẫy một chiều (One-sided extreme): Nếu tác giả khen một nhân vật/nghiên cứu nhưng vẫn nêu rõ giới hạn hoặc tranh cãi, chọn 'Enthusiastic' hay 'Uncritical' sẽ sai; phải chọn phương án 2 vế cân bằng."
+      "Bẫy 'Indifferent / Uninterested / Neutral' (Thờ ơ): Tác giả bỏ công viết bài phân tích và đưa ra lời khuyên rõ ràng thì KHÔNG BAO GIỜ thờ ơ hay không có quan điểm!",
+      "Bẫy một chiều (One-sided extreme): Nếu tác giả nêu cả mặt tốt lẫn mặt hạn chế (dùng 'However', 'Yet', 'At the same time'), chọn đáp án chỉ khen hoặc chỉ chê sẽ sai; phải chọn phương án 2 vế cân bằng."
     ],
     "examples": [
       {
         "id": "qt-att-ex1",
-        "source": "VSTEP Owl - Đề 216 - Part 3",
-        "topic": "Violent Video Games and Aggression",
-        "topicVi": "Trò chơi điện tử bạo lực và hành vi hung hăng",
-        "level": "B2",
+        "source": "VSTEP Reading Studio - B1 Practice",
+        "topic": "Cycling to School and Work",
+        "topicVi": "Đạp xe đi học và đi làm",
+        "level": "B1",
         "excerpt": [
           {
-            "label": "Đoạn 5",
-            "en": "In the United States, youth violence declined substantially during the very decades in which violent games became most popular. This makes the claim that gaming is a major driver of real-world violence difficult to sustain.",
-            "vi": "Tại Mỹ, bạo lực thanh thiếu niên giảm mạnh trong chính những thập kỷ game bạo lực phổ biến nhất. Điều này khiến tuyên bố rằng chơi game là động lực chính gây bạo lực ngoài đời thực khó đứng vững.",
+            "label": "Đoạn 1 (Mở bài)",
+            "en": "Riding a bicycle to school or work is becoming a smart choice in many busy towns. Instead of sitting in slow traffic every morning, cyclists can enjoy fresh air and get gentle daily exercise at the same time. Cycling is also much cheaper than paying for fuel, parking, or monthly bus tickets.",
+            "vi": "Đạp xe đi học hoặc đi làm đang trở thành một lựa chọn thông minh ở nhiều thị trấn đông đúc. Thay vì ngồi kẹt trong dòng xe chậm chạp mỗi sáng, người đạp xe có thể tận hưởng không khí trong lành và tập thể dục nhẹ nhàng hằng ngày cùng lúc. Đạp xe cũng rẻ hơn nhiều so với việc trả tiền xăng, gửi xe hay vé xe buýt hằng tháng.",
             "sentences": [
               {
                 "id": "qt-att-ex1-p0-s0",
-                "en": "In the United States, youth violence declined substantially during the very decades in which violent games became most popular.",
-                "vi": "Tại Mỹ, bạo lực thanh thiếu niên giảm mạnh trong chính những thập kỷ game bạo lực phổ biến nhất."
+                "en": "Riding a bicycle to school or work is becoming a smart choice in many busy towns.",
+                "vi": "Đạp xe đi học hoặc đi làm đang trở thành một lựa chọn thông minh ở nhiều thị trấn đông đúc."
               },
               {
                 "id": "qt-att-ex1-p0-s1",
-                "en": "This makes the claim that gaming is a major driver of real-world violence difficult to sustain.",
-                "vi": "Điều này khiến tuyên bố rằng chơi game là động lực chính gây bạo lực ngoài đời thực khó đứng vững."
+                "en": "Instead of sitting in slow traffic every morning, cyclists can enjoy fresh air and get gentle daily exercise at the same time.",
+                "vi": "Thay vì ngồi kẹt trong dòng xe chậm chạp mỗi sáng, người đạp xe có thể tận hưởng không khí trong lành và tập thể dục nhẹ nhàng hằng ngày cùng lúc."
+              },
+              {
+                "id": "qt-att-ex1-p0-s2",
+                "en": "Cycling is also much cheaper than paying for fuel, parking, or monthly bus tickets.",
+                "vi": "Đạp xe cũng rẻ hơn nhiều so với việc trả tiền xăng, gửi xe hay vé xe buýt hằng tháng."
               }
             ]
           },
           {
-            "label": "Đoạn 7 (Kết bài)",
-            "en": "What emerges is not a simple verdict but a narrower, more defensible conclusion. Violent games may produce small, short-lived increases in mild aggression under certain conditions, though even this remains contested; evidence that they turn otherwise peaceful people violent is, at present, lacking.",
-            "vi": "Điều rút ra không phải là một phán quyết đơn giản mà là một kết luận hẹp hơn, có cơ sở hơn. Game bạo lực có thể tạo ra sự gia tăng nhỏ, ngắn hạn về tính hung hăng nhẹ trong một số điều kiện nhất định, dù ngay cả điều này vẫn còn tranh cãi; còn bằng chứng cho thấy chúng biến người hiền hòa thành kẻ bạo lực thì hiện nay đang thiếu.",
+            "label": "Đoạn 2 (Kết bài)",
+            "en": "Of course, cities need to build safe bike lanes and clean parking racks so more residents feel comfortable riding. With these simple improvements, cycling is a wonderful habit that I strongly encourage more people to try.",
+            "vi": "Tất nhiên, các thành phố cần xây dựng làn xe đạp an toàn và giá để xe sạch sẽ để nhiều người dân cảm thấy yên tâm khi đi xe. Với những cải thiện đơn giản này, đạp xe là một thói quen tuyệt vời mà tôi rất khuyến khích nhiều người thử áp dụng.",
             "sentences": [
               {
                 "id": "qt-att-ex1-p1-s0",
-                "en": "What emerges is not a simple verdict but a narrower, more defensible conclusion.",
-                "vi": "Điều rút ra không phải là một phán quyết đơn giản mà là một kết luận hẹp hơn, có cơ sở hơn."
+                "en": "Of course, cities need to build safe bike lanes and clean parking racks so more residents feel comfortable riding.",
+                "vi": "Tất nhiên, các thành phố cần xây dựng làn xe đạp an toàn và giá để xe sạch sẽ để nhiều người dân cảm thấy yên tâm khi đi xe."
               },
               {
                 "id": "qt-att-ex1-p1-s1",
-                "en": "Violent games may produce small, short-lived increases in mild aggression under certain conditions, though even this remains contested; evidence that they turn otherwise peaceful people violent is, at present, lacking.",
-                "vi": "Game bạo lực có thể tạo ra sự gia tăng nhỏ, ngắn hạn về tính hung hăng nhẹ trong một số điều kiện nhất định, dù ngay cả điều này vẫn còn tranh cãi; còn bằng chứng cho thấy chúng biến người hiền hòa thành kẻ bạo lực thì hiện nay đang thiếu."
+                "en": "With these simple improvements, cycling is a wonderful habit that I strongly encourage more people to try.",
+                "vi": "Với những cải thiện đơn giản này, đạp xe là một thói quen tuyệt vời mà tôi rất khuyến khích nhiều người thử áp dụng."
               }
             ]
           }
         ],
-        "evidenceText": "Violent games may produce small, short-lived increases in mild aggression under certain conditions, though even this remains contested; evidence that they turn otherwise peaceful people violent is, at present, lacking.",
-        "highlightTarget": "lacking",
-        "question": "What is the writer's overall attitude towards the claim that violent games cause violence?",
+        "evidenceText": "With these simple improvements, cycling is a wonderful habit that I strongly encourage more people to try.",
+        "highlightTarget": "strongly encourage",
+        "question": "What is the author's overall attitude toward cycling to school or work?",
         "options": [
           {
             "letter": "A",
-            "text": "Entirely dismissive of any research linking games to aggression"
+            "text": "Supportive, encouraging more people to try cycling"
           },
           {
             "letter": "B",
-            "text": "Sceptical, while acknowledging that minor effects remain possible"
+            "text": "Negative, warning that cycling is too dangerous for students"
           },
           {
             "letter": "C",
-            "text": "Strongly supportive of banning violent games for all minors"
+            "text": "Uninterested, giving no clear opinion about cycling"
           },
           {
             "letter": "D",
-            "text": "Mainly concerned about how much time young people spend gaming"
+            "text": "Angry, blaming cyclists for causing traffic jams"
           }
         ],
-        "answer": "B",
+        "answer": "A",
         "analysisSteps": [
-          "Bước 1 (Đọc Đoạn kết): Tác giả nhấn mạnh bằng chứng rằng game biến người hiền thành kẻ bạo lực 'is, at present, lacking' → thể hiện sự hoài nghi (Sceptical).",
-          "Bước 2 (Chú ý vế nhượng bộ): Tác giả vẫn thừa nhận 'may produce small, short-lived increases in mild aggression' → vẫn công nhận khả năng có tác động nhỏ ('minor effects remain possible').",
-          "Bước 3 (Loại trừ cực đoan): A sai vì 'Entirely dismissive of any research' phủ định sạch trơn; C sai vì bài không kêu gọi cấm; D lệch chủ đề.",
-          "Bước 4 (Chọn đáp án): B phản ánh trọn vẹn cả 2 vế sắc thái của Đoạn kết → Chọn B."
+          "Bước 1 (Soi từ sắc thái tích cực): Tác giả gọi đạp xe là 'a smart choice' (lựa chọn thông minh), liệt kê nhiều lợi ích (khỏe, tiết kiệm, hít thở khí trời) và khen là 'a wonderful habit' (thói quen tuyệt vời).",
+          "Bước 2 (Đọc câu kết): Tác giả khẳng định trực tiếp 'I strongly encourage more people to try' → thái độ ủng hộ, khuyến khích rõ ràng ('Supportive, encouraging').",
+          "Bước 3 (Loại trừ): B và D mang sắc thái tiêu cực/tức giận (ngược hẳn nội dung bài); C sai vì tác giả thể hiện quan điểm rất rõ → Chọn A."
         ]
       },
       {
         "id": "qt-att-ex2",
-        "source": "VSTEP Owl - Đề 215 - Part 3",
-        "topic": "Sydney's Sulphur-Crested Cockatoos",
-        "topicVi": "Loài vẹt mào vàng thông minh ở Sydney",
-        "level": "B2",
+        "source": "VSTEP Reading Studio - B1 Practice",
+        "topic": "Online Shopping Today",
+        "topicVi": "Mua sắm trực tuyến ngày nay",
+        "level": "B1",
         "excerpt": [
           {
-            "label": "Đoạn 1 (Mở bài)",
-            "en": "To behavioural ecologists, however, it has become something considerably more interesting. These birds in Sydney have provided what some researchers regard as among the clearest evidence yet that animals other than primates can develop and pass on local traditions.",
-            "vi": "Tuy nhiên, với các nhà sinh thái học hành vi, hiện tượng này lại trở nên thú vị hơn rất nhiều. Đàn chim ở Sydney đã cung cấp điều mà một số nhà nghiên cứu xem là bằng chứng rõ ràng nhất từ trước tới nay rằng động vật ngoài linh trưởng vẫn có thể tạo dựng và truyền lại truyền thống địa phương.",
+            "label": "Đoạn 1",
+            "en": "Online shopping has made daily life much easier for millions of busy people. With just a few clicks on a phone, shoppers can compare prices from different stores and have items delivered right to their front door.",
+            "vi": "Mua sắm trực tuyến đã giúp cuộc sống hằng ngày trở nên dễ dàng hơn nhiều đối với hàng triệu người bận rộn. Chỉ với vài thao tác trên điện thoại, người mua có thể so sánh giá từ nhiều cửa hàng khác nhau và nhận hàng giao tận cửa.",
             "sentences": [
               {
                 "id": "qt-att-ex2-p0-s0",
-                "en": "To behavioural ecologists, however, it has become something considerably more interesting.",
-                "vi": "Tuy nhiên, với các nhà sinh thái học hành vi, hiện tượng này lại trở nên thú vị hơn rất nhiều."
+                "en": "Online shopping has made daily life much easier for millions of busy people.",
+                "vi": "Mua sắm trực tuyến đã giúp cuộc sống hằng ngày trở nên dễ dàng hơn nhiều đối với hàng triệu người bận rộn."
               },
               {
                 "id": "qt-att-ex2-p0-s1",
-                "en": "These birds in Sydney have provided what some researchers regard as among the clearest evidence yet that animals other than primates can develop and pass on local traditions.",
-                "vi": "Đàn chim ở Sydney đã cung cấp điều mà một số nhà nghiên cứu xem là bằng chứng rõ ràng nhất từ trước tới nay rằng động vật ngoài linh trưởng vẫn có thể tạo dựng và truyền lại truyền thống địa phương."
+                "en": "With just a few clicks on a phone, shoppers can compare prices from different stores and have items delivered right to their front door.",
+                "vi": "Chỉ với vài thao tác trên điện thoại, người mua có thể so sánh giá từ nhiều cửa hàng khác nhau và nhận hàng giao tận cửa."
               }
             ]
           },
           {
-            "label": "Đoạn 5 (Kết phân tích hành vi)",
-            "en": "Observers noted that birds would sometimes wait in line at a fountain even when a natural water source was close by. This has led some researchers to speculate that the activity may carry a social dimension rather than being driven purely by thirst, though such interpretations remain tentative.",
-            "vi": "Người quan sát nhận thấy chim đôi khi xếp hàng ở vòi nước uống ngay cả khi có nguồn nước tự nhiên kế bên. Điều này khiến một số nhà nghiên cứu suy đoán hoạt động này có thể mang chiều kích xã hội chứ không chỉ do khát, dù các cách diễn giải như vậy vẫn mang tính thăm dò.",
+            "label": "Đoạn 2 (Kết bài)",
+            "en": "At the same time, buying online has clear downsides. Customers cannot touch the fabric or try on clothes before paying, and some products look quite different from their photos. Overall, online shopping is a helpful tool, as long as buyers read reviews carefully and check return policies.",
+            "vi": "Đồng thời, mua hàng trực tuyến cũng có những mặt hạn chế rõ rệt. Khách hàng không thể chạm vào chất vải hay thử quần áo trước khi trả tiền, và một số sản phẩm trông khá khác so với ảnh chụp. Nhìn chung, mua sắm trực tuyến là một công cụ hữu ích, miễn là người mua đọc kỹ đánh giá và kiểm tra chính sách đổi trả.",
             "sentences": [
               {
                 "id": "qt-att-ex2-p1-s0",
-                "en": "Observers noted that birds would sometimes wait in line at a fountain even when a natural water source was close by.",
-                "vi": "Người quan sát nhận thấy chim đôi khi xếp hàng ở vòi nước uống ngay cả khi có nguồn nước tự nhiên kế bên."
+                "en": "At the same time, buying online has clear downsides.",
+                "vi": "Đồng thời, mua hàng trực tuyến cũng có những mặt hạn chế rõ rệt."
               },
               {
                 "id": "qt-att-ex2-p1-s1",
-                "en": "This has led some researchers to speculate that the activity may carry a social dimension rather than being driven purely by thirst, though such interpretations remain tentative.",
-                "vi": "Điều này khiến một số nhà nghiên cứu suy đoán hoạt động này có thể mang chiều kích xã hội chứ không chỉ do khát, dù các cách diễn giải như vậy vẫn mang tính thăm dò."
+                "en": "Customers cannot touch the fabric or try on clothes before paying, and some products look quite different from their photos.",
+                "vi": "Khách hàng không thể chạm vào chất vải hay thử quần áo trước khi trả tiền, và một số sản phẩm trông khá khác so với ảnh chụp."
+              },
+              {
+                "id": "qt-att-ex2-p1-s2",
+                "en": "Overall, online shopping is a helpful tool, as long as buyers read reviews carefully and check return policies.",
+                "vi": "Nhìn chung, mua sắm trực tuyến là một công cụ hữu ích, miễn là người mua đọc kỹ đánh giá và kiểm tra chính sách đổi trả."
               }
             ]
           }
         ],
-        "evidenceText": "This has led some researchers to speculate that the activity may carry a social dimension rather than being driven purely by thirst, though such interpretations remain tentative.",
-        "highlightTarget": "remain tentative",
-        "question": "What is the writer's overall attitude towards the cockatoos' behaviour?",
+        "evidenceText": "Overall, online shopping is a helpful tool, as long as buyers read reviews carefully and check return policies.",
+        "highlightTarget": "helpful tool",
+        "question": "Which of the following best describes the author's attitude toward online shopping?",
         "options": [
           {
             "letter": "A",
-            "text": "Openly sympathetic to residents frustrated by scattered rubbish"
+            "text": "Completely against buying anything on the internet"
           },
           {
             "letter": "B",
-            "text": "Impressed, though careful not to overstate what it proves"
+            "text": "Balanced, recognizing both its benefits and its drawbacks"
           },
           {
             "letter": "C",
-            "text": "Dismissive of claims that parrots possess real intelligence"
+            "text": "Amazed that physical stores are still open today"
           },
           {
             "letter": "D",
-            "text": "Mainly concerned about declining species such as orange-bellied parrots"
+            "text": "Careless, ignoring the problems that online buyers face"
           }
         ],
         "answer": "B",
         "analysisSteps": [
-          "Bước 1 (Soi từ sắc thái tích cực): Đoạn 1 dùng 'considerably more interesting', 'among the clearest evidence yet' → tác giả tỏ ra ấn tượng ('Impressed').",
-          "Bước 2 (Soi từ thận trọng): Đoạn 5 dùng 'speculate', 'may carry', 'though such interpretations remain tentative' → tác giả rất cẩn trọng, không phóng đại kết luận ('careful not to overstate').",
-          "Bước 3 (Loại trừ): A lệch trọng tâm; C ngược hẳn ý bài; D chỉ là 1 chi tiết phụ.",
-          "Bước 4 (Kết luận): Đáp án B nắm đúng cả hai tầng sắc thái → Chọn B."
+          "Bước 1 (Nhìn cấu trúc 2 mặt): Đoạn 1 nêu lợi ích ('much easier', 'compare prices', 'delivered right to their front door'); Đoạn 2 mở đầu bằng 'At the same time, buying online has clear downsides' để nêu hạn chế.",
+          "Bước 2 (Đọc câu chốt): 'Overall, online shopping is a helpful tool, as long as buyers read reviews carefully...' → cái nhìn công bằng, ghi nhận cả điểm tốt lẫn điểm hạn chế ('Balanced').",
+          "Bước 3 (Loại trừ): A cực đoan ('Completely against'); C không có trong bài; D sai ngược vì tác giả đã nêu rõ các vấn đề của người mua → Chọn B."
         ]
       },
       {
         "id": "qt-att-ex3",
-        "source": "VSTEP Owl - Đề 212 - Part 1",
-        "topic": "Ada Lovelace and Early Computing",
-        "topicVi": "Ada Lovelace và lịch sử máy tính",
-        "level": "B1",
+        "source": "VSTEP Reading Studio - B1–B2 Practice",
+        "topic": "Learning a Foreign Language as an Adult",
+        "topicVi": "Học ngoại ngữ khi đã trưởng thành",
+        "level": "B1–B2",
         "excerpt": [
           {
-            "label": "Đoạn 4",
-            "en": "Ada also made a bigger point. She suggested that the Engine might one day work with music, not only with numbers. At the time, that idea was very unusual, and it is one reason why she is still admired today.",
-            "vi": "Ada còn đưa ra một nhận định lớn hơn. Bà gợi ý rằng một ngày nào đó cỗ Máy có thể xử lý cả âm nhạc chứ không chỉ các con số. Vào thời điểm ấy, ý tưởng đó rất khác thường và là một lý do khiến bà vẫn được ngưỡng mộ cho tới ngày nay.",
+            "label": "Đoạn 1",
+            "en": "Many people believe that only young children can learn a second language well, so adults often feel shy and give up before they really begin. This common belief, however, overlooks the real strengths that older learners bring to the classroom.",
+            "vi": "Nhiều người tin rằng chỉ trẻ nhỏ mới có thể học tốt ngoại ngữ thứ hai, vì vậy người lớn thường ngại ngùng và bỏ cuộc trước khi thực sự bắt đầu. Tuy nhiên, niềm tin phổ biến này lại bỏ qua những thế mạnh thực sự mà người học lớn tuổi mang vào lớp học.",
             "sentences": [
               {
                 "id": "qt-att-ex3-p0-s0",
-                "en": "Ada also made a bigger point.",
-                "vi": "Ada còn đưa ra một nhận định lớn hơn."
+                "en": "Many people believe that only young children can learn a second language well, so adults often feel shy and give up before they really begin.",
+                "vi": "Nhiều người tin rằng chỉ trẻ nhỏ mới có thể học tốt ngoại ngữ thứ hai, vì vậy người lớn thường ngại ngùng và bỏ cuộc trước khi thực sự bắt đầu."
               },
               {
                 "id": "qt-att-ex3-p0-s1",
-                "en": "She suggested that the Engine might one day work with music, not only with numbers.",
-                "vi": "Bà gợi ý rằng một ngày nào đó cỗ Máy có thể xử lý cả âm nhạc chứ không chỉ các con số."
-              },
-              {
-                "id": "qt-att-ex3-p0-s2",
-                "en": "At the time, that idea was very unusual, and it is one reason why she is still admired today.",
-                "vi": "Vào thời điểm ấy, ý tưởng đó rất khác thường và là một lý do khiến bà vẫn được ngưỡng mộ cho tới ngày nay."
+                "en": "This common belief, however, overlooks the real strengths that older learners bring to the classroom.",
+                "vi": "Tuy nhiên, niềm tin phổ biến này lại bỏ qua những thế mạnh thực sự mà người học lớn tuổi mang vào lớp học."
               }
             ]
           },
           {
-            "label": "Đoạn 5 (Kết bài)",
-            "en": "Not everyone agrees that she deserves the title of first programmer, since much of the machine's design came from Babbage. Still, few people doubt that she understood the true possibilities of computing earlier than most of her colleagues.",
-            "vi": "Không phải ai cũng đồng ý rằng bà xứng đáng với danh hiệu lập trình viên đầu tiên, vì phần lớn thiết kế cỗ máy đến từ Babbage. Dẫu vậy, ít ai nghi ngờ rằng bà đã hiểu được tiềm năng thực sự của điện toán sớm hơn hầu hết các đồng nghiệp cùng thời.",
+            "label": "Đoạn 2 (Kết bài)",
+            "en": "Adults already know how to plan their study time, ask clear questions, and connect new words to real-life experiences. Although progress may feel slow in the first few months, anyone who practices a little every day can become a confident speaker and enjoy new opportunities.",
+            "vi": "Người lớn đã biết cách lên kế hoạch thời gian học, đặt câu hỏi rõ ràng và liên hệ từ mới với trải nghiệm đời thực. Dù tiến bộ có thể hơi chậm trong vài tháng đầu, bất kỳ ai luyện tập một chút mỗi ngày đều có thể giao tiếp tự tin và đón nhận những cơ hội mới.",
             "sentences": [
               {
                 "id": "qt-att-ex3-p1-s0",
-                "en": "Not everyone agrees that she deserves the title of first programmer, since much of the machine's design came from Babbage.",
-                "vi": "Không phải ai cũng đồng ý rằng bà xứng đáng với danh hiệu lập trình viên đầu tiên, vì phần lớn thiết kế cỗ máy đến từ Babbage."
+                "en": "Adults already know how to plan their study time, ask clear questions, and connect new words to real-life experiences.",
+                "vi": "Người lớn đã biết cách lên kế hoạch thời gian học, đặt câu hỏi rõ ràng và liên hệ từ mới với trải nghiệm đời thực."
               },
               {
                 "id": "qt-att-ex3-p1-s1",
-                "en": "Still, few people doubt that she understood the true possibilities of computing earlier than most of her colleagues.",
-                "vi": "Dẫu vậy, ít ai nghi ngờ rằng bà đã hiểu được tiềm năng thực sự của điện toán sớm hơn hầu hết các đồng nghiệp cùng thời."
+                "en": "Although progress may feel slow in the first few months, anyone who practices a little every day can become a confident speaker and enjoy new opportunities.",
+                "vi": "Dù tiến bộ có thể hơi chậm trong vài tháng đầu, bất kỳ ai luyện tập một chút mỗi ngày đều có thể giao tiếp tự tin và đón nhận những cơ hội mới."
               }
             ]
           }
         ],
-        "evidenceText": "Not everyone agrees that she deserves the title of first programmer, since much of the machine's design came from Babbage. Still, few people doubt that she understood the true possibilities of computing earlier than most of her colleagues.",
-        "highlightTarget": "admired",
-        "question": "What is the author's attitude toward Ada Lovelace?",
+        "evidenceText": "Although progress may feel slow in the first few months, anyone who practices a little every day can become a confident speaker and enjoy new opportunities.",
+        "highlightTarget": "confident speaker",
+        "question": "What is the writer's attitude toward adults learning a foreign language?",
         "options": [
           {
             "letter": "A",
-            "text": "Critical, blaming her for the failure of the machine"
+            "text": "Doubtful, thinking most adults are too busy to succeed"
           },
           {
             "letter": "B",
-            "text": "Enthusiastic, claiming she invented the modern computer"
+            "text": "Critical, blaming adults for not learning languages earlier"
           },
           {
             "letter": "C",
-            "text": "Admiring but aware that her title is debated"
+            "text": "Encouraging, believing adults can succeed with regular practice"
           },
           {
             "letter": "D",
-            "text": "Neutral, giving no opinion about her importance"
+            "text": "Neutral, refusing to say whether adults can learn well"
           }
         ],
         "answer": "C",
         "analysisSteps": [
-          "Bước 1 (Soi sắc thái khen ngợi): Tác giả nhắc việc bà 'is still admired today' và 'few people doubt that she understood the true possibilities of computing earlier' → thái độ ngưỡng mộ ('Admiring').",
-          "Bước 2 (Soi vế khách quan): Đồng thời tác giả thừa nhận rõ 'Not everyone agrees that she deserves the title of first programmer' → biết rõ danh hiệu của bà còn tranh luận ('aware that her title is debated').",
-          "Bước 3 (Loại trừ): A sai ngược (bài không đổ lỗi cho Ada); B phóng đại (bà không phát minh máy tính hiện đại); D sai vì tác giả có đánh giá rõ ràng về tầm quan trọng của bà → Chọn C."
+          "Bước 1 (Soi câu phản bác định kiến): Đoạn 1 nhấn mạnh người lớn có 'real strengths' (thế mạnh thực sự) khi học ngoại ngữ.",
+          "Bước 2 (Đọc câu kết): 'anyone who practices a little every day can become a confident speaker and enjoy new opportunities' → giọng điệu động viên, khích lệ ('Encouraging').",
+          "Bước 3 (Loại trừ): A và B mang nghĩa hoài nghi/chỉ trích (trái ngược ý tác giả); D sai vì tác giả bày tỏ niềm tin rất rõ → Chọn C."
         ]
       }
     ],
     "exercises": [
       {
         "id": "qt-att-pr1",
-        "source": "VSTEP Owl - Đề 211 - Part 2",
-        "topic": "Effects of Video Games on Children",
-        "topicVi": "Tác động của trò chơi điện tử đối với trẻ em",
+        "source": "VSTEP Reading Studio - B1 Practice",
+        "topic": "Public Libraries in Modern Towns",
+        "topicVi": "Thư viện công cộng ở các thị trấn hiện đại",
+        "level": "B1",
+        "excerpt": [
+          {
+            "label": "Đoạn 1",
+            "en": "Even in the age of smartphones and e-books, local public libraries continue to play an invaluable role in community life. They offer free books, quiet desks for students, and reliable internet access for anyone who cannot afford it at home.",
+            "vi": "Ngay cả trong thời đại điện thoại thông minh và sách điện tử, các thư viện công cộng địa phương vẫn đóng một vai trò vô giá trong đời sống cộng đồng. Nơi đây cung cấp sách miễn phí, bàn học yên tĩnh cho học sinh và kết nối internet ổn định cho bất kỳ ai không đủ điều kiện lắp mạng tại nhà.",
+            "sentences": [
+              {
+                "id": "qt-att-pr1-p0-s0",
+                "en": "Even in the age of smartphones and e-books, local public libraries continue to play an invaluable role in community life.",
+                "vi": "Ngay cả trong thời đại điện thoại thông minh và sách điện tử, các thư viện công cộng địa phương vẫn đóng một vai trò vô giá trong đời sống cộng đồng."
+              },
+              {
+                "id": "qt-att-pr1-p0-s1",
+                "en": "They offer free books, quiet desks for students, and reliable internet access for anyone who cannot afford it at home.",
+                "vi": "Nơi đây cung cấp sách miễn phí, bàn học yên tĩnh cho học sinh và kết nối internet ổn định cho bất kỳ ai không đủ điều kiện lắp mạng tại nhà."
+              }
+            ]
+          },
+          {
+            "label": "Đoạn 2 (Kết bài)",
+            "en": "More than just buildings full of shelves, libraries are welcoming places where children discover the joy of reading and older residents meet friendly faces. Every town should be proud of its library and continue to invest in keeping its doors open.",
+            "vi": "Hơn cả những tòa nhà đầy kệ sách, thư viện là không gian thân thiện nơi trẻ em khám phá niềm vui đọc sách và người cao tuổi gặp gỡ những gương mặt thân quen. Mỗi thị trấn đều nên tự hào về thư viện của mình và tiếp tục đầu tư để giữ cho nơi ấy luôn mở cửa.",
+            "sentences": [
+              {
+                "id": "qt-att-pr1-p1-s0",
+                "en": "More than just buildings full of shelves, libraries are welcoming places where children discover the joy of reading and older residents meet friendly faces.",
+                "vi": "Hơn cả những tòa nhà đầy kệ sách, thư viện là không gian thân thiện nơi trẻ em khám phá niềm vui đọc sách và người cao tuổi gặp gỡ những gương mặt thân quen."
+              },
+              {
+                "id": "qt-att-pr1-p1-s1",
+                "en": "Every town should be proud of its library and continue to invest in keeping its doors open.",
+                "vi": "Mỗi thị trấn đều nên tự hào về thư viện của mình và tiếp tục đầu tư để giữ cho nơi ấy luôn mở cửa."
+              }
+            ]
+          }
+        ],
+        "evidenceText": "Every town should be proud of its library and continue to invest in keeping its doors open.",
+        "highlightTarget": "proud",
+        "question": "What is the author's attitude toward public libraries?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Worried that libraries spend too much money on old books"
+          },
+          {
+            "letter": "B",
+            "text": "Appreciative, valuing their role and urging continued support"
+          },
+          {
+            "letter": "C",
+            "text": "Indifferent, showing no strong feelings about their future"
+          },
+          {
+            "letter": "D",
+            "text": "Convinced that smartphones will soon replace every library"
+          }
+        ],
+        "answer": "B",
+        "explain": "Tác giả dùng các từ khen trân trọng như 'invaluable role' (vai trò vô giá), 'welcoming places' và kêu gọi 'be proud of its library and continue to invest' → Thái độ trân trọng và kêu gọi tiếp tục ủng hộ ('Appreciative, valuing their role and urging continued support') → Chọn B."
+      },
+      {
+        "id": "qt-att-pr2",
+        "source": "VSTEP Reading Studio - B1 Practice",
+        "topic": "Using Phones Before Bedtime",
+        "topicVi": "Dùng điện thoại trước giờ đi ngủ",
+        "level": "B1",
+        "excerpt": [
+          {
+            "label": "Đoạn 1",
+            "en": "Checking social media or watching short videos in bed has become a nightly habit for many teenagers and young adults. Unfortunately, this seemingly harmless habit is quietly harming their sleep.",
+            "vi": "Lướt mạng xã hội hoặc xem video ngắn trên giường đã trở thành thói quen hằng đêm của nhiều thanh thiếu niên và người trẻ. Thật không may, thói quen tưởng chừng vô hại này đang âm thầm làm tổn hại giấc ngủ của họ.",
+            "sentences": [
+              {
+                "id": "qt-att-pr2-p0-s0",
+                "en": "Checking social media or watching short videos in bed has become a nightly habit for many teenagers and young adults.",
+                "vi": "Lướt mạng xã hội hoặc xem video ngắn trên giường đã trở thành thói quen hằng đêm của nhiều thanh thiếu niên và người trẻ."
+              },
+              {
+                "id": "qt-att-pr2-p0-s1",
+                "en": "Unfortunately, this seemingly harmless habit is quietly harming their sleep.",
+                "vi": "Thật không may, thói quen tưởng chừng vô hại này đang âm thầm làm tổn hại giấc ngủ của họ."
+              }
+            ]
+          },
+          {
+            "label": "Đoạn 2 (Kết bài)",
+            "en": "Bright screens keep the brain awake late at night, making it harder to fall asleep and leaving students exhausted the next morning. Without enough rest, it is difficult to concentrate in class or stay in a good mood, so turning off phones thirty minutes before sleep is a change we urgently need to make.",
+            "vi": "Màn hình sáng khiến não bộ tỉnh táo đến khuya, làm khó đi vào giấc ngủ và khiến học sinh kiệt sức vào sáng hôm sau. Nếu không nghỉ ngơi đủ, rất khó tập trung trên lớp hay giữ tâm trạng tốt, vì vậy tắt điện thoại trước khi ngủ ba mươi phút là sự thay đổi chúng ta rất cần thực hiện ngay.",
+            "sentences": [
+              {
+                "id": "qt-att-pr2-p1-s0",
+                "en": "Bright screens keep the brain awake late at night, making it harder to fall asleep and leaving students exhausted the next morning.",
+                "vi": "Màn hình sáng khiến não bộ tỉnh táo đến khuya, làm khó đi vào giấc ngủ và khiến học sinh kiệt sức vào sáng hôm sau."
+              },
+              {
+                "id": "qt-att-pr2-p1-s1",
+                "en": "Without enough rest, it is difficult to concentrate in class or stay in a good mood, so turning off phones thirty minutes before sleep is a change we urgently need to make.",
+                "vi": "Nếu không nghỉ ngơi đủ, rất khó tập trung trên lớp hay giữ tâm trạng tốt, vì vậy tắt điện thoại trước khi ngủ ba mươi phút là sự thay đổi chúng ta rất cần thực hiện ngay."
+              }
+            ]
+          }
+        ],
+        "evidenceText": "Without enough rest, it is difficult to concentrate in class or stay in a good mood, so turning off phones thirty minutes before sleep is a change we urgently need to make.",
+        "highlightTarget": "urgently need",
+        "question": "Which of the following best describes the writer's attitude toward using phones before bed?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Amused, treating late-night phone use as a funny trend"
+          },
+          {
+            "letter": "B",
+            "text": "Supportive, saying short videos help students relax faster"
+          },
+          {
+            "letter": "C",
+            "text": "Concerned, warning that the habit seriously affects sleep and focus"
+          },
+          {
+            "letter": "D",
+            "text": "Uncertain, claiming scientists do not know how screens affect sleep"
+          }
+        ],
+        "answer": "C",
+        "explain": "Tác giả dùng các từ cảnh báo rõ rệt như 'Unfortunately', 'harming their sleep', 'exhausted', 'difficult to concentrate' và nhấn mạnh 'a change we urgently need to make' → Thái độ lo ngại ('Concerned') → Chọn C."
+      },
+      {
+        "id": "qt-att-pr3",
+        "source": "VSTEP Reading Studio - B1–B2 Practice",
+        "topic": "Working from Home",
+        "topicVi": "Làm việc tại nhà",
         "level": "B1–B2",
         "excerpt": [
           {
             "label": "Đoạn 1",
-            "en": "For decades, games have been blamed for distracting children from homework, friends, and fresh air, and headlines still tend to emphasize the risks. Yet a growing body of research suggests that the picture is more balanced than the stereotype implies. When games are chosen carefully and played in moderation, they may contribute to children's development in ways that go well beyond entertainment.",
-            "vi": "Suốt nhiều thập kỷ, trò chơi bị đổ lỗi vì làm trẻ sao nhãng bài tập, bạn bè và không khí ngoài trời, và các tiêu đề báo chí vẫn hay nhấn mạnh rủi ro. Tuy nhiên, ngày càng nhiều nghiên cứu cho thấy bức tranh cân bằng hơn so với định kiến. Khi trò chơi được chọn lựa kỹ và chơi điều độ, chúng có thể góp phần vào sự phát triển của trẻ vượt xa giải trí đơn thuần.",
-            "sentences": [
-              {
-                "id": "qt-att-pr1-p0-s0",
-                "en": "For decades, games have been blamed for distracting children from homework, friends, and fresh air, and headlines still tend to emphasize the risks.",
-                "vi": "Suốt nhiều thập kỷ, trò chơi bị đổ lỗi vì làm trẻ sao nhãng bài tập, bạn bè và không khí ngoài trời, và các tiêu đề báo chí vẫn hay nhấn mạnh rủi ro."
-              },
-              {
-                "id": "qt-att-pr1-p0-s1",
-                "en": "Yet a growing body of research suggests that the picture is more balanced than the stereotype implies.",
-                "vi": "Tuy nhiên, ngày càng nhiều nghiên cứu cho thấy bức tranh cân bằng hơn so với định kiến."
-              },
-              {
-                "id": "qt-att-pr1-p0-s2",
-                "en": "When games are chosen carefully and played in moderation, they may contribute to children's development in ways that go well beyond entertainment.",
-                "vi": "Khi trò chơi được chọn lựa kỹ và chơi điều độ, chúng có thể góp phần vào sự phát triển của trẻ vượt xa giải trí đơn thuần."
-              }
-            ]
-          },
-          {
-            "label": "Đoạn 7",
-            "en": "None of this means that more play is always better. Health organizations recognize that a small minority of players develop problematic habits, and excessive late-night play can damage sleep and school performance. Only when parents choose age-appropriate titles, set sensible limits, and show interest in what their children play do the benefits described above seem likely to outweigh the costs.",
-            "vi": "Không điều nào trong số đó có nghĩa chơi càng nhiều càng tốt. Các tổ chức y tế ghi nhận một nhóm nhỏ người chơi hình thành thói quen có vấn đề, và việc chơi quá khuya có thể hại giấc ngủ lẫn kết quả học tập. Chỉ khi phụ huynh chọn game phù hợp độ tuổi, đặt giới hạn hợp lý và quan tâm tới thứ con chơi thì lợi ích mới có khả năng vượt trội hơn chi phí.",
-            "sentences": [
-              {
-                "id": "qt-att-pr1-p1-s0",
-                "en": "None of this means that more play is always better.",
-                "vi": "Không điều nào trong số đó có nghĩa chơi càng nhiều càng tốt."
-              },
-              {
-                "id": "qt-att-pr1-p1-s1",
-                "en": "Health organizations recognize that a small minority of players develop problematic habits, and excessive late-night play can damage sleep and school performance.",
-                "vi": "Các tổ chức y tế ghi nhận một nhóm nhỏ người chơi hình thành thói quen có vấn đề, và việc chơi quá khuya có thể hại giấc ngủ lẫn kết quả học tập."
-              },
-              {
-                "id": "qt-att-pr1-p1-s2",
-                "en": "Only when parents choose age-appropriate titles, set sensible limits, and show interest in what their children play do the benefits described above seem likely to outweigh the costs.",
-                "vi": "Chỉ khi phụ huynh chọn game phù hợp độ tuổi, đặt giới hạn hợp lý và quan tâm tới thứ con chơi thì lợi ích mới có khả năng vượt trội hơn chi phí."
-              }
-            ]
-          }
-        ],
-        "evidenceText": "When games are chosen carefully and played in moderation, they may contribute to children's development in ways that go well beyond entertainment.",
-        "highlightTarget": "balanced",
-        "question": "Which of the following best describes the author's attitude toward children's games?",
-        "options": [
-          {
-            "letter": "A",
-            "text": "Cautiously positive, noting benefits as well as risks"
-          },
-          {
-            "letter": "B",
-            "text": "Strongly negative, warning parents to ban games"
-          },
-          {
-            "letter": "C",
-            "text": "Indifferent, offering no view on whether games are useful"
-          },
-          {
-            "letter": "D",
-            "text": "Uncritical, presenting games as helpful in every situation"
-          }
-        ],
-        "answer": "A",
-        "explain": "Tác giả ghi nhận trò chơi có thể hỗ trợ phát triển của trẻ khi chơi điều độ (tích cực) nhưng đồng thời cảnh báo tác hại khi chơi quá mức ở Đoạn 7 (thận trọng) → 'Cautiously positive, noting benefits as well as risks' (A). B, C, D đều cực đoan hoặc thờ ơ."
-      },
-      {
-        "id": "qt-att-pr2",
-        "source": "VSTEP Owl - Đề 212 - Part 3",
-        "topic": "Changing Career Choices and Marketing",
-        "topicVi": "Lựa chọn nghề nghiệp của thế hệ lao động trẻ",
-        "level": "B2",
-        "excerpt": [
-          {
-            "label": "Đoạn 3",
-            "en": "The criteria for choosing have shifted along with the jobs. Surveys of young workers in several countries suggest that pay still matters, yet many give nearly as much weight to flexibility, the chance to work remotely, and a sense that their work has a purpose beyond profit. Rarely does a graduate now expect to remain with one employer for decades; moving between companies is increasingly seen as a normal way to build skills rather than a sign of failure.",
-            "vi": "Tiêu chí chọn nghề đã thay đổi cùng với tính chất công việc. Khảo sát người lao động trẻ ở nhiều nước cho thấy lương vẫn quan trọng, nhưng nhiều người coi trọng sự linh hoạt, cơ hội làm việc từ xa và ý nghĩa công việc ngang ngửa. Hiếm sinh viên tốt nghiệp nào nay còn kỳ vọng gắn bó một công ty suốt hàng chục năm; chuyển việc dần được xem là cách bình thường để tích lũy kỹ năng chứ không phải dấu hiệu thất bại.",
-            "sentences": [
-              {
-                "id": "qt-att-pr2-p0-s0",
-                "en": "The criteria for choosing have shifted along with the jobs.",
-                "vi": "Tiêu chí chọn nghề đã thay đổi cùng với tính chất công việc."
-              },
-              {
-                "id": "qt-att-pr2-p0-s1",
-                "en": "Surveys of young workers in several countries suggest that pay still matters, yet many give nearly as much weight to flexibility, the chance to work remotely, and a sense that their work has a purpose beyond profit.",
-                "vi": "Khảo sát người lao động trẻ ở nhiều nước cho thấy lương vẫn quan trọng, nhưng nhiều người coi trọng sự linh hoạt, cơ hội làm việc từ xa và ý nghĩa công việc ngang ngửa."
-              },
-              {
-                "id": "qt-att-pr2-p0-s2",
-                "en": "Rarely does a graduate now expect to remain with one employer for decades; moving between companies is increasingly seen as a normal way to build skills rather than a sign of failure.",
-                "vi": "Hiếm sinh viên tốt nghiệp nào nay còn kỳ vọng gắn bó một công ty suốt hàng chục năm; chuyển việc dần được xem là cách bình thường để tích lũy kỹ năng chứ không phải dấu hiệu thất bại."
-              }
-            ]
-          },
-          {
-            "label": "Đoạn 7",
-            "en": "It would be misleading, then, to say that today's young people are simply more ambitious or less loyal than their grandparents. They are responding rationally to a labor market in which stability has become scarcer and visibility more valuable.",
-            "vi": "Do đó, sẽ là sai lệch nếu nói giới trẻ ngày nay đơn thuần tham vọng hơn hay kém trung thành hơn thế hệ ông bà. Họ đang phản ứng một cách hợp lý trước một thị trường lao động mà sự ổn định ngày càng khan hiếm còn sự hiện diện cá nhân lại giá trị hơn.",
-            "sentences": [
-              {
-                "id": "qt-att-pr2-p1-s0",
-                "en": "It would be misleading, then, to say that today's young people are simply more ambitious or less loyal than their grandparents.",
-                "vi": "Do đó, sẽ là sai lệch nếu nói giới trẻ ngày nay đơn thuần tham vọng hơn hay kém trung thành hơn thế hệ ông bà."
-              },
-              {
-                "id": "qt-att-pr2-p1-s1",
-                "en": "They are responding rationally to a labor market in which stability has become scarcer and visibility more valuable.",
-                "vi": "Họ đang phản ứng một cách hợp lý trước một thị trường lao động mà sự ổn định ngày càng khan hiếm còn sự hiện diện cá nhân lại giá trị hơn."
-              }
-            ]
-          }
-        ],
-        "evidenceText": "They are responding rationally to a labor market in which stability has become scarcer and visibility more valuable.",
-        "highlightTarget": "rationally",
-        "question": "Which of the following best describes the author's attitude toward today's young job seekers?",
-        "options": [
-          {
-            "letter": "A",
-            "text": "Disapproving, blaming them for lacking commitment to employers"
-          },
-          {
-            "letter": "B",
-            "text": "Understanding, viewing their choices as reasonable responses to change"
-          },
-          {
-            "letter": "C",
-            "text": "Skeptical, doubting that marketing offers genuine career prospects"
-          },
-          {
-            "letter": "D",
-            "text": "Envious, wishing that earlier generations had enjoyed their options"
-          }
-        ],
-        "answer": "B",
-        "explain": "Đoạn 7 bác bỏ định kiến cho rằng người trẻ kém trung thành ('misleading... less loyal') và khẳng định 'They are responding rationally' (phản ứng hợp lý trước sự thay đổi của thị trường) → Thái độ thấu hiểu ('Understanding') → Chọn B."
-      },
-      {
-        "id": "qt-att-pr3",
-        "source": "VSTEP Owl - Đề 213 - Part 2",
-        "topic": "Canine Cognition and Social Intelligence",
-        "topicVi": "Tranh luận về tư duy giống người ở loài chó",
-        "level": "B2",
-        "excerpt": [
-          {
-            "label": "Đoạn 5",
-            "en": "Enthusiasm, however, needs discipline. Owners readily read human emotions into their pets' behavior, and careful experiments show how easily we can be misled. In a well-known study by Alexandra Horowitz, dogs displayed the so-called guilty look when their owners scolded them, regardless of whether they had actually disobeyed. Seldom do impressive skills justify the claim that animals think as we do; they more often show how a different mind can solve problems in its own way.",
-            "vi": "Tuy nhiên, sự hào hứng cần đi kèm kỷ luật khoa học. Chủ nuôi rất dễ gán cảm xúc con người vào hành vi thú cưng, và các thí nghiệm cẩn trọng cho thấy ta dễ bị đánh lừa ra sao. Trong nghiên cứu nổi tiếng của Alexandra Horowitz, chó tỏ ra 'có lỗi' khi bị chủ mắng bất kể chúng có thực sự làm sai hay không. Hiếm khi các kỹ năng ấn tượng đủ để kết luận động vật suy nghĩ giống con người; chúng thường cho thấy một bộ óc khác giải quyết vấn đề theo cách riêng.",
+            "en": "Since remote work became common, many employees have welcomed the chance to save hours of commuting and arrange a calmer workspace at home. For parents and people living far from city centers, this flexibility can greatly reduce daily stress.",
+            "vi": "Kể từ khi làm việc từ xa trở nên phổ biến, nhiều nhân viên rất hào hứng với cơ hội tiết kiệm hàng giờ di chuyển và tự bố trí góc làm việc yên tĩnh hơn tại nhà. Với các bậc phụ huynh và những người sống xa trung tâm thành phố, sự linh hoạt này có thể giúp giảm đáng kể căng thẳng hằng ngày.",
             "sentences": [
               {
                 "id": "qt-att-pr3-p0-s0",
-                "en": "Enthusiasm, however, needs discipline.",
-                "vi": "Tuy nhiên, sự hào hứng cần đi kèm kỷ luật khoa học."
+                "en": "Since remote work became common, many employees have welcomed the chance to save hours of commuting and arrange a calmer workspace at home.",
+                "vi": "Kể từ khi làm việc từ xa trở nên phổ biến, nhiều nhân viên rất hào hứng với cơ hội tiết kiệm hàng giờ di chuyển và tự bố trí góc làm việc yên tĩnh hơn tại nhà."
               },
               {
                 "id": "qt-att-pr3-p0-s1",
-                "en": "Owners readily read human emotions into their pets' behavior, and careful experiments show how easily we can be misled.",
-                "vi": "Chủ nuôi rất dễ gán cảm xúc con người vào hành vi thú cưng, và các thí nghiệm cẩn trọng cho thấy ta dễ bị đánh lừa ra sao."
-              },
-              {
-                "id": "qt-att-pr3-p0-s2",
-                "en": "In a well-known study by Alexandra Horowitz, dogs displayed the so-called guilty look when their owners scolded them, regardless of whether they had actually disobeyed.",
-                "vi": "Trong nghiên cứu nổi tiếng của Alexandra Horowitz, chó tỏ ra 'có lỗi' khi bị chủ mắng bất kể chúng có thực sự làm sai hay không."
-              },
-              {
-                "id": "qt-att-pr3-p0-s3",
-                "en": "Seldom do impressive skills justify the claim that animals think as we do; they more often show how a different mind can solve problems in its own way.",
-                "vi": "Hiếm khi các kỹ năng ấn tượng đủ để kết luận động vật suy nghĩ giống con người; chúng thường cho thấy một bộ óc khác giải quyết vấn đề theo cách riêng."
+                "en": "For parents and people living far from city centers, this flexibility can greatly reduce daily stress.",
+                "vi": "Với các bậc phụ huynh và những người sống xa trung tâm thành phố, sự linh hoạt này có thể giúp giảm đáng kể căng thẳng hằng ngày."
               }
             ]
           },
           {
-            "label": "Đoạn 7",
-            "en": "What remains, then, is a more modest but arguably more interesting conclusion. Dogs are neither furry people nor simple machines of habit; they are skilled social learners whose minds were shaped by a partnership with humans.",
-            "vi": "Điều còn lại là một kết luận khiêm tốn hơn nhưng có lẽ thú vị hơn. Chó không phải là con người lông lá cũng không phải cỗ máy thói quen đơn thuần; chúng là những người học xã hội tài tình có trí tuệ được định hình qua mối quan hệ gắn bó với con người.",
+            "label": "Đoạn 2 (Kết bài)",
+            "en": "Yet working from home is not a perfect solution for everyone. Some workers feel lonely without face-to-face teamwork, while others struggle to stop checking work messages in the evening. In the end, remote work brings real benefits, but it works best when companies also set clear working hours and plan regular team meetings.",
+            "vi": "Tuy nhiên, làm việc tại nhà không phải là giải pháp hoàn hảo cho tất cả mọi người. Một số nhân viên cảm thấy cô đơn khi thiếu sự phối hợp trực tiếp, trong khi số khác lại khó dừng kiểm tra tin nhắn công việc vào buổi tối. Sau cùng, làm việc từ xa mang lại lợi ích thực tế, nhưng phát huy tốt nhất khi công ty cũng đặt ra giờ làm rõ ràng và sắp xếp các buổi họp nhóm định kỳ.",
             "sentences": [
               {
                 "id": "qt-att-pr3-p1-s0",
-                "en": "What remains, then, is a more modest but arguably more interesting conclusion.",
-                "vi": "Điều còn lại là một kết luận khiêm tốn hơn nhưng có lẽ thú vị hơn."
+                "en": "Yet working from home is not a perfect solution for everyone.",
+                "vi": "Tuy nhiên, làm việc tại nhà không phải là giải pháp hoàn hảo cho tất cả mọi người."
               },
               {
                 "id": "qt-att-pr3-p1-s1",
-                "en": "Dogs are neither furry people nor simple machines of habit; they are skilled social learners whose minds were shaped by a partnership with humans.",
-                "vi": "Chó không phải là con người lông lá cũng không phải cỗ máy thói quen đơn thuần; chúng là những người học xã hội tài tình có trí tuệ được định hình qua mối quan hệ gắn bó với con người."
+                "en": "Some workers feel lonely without face-to-face teamwork, while others struggle to stop checking work messages in the evening.",
+                "vi": "Một số nhân viên cảm thấy cô đơn khi thiếu sự phối hợp trực tiếp, trong khi số khác lại khó dừng kiểm tra tin nhắn công việc vào buổi tối."
+              },
+              {
+                "id": "qt-att-pr3-p1-s2",
+                "en": "In the end, remote work brings real benefits, but it works best when companies also set clear working hours and plan regular team meetings.",
+                "vi": "Sau cùng, làm việc từ xa mang lại lợi ích thực tế, nhưng phát huy tốt nhất khi công ty cũng đặt ra giờ làm rõ ràng và sắp xếp các buổi họp nhóm định kỳ."
               }
             ]
           }
         ],
-        "evidenceText": "Enthusiasm, however, needs discipline. Owners readily read human emotions into their pets' behavior, and careful experiments show how easily we can be misled.",
-        "highlightTarget": "needs discipline",
-        "question": "What is the author's attitude toward claims about dogs' human-like thinking?",
+        "evidenceText": "In the end, remote work brings real benefits, but it works best when companies also set clear working hours and plan regular team meetings.",
+        "highlightTarget": "real benefits, but",
+        "question": "What is the author's overall attitude toward working from home?",
         "options": [
           {
             "letter": "A",
-            "text": "Enthusiastic, accepting that dogs reason much like children"
+            "text": "Cautiously positive, noting its benefits as well as its challenges"
           },
           {
             "letter": "B",
-            "text": "Dismissive, arguing that dogs show no real intelligence"
+            "text": "Strongly negative, urging all companies to end remote work"
           },
           {
             "letter": "C",
-            "text": "Indifferent, presenting the findings without offering any opinion"
+            "text": "Enthusiastic, claiming remote work has no real disadvantages"
           },
           {
             "letter": "D",
-            "text": "Cautious, welcoming the evidence while warning against overinterpretation"
+            "text": "Indifferent, offering no view on how remote work affects staff"
           }
         ],
-        "answer": "D",
-        "explain": "Tác giả ghi nhận các bằng chứng ấn tượng về trí thông minh xã hội của chó nhưng nhấn mạnh 'Enthusiasm, however, needs discipline' và cảnh báo không suy diễn quá đà thành tư duy giống người → Chọn D ('Cautious, welcoming the evidence while warning against overinterpretation')."
+        "answer": "A",
+        "explain": "Tác giả ghi nhận làm việc từ xa mang lại lợi ích thực tế ('real benefits') nhưng đồng thời chỉ ra thách thức như cô đơn, khó tách bạch giờ nghỉ ('not a perfect solution') và cần quy định rõ → 'Cautiously positive, noting its benefits as well as its challenges' → Chọn A."
       },
       {
         "id": "qt-att-pr4",
-        "source": "VSTEP Owl - Đề 213 - Part 3",
-        "topic": "Fish Milk in Indonesia",
-        "topicVi": "Sữa cá ở Indonesia — tiềm năng và kiểm chứng",
-        "level": "B2",
+        "source": "VSTEP Reading Studio - B1–B2 Practice",
+        "topic": "Quick-Fix Diet Drinks",
+        "topicVi": "Đồ uống giảm cân cấp tốc",
+        "level": "B1–B2",
         "excerpt": [
           {
-            "label": "Đoạn 6",
-            "en": "Only when independent trials compare fish-based drinks with dairy in real school settings will it become clear whether the idea deserves wide adoption. Regulators must also decide how to label the product and how much sugar it may contain. In the meantime, the most reasonable position may be a cautious one: fish milk could help close a genuine nutrition gap where dairy is scarce, but it should be treated as a supplement under study, not as a proven replacement for cow's milk.",
-            "vi": "Chỉ khi các thử nghiệm độc lập so sánh đồ uống làm từ cá với sữa bò trong môi trường trường học thực tế thì mới rõ ý tưởng này có xứng đáng nhân rộng hay không. Cơ quan quản lý cũng phải quyết định cách ghi nhãn và lượng đường tối đa. Trong lúc chờ đợi, lập trường hợp lý nhất có lẽ là sự thận trọng: sữa cá có thể giúp thu hẹp khoảng trống dinh dưỡng nơi sữa bò khan hiếm, nhưng nên được xem là thực phẩm bổ sung đang nghiên cứu chứ chưa phải sản phẩm thay thế đã được kiểm chứng.",
+            "label": "Đoạn 1",
+            "en": "Online advertisements for \"miracle\" diet drinks often promise that anyone can lose five kilograms in a single week without exercising or changing their meals. Although these claims sound tempting, health experts say there is very little reliable proof behind them.",
+            "vi": "Các quảng cáo trực tuyến về đồ uống giảm cân \"thần kỳ\" thường hứa hẹn rằng bất kỳ ai cũng có thể giảm năm ki-lô-gam chỉ trong một tuần mà không cần tập thể dục hay đổi chế độ ăn. Dù những lời quảng cáo này nghe rất hấp dẫn, các chuyên gia sức khỏe cho biết có rất ít bằng chứng đáng tin cậy đứng sau chúng.",
             "sentences": [
               {
                 "id": "qt-att-pr4-p0-s0",
-                "en": "Only when independent trials compare fish-based drinks with dairy in real school settings will it become clear whether the idea deserves wide adoption.",
-                "vi": "Chỉ khi các thử nghiệm độc lập so sánh đồ uống làm từ cá với sữa bò trong môi trường trường học thực tế thì mới rõ ý tưởng này có xứng đáng nhân rộng hay không."
+                "en": "Online advertisements for \"miracle\" diet drinks often promise that anyone can lose five kilograms in a single week without exercising or changing their meals.",
+                "vi": "Các quảng cáo trực tuyến về đồ uống giảm cân \"thần kỳ\" thường hứa hẹn rằng bất kỳ ai cũng có thể giảm năm ki-lô-gam chỉ trong một tuần mà không cần tập thể dục hay đổi chế độ ăn."
               },
               {
                 "id": "qt-att-pr4-p0-s1",
-                "en": "Regulators must also decide how to label the product and how much sugar it may contain.",
-                "vi": "Cơ quan quản lý cũng phải quyết định cách ghi nhãn và lượng đường tối đa."
-              },
-              {
-                "id": "qt-att-pr4-p0-s2",
-                "en": "In the meantime, the most reasonable position may be a cautious one: fish milk could help close a genuine nutrition gap where dairy is scarce, but it should be treated as a supplement under study, not as a proven replacement for cow's milk.",
-                "vi": "Trong lúc chờ đợi, lập trường hợp lý nhất có lẽ là sự thận trọng: sữa cá có thể giúp thu hẹp khoảng trống dinh dưỡng nơi sữa bò khan hiếm, nhưng nên được xem là thực phẩm bổ sung đang nghiên cứu chứ chưa phải sản phẩm thay thế đã được kiểm chứng."
+                "en": "Although these claims sound tempting, health experts say there is very little reliable proof behind them.",
+                "vi": "Dù những lời quảng cáo này nghe rất hấp dẫn, các chuyên gia sức khỏe cho biết có rất ít bằng chứng đáng tin cậy đứng sau chúng."
               }
             ]
           },
           {
-            "label": "Đoạn 7",
-            "en": "The debate also reveals a broader point. As populations grow and climate pressures mount, countries will look for new protein sources, and each will carry trade-offs that deserve open discussion, not slogans.",
-            "vi": "Cuộc tranh luận cũng hé lộ một góc nhìn rộng hơn. Khi dân số tăng và áp lực khí hậu gia tăng, các quốc gia sẽ tìm kiếm nguồn đạm mới, và mỗi lựa chọn đều có sự đánh đổi cần được thảo luận cởi mở thay vì chỉ hô khẩu hiệu.",
+            "label": "Đoạn 2 (Kết bài)",
+            "en": "Most people who try such drinks only lose water weight at first and quickly gain it back once they stop buying the product. Until strong medical evidence shows otherwise, shoppers should question bold weight-loss promises and rely on balanced meals and regular exercise instead.",
+            "vi": "Phần lớn những người thử các loại đồ uống như vậy ban đầu chỉ giảm lượng nước trong cơ thể và nhanh chóng tăng cân trở lại ngay khi ngừng mua sản phẩm. Cho đến khi có bằng chứng y khoa vững chắc chứng minh điều ngược lại, người tiêu dùng nên đặt dấu hỏi trước những lời hứa giảm cân quá đà và thay vào đó dựa vào bữa ăn cân bằng cùng việc tập luyện đều đặn.",
             "sentences": [
               {
                 "id": "qt-att-pr4-p1-s0",
-                "en": "The debate also reveals a broader point.",
-                "vi": "Cuộc tranh luận cũng hé lộ một góc nhìn rộng hơn."
+                "en": "Most people who try such drinks only lose water weight at first and quickly gain it back once they stop buying the product.",
+                "vi": "Phần lớn những người thử các loại đồ uống như vậy ban đầu chỉ giảm lượng nước trong cơ thể và nhanh chóng tăng cân trở lại ngay khi ngừng mua sản phẩm."
               },
               {
                 "id": "qt-att-pr4-p1-s1",
-                "en": "As populations grow and climate pressures mount, countries will look for new protein sources, and each will carry trade-offs that deserve open discussion, not slogans.",
-                "vi": "Khi dân số tăng và áp lực khí hậu gia tăng, các quốc gia sẽ tìm kiếm nguồn đạm mới, và mỗi lựa chọn đều có sự đánh đổi cần được thảo luận cởi mở thay vì chỉ hô khẩu hiệu."
+                "en": "Until strong medical evidence shows otherwise, shoppers should question bold weight-loss promises and rely on balanced meals and regular exercise instead.",
+                "vi": "Cho đến khi có bằng chứng y khoa vững chắc chứng minh điều ngược lại, người tiêu dùng nên đặt dấu hỏi trước những lời hứa giảm cân quá đà và thay vào đó dựa vào bữa ăn cân bằng cùng việc tập luyện đều đặn."
               }
             ]
           }
         ],
-        "evidenceText": "In the meantime, the most reasonable position may be a cautious one: fish milk could help close a genuine nutrition gap where dairy is scarce, but it should be treated as a supplement under study, not as a proven replacement for cow's milk.",
-        "highlightTarget": "cautious",
-        "question": "What is the author's attitude toward fish milk?",
+        "evidenceText": "Until strong medical evidence shows otherwise, shoppers should question bold weight-loss promises and rely on balanced meals and regular exercise instead.",
+        "highlightTarget": "question",
+        "question": "What is the author's attitude toward claims made about quick-fix diet drinks?",
         "options": [
           {
             "letter": "A",
-            "text": "Hostile, arguing that the product should be banned immediately"
+            "text": "Impressed, praising the drinks as a fast way to stay healthy"
           },
           {
             "letter": "B",
-            "text": "Amused, treating the idea as a joke without real value"
+            "text": "Excited, hoping more young people will try these products"
           },
           {
             "letter": "C",
-            "text": "Enthusiastic, regarding it as the future of children's nutrition"
+            "text": "Neutral, agreeing equally with advertisers and health experts"
           },
           {
             "letter": "D",
-            "text": "Balanced, recognizing its potential benefits while urging careful testing"
+            "text": "Sceptical, doubting that the drinks produce lasting results"
           }
         ],
         "answer": "D",
-        "explain": "Đoạn 6 nêu rõ lập trường: công nhận sữa cá có thể bổ sung dinh dưỡng ở nơi thiếu sữa bò ('close a genuine nutrition gap') nhưng yêu cầu thử nghiệm độc lập kỹ lưỡng ('independent trials') trước khi áp dụng rộng rãi → Chọn D."
+        "explain": "Tác giả đặt từ \"miracle\" trong ngoặc kép, nêu rõ 'very little reliable proof' (rất ít bằng chứng đáng tin), cảnh báo dễ tăng cân lại và khuyên 'should question bold weight-loss promises' → Thái độ hoài nghi ('Sceptical') → Chọn D."
       }
     ]
   },
@@ -3787,7 +3765,7 @@ window.VSTEP_QUESTION_TYPES = [
     "shortName": "Chèn câu vào đoạn",
     "name": "Chèn câu vào đoạn văn (Sentence Insertion)",
     "frequency": "Thường gặp ở Part 3 hoặc Part 4 (~1–2 câu/đề)",
-    "targetLevel": "B2 – C1",
+    "targetLevel": "B1 – B2",
     "meaning": "Dạng câu hỏi cho trước một câu văn hoàn chỉnh và yêu cầu chọn 1 trong 4 vị trí đánh dấu [1], [2], [3], [4] (hoặc [A], [B], [C], [D]) trong đoạn văn để chèn câu đó vào sao cho mạch logic, ngữ pháp và liên kết ý tự nhiên nhất.",
     "recognition": [
       "Chứa cụm [['square brackets [1], [2], [3], or [4]']] hoặc [['four squares [A], [B], [C], and [D]']] và 4 phương án là 4 vị trí ngoặc vuông.",
@@ -3795,21 +3773,21 @@ window.VSTEP_QUESTION_TYPES = [
     ],
     "sampleStems": [
       "Which of the following square brackets [1], [2], [3], or [4] best indicates where the following sentence could be added?",
-      "Look at the four squares [A], [B], [C], and [D] in paragraph 4 that show where the following sentence could be added... Where would the sentence best fit?",
+      "Look at the four squares [A], [B], [C], and [D] in paragraph 2 that show where the following sentence could be added... Where would the sentence best fit?",
       "Where in paragraph 3 does the following sentence best fit?"
     ],
     "steps": [
       {
         "title": "Phân tích 'móc nối' (Clues) trong câu cần chèn trước khi đọc đoạn văn",
-        "desc": "Soi ngay 3 dấu vết: [[từ nối (However, In other words)]], [[đại từ/cụm tổng hợp (this, Both pressures, Both products, Both trends)]], và từ khóa lặp."
+        "desc": "Soi ngay 3 dấu vết: [[từ nối (For example, However, As a result)]], [[đại từ/cụm quy chiếu (this problem, these plastic bottles, Both advantages, Both reasons)]], và từ khóa lặp."
       },
       {
         "title": "Suy đoán câu ĐỨNG NGAY TRƯỚC câu cần chèn phải nói về điều gì",
-        "desc": "Ví dụ: nếu câu mở đầu bằng [['Both products...' hoặc 'Both pressures...']] → ngay trước vị trí chèn PHẢI vừa liệt kê xong đúng 2 đối tượng đó."
+        "desc": "Ví dụ: nếu câu mở đầu bằng [['Both advantages...' hoặc 'Both reasons...']] → ngay trước vị trí chèn PHẢI vừa liệt kê xong đúng 2 ý đó."
       },
       {
         "title": "Thử lắp câu vào từng vị trí và kiểm tra cả 2 đầu (trước & sau)",
-        "desc": "Câu chèn vào [[không được cắt đứt mối liên kết chặt]] giữa hai câu vốn đang dính liền nhau (như câu hỏi – câu trả lời)."
+        "desc": "Câu chèn vào [[không được cắt đứt mối liên kết chặt]] giữa hai câu vốn đang dính liền nhau (như cặp 'vấn đề – ví dụ' hoặc 'ý chính – giải thích')."
       },
       {
         "title": "Đọc trôi mạch 3 câu liên tiếp (Câu trước → Câu chèn → Câu sau)",
@@ -3817,211 +3795,53 @@ window.VSTEP_QUESTION_TYPES = [
       }
     ],
     "traps": [
-      "Bẫy chỉ nhìn câu phía trước mà quên câu phía sau: Nhiều bạn chèn câu vào giữa một cặp câu đang liên kết trực tiếp (như 'Such findings...' hoặc 'Critics, however...') khiến câu sau bị mất chủ thể quy chiếu.",
-      "Bỏ qua cụm 'Both...' / 'In other words' / 'however': Những tín hiệu nhỏ ở đầu câu cần chèn thường quyết định tới 80% đáp án!"
+      "Bẫy chỉ nhìn câu phía trước mà quên câu phía sau: Nhiều bạn chèn câu vào giữa một cặp câu đang liên kết trực tiếp (như câu giới thiệu ý và câu 'For instance...' giải thích ngay sau) khiến đoạn văn bị đứt mạch.",
+      "Bỏ qua cụm tín hiệu đầu câu ('For example', 'However', 'As a result', 'Both...', 'this problem'): Những từ nối nhỏ ở đầu câu cần chèn thường quyết định tới 80% đáp án!"
     ],
     "examples": [
       {
         "id": "qt-ins-ex1",
-        "source": "VSTEP Owl - Đề 222 - Part 3",
-        "topic": "Choosing a Musical Instrument",
-        "topicVi": "Lựa chọn nhạc cụ và tính cách",
-        "level": "B2",
+        "source": "VSTEP Reading Studio - B1 Practice",
+        "topic": "Morning Walking for Better Health",
+        "topicVi": "Đi bộ buổi sáng để cải thiện sức khỏe",
+        "level": "B1",
         "excerpt": [
           {
             "label": "Đoạn 2",
-            "en": "Researchers have long been curious about whether personality also plays a role. Studies of professional and student musicians have suggested certain tendencies: string players, for instance, have often been described as more introverted and self-critical, while brass players have been characterised as more outgoing and confident. Such findings are intriguing, but they leave a crucial question unanswered. [1] Do particular personalities gravitate towards particular instruments, or do years of playing within a certain musical culture gradually shape the personalities of those involved? [2] Because most studies observe musicians only after they have chosen and trained, the direction of influence is difficult to establish. [3] It is also possible that both processes operate at once. [4]",
-            "vi": "Các nhà nghiên cứu từ lâu đã tò mò liệu tính cách có đóng vai trò nào không. Các nghiên cứu về nhạc công chuyên nghiệp và sinh viên âm nhạc chỉ ra một số xu hướng: chẳng hạn người chơi đàn dây thường được mô tả là hướng nội và hay tự phê bình hơn, trong khi người chơi kèn đồng lại cởi mở và tự tin hơn. Những phát hiện như vậy rất thú vị, nhưng chúng vẫn bỏ ngỏ một câu hỏi cốt lõi. [1] Liệu những tính cách nhất định bị thu hút bởi loại nhạc cụ nhất định, hay nhiều năm chơi trong một môi trường âm nhạc mới dần định hình tính cách của họ? [2] Vì hầu hết nghiên cứu chỉ quan sát nhạc công sau khi họ đã chọn và tập luyện, chiều tác động rất khó xác định. [3] Cũng có khả năng cả hai quá trình diễn ra đồng thời. [4]",
+            "en": "Taking a short walk in the morning is one of the simplest ways to improve both your body and your mind. [1] People who walk regularly also report sleeping more deeply at night. [2] Best of all, walking is completely free and does not require a gym membership. [3] All you need is a comfortable pair of shoes and twenty minutes before work or school. [4]",
+            "vi": "Đi bộ một quãng ngắn vào buổi sáng là một trong những cách đơn giản nhất để cải thiện cả cơ thể lẫn tinh thần. [1] Những người đi bộ đều đặn cũng cho biết họ ngủ sâu giấc hơn vào ban đêm. [2] Tuyệt vời nhất là đi bộ hoàn toàn miễn phí và không cần thẻ tập gym. [3] Tất cả những gì bạn cần là một đôi giày êm chân và hai mươi phút trước giờ làm hoặc giờ học. [4]",
             "sentences": [
               {
                 "id": "qt-ins-ex1-p0-s0",
-                "en": "Researchers have long been curious about whether personality also plays a role.",
-                "vi": "Các nhà nghiên cứu từ lâu đã tò mò liệu tính cách có đóng vai trò nào không."
+                "en": "Taking a short walk in the morning is one of the simplest ways to improve both your body and your mind.",
+                "vi": "Đi bộ một quãng ngắn vào buổi sáng là một trong những cách đơn giản nhất để cải thiện cả cơ thể lẫn tinh thần."
               },
               {
                 "id": "qt-ins-ex1-p0-s1",
-                "en": "Studies of professional and student musicians have suggested certain tendencies: string players, for instance, have often been described as more introverted and self-critical, while brass players have been characterised as more outgoing and confident.",
-                "vi": "Các nghiên cứu về nhạc công chuyên nghiệp và sinh viên âm nhạc chỉ ra một số xu hướng: chẳng hạn người chơi đàn dây thường được mô tả là hướng nội và hay tự phê bình hơn, trong khi người chơi kèn đồng lại cởi mở và tự tin hơn."
+                "en": "[1] People who walk regularly also report sleeping more deeply at night.",
+                "vi": "[1] Những người đi bộ đều đặn cũng cho biết họ ngủ sâu giấc hơn vào ban đêm."
               },
               {
                 "id": "qt-ins-ex1-p0-s2",
-                "en": "Such findings are intriguing, but they leave a crucial question unanswered.",
-                "vi": "Những phát hiện như vậy rất thú vị, nhưng chúng vẫn bỏ ngỏ một câu hỏi cốt lõi."
+                "en": "[2] Best of all, walking is completely free and does not require a gym membership.",
+                "vi": "[2] Tuyệt vời nhất là đi bộ hoàn toàn miễn phí và không cần thẻ tập gym."
               },
               {
                 "id": "qt-ins-ex1-p0-s3",
-                "en": "[1] Do particular personalities gravitate towards particular instruments, or do years of playing within a certain musical culture gradually shape the personalities of those involved?",
-                "vi": "[1] Liệu những tính cách nhất định bị thu hút bởi loại nhạc cụ nhất định, hay nhiều năm chơi trong một môi trường âm nhạc mới dần định hình tính cách của họ?"
+                "en": "[3] All you need is a comfortable pair of shoes and twenty minutes before work or school.",
+                "vi": "[3] Tất cả những gì bạn cần là một đôi giày êm chân và hai mươi phút trước giờ làm hoặc giờ học."
               },
               {
                 "id": "qt-ins-ex1-p0-s4",
-                "en": "[2] Because most studies observe musicians only after they have chosen and trained, the direction of influence is difficult to establish.",
-                "vi": "[2] Vì hầu hết nghiên cứu chỉ quan sát nhạc công sau khi họ đã chọn và tập luyện, chiều tác động rất khó xác định."
-              },
-              {
-                "id": "qt-ins-ex1-p0-s5",
-                "en": "[3] It is also possible that both processes operate at once.",
-                "vi": "[3] Cũng có khả năng cả hai quá trình diễn ra đồng thời."
-              },
-              {
-                "id": "qt-ins-ex1-p0-s6",
                 "en": "[4]",
                 "vi": "[4]"
               }
             ]
           }
         ],
-        "evidenceText": "Because most studies observe musicians only after they have chosen and trained, the direction of influence is difficult to establish. [3]",
-        "highlightTarget": "[3]",
-        "question": "Which of the following square brackets [1], [2], [3], or [4] best indicates where the following sentence could be added? 'Studies that follow children from their very first lesson could help resolve this, but such research remains rare.'",
-        "options": [
-          {
-            "letter": "A",
-            "text": "[1]"
-          },
-          {
-            "letter": "B",
-            "text": "[2]"
-          },
-          {
-            "letter": "C",
-            "text": "[3]"
-          },
-          {
-            "letter": "D",
-            "text": "[4]"
-          }
-        ],
-        "answer": "C",
-        "analysisSteps": [
-          "Bước 1 (Soi móc nối trong câu cần chèn): 'Studies that follow children from their very first lesson could help resolve this' — có 2 manh mối lớn: (a) 'from their very first lesson' đối lập trực tiếp với việc chỉ quan sát SAU KHI đã tập luyện; (b) 'resolve this' chỉ vấn đề khó xác định vừa nêu ngay trước.",
-          "Bước 2 (Loại [1] và [2]): [1] nằm giữa 'a crucial question unanswered' và chính câu hỏi đó → không thể chen ngang! [2] đứng trước câu giải thích vì sao đa số nghiên cứu chỉ quan sát sau khi tập luyện → ngược mạch.",
-          "Bước 3 (Kiểm tra [3]): Câu ngay trước [3] nói: 'Because most studies observe musicians only after they have chosen and trained, the direction of influence is difficult to establish.' Lắp câu cần chèn vào [3] đối chiếu trực tiếp 'after they have trained' vs 'from their very first lesson' → Khớp 100%!",
-          "Bước 4 (Loại [4]): Sau câu 'both processes operate at once', từ 'resolve this' không còn khớp trực tiếp bằng [3] → Chọn C ([3])."
-        ]
-      },
-      {
-        "id": "qt-ins-ex2",
-        "source": "VSTEP Owl - Đề 216 - Part 3",
-        "topic": "Violent Video Games and Aggression",
-        "topicVi": "Thí nghiệm phòng lab về game bạo lực",
-        "level": "B2",
-        "excerpt": [
-          {
-            "label": "Đoạn 2",
-            "en": "Much of the early evidence came from laboratory experiments. In a typical study, participants play either a violent or a non-violent game and are then given an opportunity to act aggressively towards another person, for instance by choosing how loud a burst of noise to deliver or how much hot sauce to add to a drink intended for someone else. [1] Participants who had played violent games often behaved slightly more aggressively in such tasks. [2] Critics, however, have questioned whether these measures capture anything resembling real-world aggression, let alone violence. [3] A person who adds extra chilli sauce to a stranger's drink has hardly committed an assault. [4]",
-            "vi": "Phần lớn bằng chứng ban đầu đến từ các thí nghiệm trong phòng lab. Trong một nghiên cứu điển hình, người tham gia chơi một game bạo lực hoặc không bạo lực rồi được trao cơ hội hành xử hung hăng với người khác, chẳng hạn chọn mức âm lượng tiếng ồn lớn cỡ nào để phát ra hoặc cho bao nhiêu tương ớt vào đồ uống của người khác. [1] Những người từng chơi game bạo lực thường hành xử hung hăng hơn đôi chút trong các bài kiểm tra như vậy. [2] Tuy nhiên, giới phê bình đặt câu hỏi liệu các thước đo này có phản ánh điều gì giống sự hung hăng ngoài đời thực hay không, chứ chưa nói đến bạo lực. [3] Một người cho thêm tương ớt vào ly nước của người lạ khó có thể coi là phạm tội hành hung. [4]",
-            "sentences": [
-              {
-                "id": "qt-ins-ex2-p0-s0",
-                "en": "Much of the early evidence came from laboratory experiments.",
-                "vi": "Phần lớn bằng chứng ban đầu đến từ các thí nghiệm trong phòng lab."
-              },
-              {
-                "id": "qt-ins-ex2-p0-s1",
-                "en": "In a typical study, participants play either a violent or a non-violent game and are then given an opportunity to act aggressively towards another person, for instance by choosing how loud a burst of noise to deliver or how much hot sauce to add to a drink intended for someone else.",
-                "vi": "Trong một nghiên cứu điển hình, người tham gia chơi một game bạo lực hoặc không bạo lực rồi được trao cơ hội hành xử hung hăng với người khác, chẳng hạn chọn mức âm lượng tiếng ồn lớn cỡ nào để phát ra hoặc cho bao nhiêu tương ớt vào đồ uống của người khác."
-              },
-              {
-                "id": "qt-ins-ex2-p0-s2",
-                "en": "[1] Participants who had played violent games often behaved slightly more aggressively in such tasks.",
-                "vi": "[1] Những người từng chơi game bạo lực thường hành xử hung hăng hơn đôi chút trong các bài kiểm tra như vậy."
-              },
-              {
-                "id": "qt-ins-ex2-p0-s3",
-                "en": "[2] Critics, however, have questioned whether these measures capture anything resembling real-world aggression, let alone violence.",
-                "vi": "[2] Tuy nhiên, giới phê bình đặt câu hỏi liệu các thước đo này có phản ánh điều gì giống sự hung hăng ngoài đời thực hay không, chứ chưa nói đến bạo lực."
-              },
-              {
-                "id": "qt-ins-ex2-p0-s4",
-                "en": "[3] A person who adds extra chilli sauce to a stranger's drink has hardly committed an assault.",
-                "vi": "[3] Một người cho thêm tương ớt vào ly nước của người lạ khó có thể coi là phạm tội hành hung."
-              },
-              {
-                "id": "qt-ins-ex2-p0-s5",
-                "en": "[4]",
-                "vi": "[4]"
-              }
-            ]
-          }
-        ],
-        "evidenceText": "Participants who had played violent games often behaved slightly more aggressively in such tasks. [2]",
-        "highlightTarget": "[2]",
-        "question": "Which of the following square brackets [1], [2], [3], or [4] best indicates where the following sentence could be added? 'Several large reviews combining these studies concluded that the effect, though small, was consistent.'",
-        "options": [
-          {
-            "letter": "A",
-            "text": "[1]"
-          },
-          {
-            "letter": "B",
-            "text": "[2]"
-          },
-          {
-            "letter": "C",
-            "text": "[3]"
-          },
-          {
-            "letter": "D",
-            "text": "[4]"
-          }
-        ],
-        "answer": "B",
-        "analysisSteps": [
-          "Bước 1 (Soi móc nối): Cụm 'the effect, though small, was consistent' (tác động ấy, dù nhỏ, nhưng ổn định) → câu ngay trước PHẢI nhắc đến một tác động nhỏ ('slightly more aggressively') đã được phát hiện!",
-          "Bước 2 (Loại [1]): Trước [1] mới chỉ mô tả quy trình thí nghiệm, chưa hề có kết quả hay 'the effect' → Loại [1].",
-          "Bước 3 (Kiểm tra [2]): Ngay trước [2] nêu kết quả: 'behaved slightly more aggressively in such tasks'. Chèn câu vào [2] để khẳng định tác động nhỏ đó ổn định qua nhiều tổng quan lớn, rồi câu sau [2] bẻ lái bằng 'Critics, however...' → Cực mượt!",
-          "Bước 4 (Loại [3] và [4]): Từ [3] trở đi đoạn văn đã chuyển sang ý phản biện của giới phê bình → Chọn B ([2])."
-        ]
-      },
-      {
-        "id": "qt-ins-ex3",
-        "source": "VSTEP Owl - Đề 215 - Part 3",
-        "topic": "Sydney's Sulphur-Crested Cockatoos",
-        "topicVi": "Kỹ thuật mở thùng rác theo từng vùng của vẹt Sydney",
-        "level": "B2",
-        "excerpt": [
-          {
-            "label": "Đoạn 3",
-            "en": "What made the case valuable, though, was not merely the speed of that spread but its pattern. Researchers analysing videos submitted by the public found that birds in different areas tended to use subtly different techniques, opening lids from slightly different positions or with different movements. [1] Such regional variation, which persisted over time, is difficult to explain if each bird simply worked out the solution alone. [2] It is, by contrast, exactly what one would expect if birds were copying those around them. [3] Only a minority of birds, mostly dominant males, actually opened bins; many others appeared to watch and then feed on whatever had been exposed. [4]",
-            "vi": "Tuy nhiên, điều làm trường hợp này trở nên giá trị không chỉ là tốc độ lan rộng mà còn là quy luật của nó. Các nhà nghiên cứu phân tích video người dân gửi về phát hiện chim ở các khu vực khác nhau thường dùng những kỹ thuật hơi khác nhau, mở nắp từ vị trí hoặc động tác hơi khác nhau. [1] Sự khác biệt theo vùng như vậy, vốn duy trì qua thời gian, rất khó giải thích nếu mỗi con chim tự mày mò cách giải quyết một mình. [2] Ngược lại, đó chính xác là điều ta kỳ vọng nếu chúng học bắt chước các cá thể xung quanh. [3] Chỉ một nhóm nhỏ chim, chủ yếu là chim trống đầu đàn, thực sự mở thùng rác; nhiều con khác dường như chỉ quan sát rồi ăn phần thức ăn đã lộ ra. [4]",
-            "sentences": [
-              {
-                "id": "qt-ins-ex3-p0-s0",
-                "en": "What made the case valuable, though, was not merely the speed of that spread but its pattern.",
-                "vi": "Tuy nhiên, điều làm trường hợp này trở nên giá trị không chỉ là tốc độ lan rộng mà còn là quy luật của nó."
-              },
-              {
-                "id": "qt-ins-ex3-p0-s1",
-                "en": "Researchers analysing videos submitted by the public found that birds in different areas tended to use subtly different techniques, opening lids from slightly different positions or with different movements.",
-                "vi": "Các nhà nghiên cứu phân tích video người dân gửi về phát hiện chim ở các khu vực khác nhau thường dùng những kỹ thuật hơi khác nhau, mở nắp từ vị trí hoặc động tác hơi khác nhau."
-              },
-              {
-                "id": "qt-ins-ex3-p0-s2",
-                "en": "[1] Such regional variation, which persisted over time, is difficult to explain if each bird simply worked out the solution alone.",
-                "vi": "[1] Sự khác biệt theo vùng như vậy, vốn duy trì qua thời gian, rất khó giải thích nếu mỗi con chim tự mày mò cách giải quyết một mình."
-              },
-              {
-                "id": "qt-ins-ex3-p0-s3",
-                "en": "[2] It is, by contrast, exactly what one would expect if birds were copying those around them.",
-                "vi": "[2] Ngược lại, đó chính xác là điều ta kỳ vọng nếu chúng học bắt chước các cá thể xung quanh."
-              },
-              {
-                "id": "qt-ins-ex3-p0-s4",
-                "en": "[3] Only a minority of birds, mostly dominant males, actually opened bins; many others appeared to watch and then feed on whatever had been exposed.",
-                "vi": "[3] Chỉ một nhóm nhỏ chim, chủ yếu là chim trống đầu đàn, thực sự mở thùng rác; nhiều con khác dường như chỉ quan sát rồi ăn phần thức ăn đã lộ ra."
-              },
-              {
-                "id": "qt-ins-ex3-p0-s5",
-                "en": "[4]",
-                "vi": "[4]"
-              }
-            ]
-          }
-        ],
-        "evidenceText": "Researchers analysing videos submitted by the public found that birds in different areas tended to use subtly different techniques, opening lids from slightly different positions or with different movements. [1]",
+        "evidenceText": "Taking a short walk in the morning is one of the simplest ways to improve both your body and your mind.",
         "highlightTarget": "[1]",
-        "question": "Which of the following square brackets [1], [2], [3], or [4] best indicates where the following sentence could be added? 'In other words, neighbourhoods seemed to develop their own local styles, much as human communities develop dialects.'",
+        "question": "Which of the following square brackets [1], [2], [3], or [4] best indicates where the following sentence could be added? \"For example, breathing fresh air and getting morning sunlight can quickly lift your mood and give you more energy.\"",
         "options": [
           {
             "letter": "A",
@@ -4042,62 +3862,123 @@ window.VSTEP_QUESTION_TYPES = [
         ],
         "answer": "A",
         "analysisSteps": [
-          "Bước 1 (Soi từ nối 'In other words'): Cụm 'In other words' (Nói cách khác) dùng để diễn giải lại ngắn gọn ý VỪA NÓI ở câu trước: mỗi khu phố hình thành 'local styles' (phong cách địa phương riêng).",
-          "Bước 2 (Tìm câu tương ứng): Ngay trước [1] viết 'birds in different areas tended to use subtly different techniques' → Nói cách khác, từng khu phố có phong cách địa phương riêng giống như phương ngữ!",
-          "Bước 3 (Kiểm tra câu sau [1]): Câu sau [1] mở đầu bằng 'Such regional variation...' nối tiếp hoàn hảo với 'their own local styles'!",
-          "Bước 4 (Loại [2], [3], [4]): [2] chen giữa cặp đối lập 'difficult to explain' vs 'by contrast, exactly what one would expect' → Chọn A ([1])."
+          "Bước 1 (Soi móc nối 'For example'): Câu cần chèn mở đầu bằng 'For example' và đưa ra ví dụ về lợi ích cho tinh thần ('lift your mood') và cơ thể ('give you more energy') → câu ngay trước PHẢI nêu chung rằng đi bộ tốt cho cả cơ thể và tinh thần.",
+          "Bước 2 (Kiểm tra [1]): Câu ngay trước [1] viết 'improve both your body and your mind'. Chèn câu vào [1] sẽ minh họa trực tiếp cho ý đó, và câu ngay sau [1] dùng 'also report sleeping more deeply' để bổ sung thêm một lợi ích nữa → Khớp 100%!",
+          "Bước 3 (Loại [2], [3], [4]): Trước [2] nói về ngủ ngon ban đêm, trước [3] nói về việc không tốn tiền, trước [4] nói về giày êm — không câu nào phù hợp để minh họa bằng 'breathing fresh air and getting morning sunlight' → Chọn A ([1])."
         ]
-      }
-    ],
-    "exercises": [
+      },
       {
-        "id": "qt-ins-pr1",
-        "source": "VSTEP Owl - Đề 214 - Part 3",
-        "topic": "The Homeschooling Debate",
-        "topicVi": "So sánh kết quả học tập của trẻ học tại nhà",
-        "level": "B2",
+        "id": "qt-ins-ex2",
+        "source": "VSTEP Reading Studio - B1 Practice",
+        "topic": "Keeping Houseplants in Small Apartments",
+        "topicVi": "Trồng cây trong nhà ở căn hộ nhỏ",
+        "level": "B1",
         "excerpt": [
           {
-            "label": "Đoạn 3",
-            "en": "Proponents frequently cite studies showing that homeschooled students outperform their peers on standardised tests. Such findings, however, should be interpreted with caution. [1] Many rely on volunteer samples, in which families who choose to submit results may differ systematically from those who do not. [2] Homeschooling parents also tend to be more educated and more involved than average, characteristics that predict academic success regardless of where a child learns. [3] Once such factors are taken into account, the apparent advantage often shrinks considerably, though it does not always disappear. [4]",
-            "vi": "Những người ủng hộ thường trích dẫn các nghiên cứu cho thấy học sinh học tại nhà đạt điểm cao hơn bạn đồng trang lứa ở các bài thi chuẩn hóa. Tuy nhiên, những kết quả này cần được diễn giải một cách thận trọng. [1] Nhiều nghiên cứu dựa vào mẫu tự nguyện, trong đó các gia đình chọn nộp kết quả có thể khác biệt có hệ thống so với những gia đình không nộp. [2] Phụ huynh dạy con tại nhà cũng thường có học vấn cao hơn và sát sao hơn mức trung bình — những đặc điểm dự báo thành tích học tập tốt bất kể đứa trẻ học ở đâu. [3] Một khi các yếu tố đó được tính đến, lợi thế bề ngoài thường thu hẹp đáng kể, dù không phải lúc nào cũng biến mất hoàn toàn. [4]",
+            "label": "Đoạn 2",
+            "en": "Many young city residents enjoy keeping small plants on their desks or near their windows. [1] Green leaves make a room look brighter and help people feel calmer after a busy day. [2] Some beginners buy delicate flowers that need lots of sunlight and daily care, and they feel disappointed when the plants quickly die. [3] Choosing tough plants such as snake plants or pothos is a much better way to start. [4]",
+            "vi": "Nhiều cư dân trẻ ở thành phố thích đặt cây nhỏ trên bàn làm việc hoặc gần cửa sổ. [1] Lá xanh giúp căn phòng trông tươi sáng hơn và khiến mọi người cảm thấy thư thái hơn sau một ngày bận rộn. [2] Một số người mới trồng mua những loài hoa mỏng manh cần nhiều nắng và chăm sóc hằng ngày, rồi thất vọng khi cây nhanh chóng héo chết. [3] Chọn những loại cây khỏe như lưỡi hổ hoặc trầu bà là cách bắt đầu tốt hơn nhiều. [4]",
             "sentences": [
               {
-                "id": "qt-ins-pr1-p0-s0",
-                "en": "Proponents frequently cite studies showing that homeschooled students outperform their peers on standardised tests.",
-                "vi": "Những người ủng hộ thường trích dẫn các nghiên cứu cho thấy học sinh học tại nhà đạt điểm cao hơn bạn đồng trang lứa ở các bài thi chuẩn hóa."
+                "id": "qt-ins-ex2-p0-s0",
+                "en": "Many young city residents enjoy keeping small plants on their desks or near their windows.",
+                "vi": "Nhiều cư dân trẻ ở thành phố thích đặt cây nhỏ trên bàn làm việc hoặc gần cửa sổ."
               },
               {
-                "id": "qt-ins-pr1-p0-s1",
-                "en": "Such findings, however, should be interpreted with caution.",
-                "vi": "Tuy nhiên, những kết quả này cần được diễn giải một cách thận trọng."
+                "id": "qt-ins-ex2-p0-s1",
+                "en": "[1] Green leaves make a room look brighter and help people feel calmer after a busy day.",
+                "vi": "[1] Lá xanh giúp căn phòng trông tươi sáng hơn và khiến mọi người cảm thấy thư thái hơn sau một ngày bận rộn."
               },
               {
-                "id": "qt-ins-pr1-p0-s2",
-                "en": "[1] Many rely on volunteer samples, in which families who choose to submit results may differ systematically from those who do not.",
-                "vi": "[1] Nhiều nghiên cứu dựa vào mẫu tự nguyện, trong đó các gia đình chọn nộp kết quả có thể khác biệt có hệ thống so với những gia đình không nộp."
+                "id": "qt-ins-ex2-p0-s2",
+                "en": "[2] Some beginners buy delicate flowers that need lots of sunlight and daily care, and they feel disappointed when the plants quickly die.",
+                "vi": "[2] Một số người mới trồng mua những loài hoa mỏng manh cần nhiều nắng và chăm sóc hằng ngày, rồi thất vọng khi cây nhanh chóng héo chết."
               },
               {
-                "id": "qt-ins-pr1-p0-s3",
-                "en": "[2] Homeschooling parents also tend to be more educated and more involved than average, characteristics that predict academic success regardless of where a child learns.",
-                "vi": "[2] Phụ huynh dạy con tại nhà cũng thường có học vấn cao hơn và sát sao hơn mức trung bình — những đặc điểm dự báo thành tích học tập tốt bất kể đứa trẻ học ở đâu."
+                "id": "qt-ins-ex2-p0-s3",
+                "en": "[3] Choosing tough plants such as snake plants or pothos is a much better way to start.",
+                "vi": "[3] Chọn những loại cây khỏe như lưỡi hổ hoặc trầu bà là cách bắt đầu tốt hơn nhiều."
               },
               {
-                "id": "qt-ins-pr1-p0-s4",
-                "en": "[3] Once such factors are taken into account, the apparent advantage often shrinks considerably, though it does not always disappear.",
-                "vi": "[3] Một khi các yếu tố đó được tính đến, lợi thế bề ngoài thường thu hẹp đáng kể, dù không phải lúc nào cũng biến mất hoàn toàn."
-              },
-              {
-                "id": "qt-ins-pr1-p0-s5",
+                "id": "qt-ins-ex2-p0-s4",
                 "en": "[4]",
                 "vi": "[4]"
               }
             ]
           }
         ],
-        "evidenceText": "Homeschooling parents also tend to be more educated and more involved than average, characteristics that predict academic success regardless of where a child learns. [3]",
+        "evidenceText": "[1] Green leaves make a room look brighter and help people feel calmer after a busy day.",
+        "highlightTarget": "[2]",
+        "question": "Which of the following square brackets [1], [2], [3], or [4] best indicates where the following sentence could be added? \"However, not every plant is easy to look after indoors.\"",
+        "options": [
+          {
+            "letter": "A",
+            "text": "[1]"
+          },
+          {
+            "letter": "B",
+            "text": "[2]"
+          },
+          {
+            "letter": "C",
+            "text": "[3]"
+          },
+          {
+            "letter": "D",
+            "text": "[4]"
+          }
+        ],
+        "answer": "B",
+        "analysisSteps": [
+          "Bước 1 (Soi từ nối 'However'): 'However, not every plant is easy to look after indoors' (Tuy nhiên, không phải cây nào cũng dễ chăm sóc trong nhà) → đây là câu bẻ lái từ mặt tích cực sang khó khăn khi chăm cây.",
+          "Bước 2 (Loại [1]): Trước [1] giới thiệu mọi người thích trồng cây, ngay sau [1] giải thích lý do thích ('brighter', 'calmer') → không được chen câu bẻ lái vào giữa 2 câu cùng chiều tích cực!",
+          "Bước 3 (Kiểm tra [2]): Ngay trước [2] kết thúc phần lợi ích; ngay sau [2] đưa ví dụ cụ thể về loại hoa khó chăm và nhanh chết ('delicate flowers... quickly die') → Chèn vào [2] tạo cầu nối mượt mà hoàn hảo!",
+          "Bước 4 (Loại [3] và [4]): Từ [3] trở đi đoạn văn đã chuyển sang giải pháp ('Choosing tough plants...') → Chọn B ([2])."
+        ]
+      },
+      {
+        "id": "qt-ins-ex3",
+        "source": "VSTEP Reading Studio - B1–B2 Practice",
+        "topic": "Why Cooking at Home Is Popular Again",
+        "topicVi": "Vì sao nấu ăn tại nhà lại phổ biến trở lại",
+        "level": "B1–B2",
+        "excerpt": [
+          {
+            "label": "Đoạn 2",
+            "en": "Cooking meals at home has become popular again among busy office workers and students. [1] First, preparing your own food usually costs much less than ordering delivery every day. [2] Second, home cooking lets you control how much oil, salt, and sugar go into each dish. [3] Still, many beginners worry that cooking takes too much time after work, so they start with simple fifteen-minute recipes. [4]",
+            "vi": "Nấu ăn tại nhà đã trở nên phổ biến trở lại trong giới nhân viên văn phòng và sinh viên bận rộn. [1] Thứ nhất, tự chuẩn bị đồ ăn thường tốn ít tiền hơn nhiều so với việc đặt đồ giao tận nơi mỗi ngày. [2] Thứ hai, nấu ăn ở nhà giúp bạn kiểm soát lượng dầu, muối và đường trong từng món. [3] Dẫu vậy, nhiều người mới bắt đầu lo ngại việc nấu nướng tốn quá nhiều thời gian sau giờ làm, nên họ khởi đầu bằng những công thức đơn giản chỉ mất mười lăm phút. [4]",
+            "sentences": [
+              {
+                "id": "qt-ins-ex3-p0-s0",
+                "en": "Cooking meals at home has become popular again among busy office workers and students.",
+                "vi": "Nấu ăn tại nhà đã trở nên phổ biến trở lại trong giới nhân viên văn phòng và sinh viên bận rộn."
+              },
+              {
+                "id": "qt-ins-ex3-p0-s1",
+                "en": "[1] First, preparing your own food usually costs much less than ordering delivery every day.",
+                "vi": "[1] Thứ nhất, tự chuẩn bị đồ ăn thường tốn ít tiền hơn nhiều so với việc đặt đồ giao tận nơi mỗi ngày."
+              },
+              {
+                "id": "qt-ins-ex3-p0-s2",
+                "en": "[2] Second, home cooking lets you control how much oil, salt, and sugar go into each dish.",
+                "vi": "[2] Thứ hai, nấu ăn ở nhà giúp bạn kiểm soát lượng dầu, muối và đường trong từng món."
+              },
+              {
+                "id": "qt-ins-ex3-p0-s3",
+                "en": "[3] Still, many beginners worry that cooking takes too much time after work, so they start with simple fifteen-minute recipes.",
+                "vi": "[3] Dẫu vậy, nhiều người mới bắt đầu lo ngại việc nấu nướng tốn quá nhiều thời gian sau giờ làm, nên họ khởi đầu bằng những công thức đơn giản chỉ mất mười lăm phút."
+              },
+              {
+                "id": "qt-ins-ex3-p0-s4",
+                "en": "[4]",
+                "vi": "[4]"
+              }
+            ]
+          }
+        ],
+        "evidenceText": "[1] First, preparing your own food usually costs much less than ordering delivery every day. [2] Second, home cooking lets you control how much oil, salt, and sugar go into each dish.",
         "highlightTarget": "[3]",
-        "question": "Which of the following square brackets [1], [2], [3], or [4] best indicates where the following sentence could be added? 'In other words, the comparison may reveal more about the families than about the method itself.'",
+        "question": "Which of the following square brackets [1], [2], [3], or [4] best indicates where the following sentence could be added? \"Both advantages explain why many people are trying to cook more often.\"",
         "options": [
           {
             "letter": "A",
@@ -4117,103 +3998,174 @@ window.VSTEP_QUESTION_TYPES = [
           }
         ],
         "answer": "C",
-        "explain": "Cụm 'In other words, the comparison may reveal more about the families than about the method itself' tóm lược ngay cả 2 lý do về GIA ĐÌNH vừa nêu trước [3] (gia đình tự nguyện nộp điểm + phụ huynh học vấn cao, sát sao hơn). Câu ngay sau [3] ('Once such factors are taken into account...') tiếp nối cực tự nhiên → Chọn C ([3])."
-      },
+        "analysisSteps": [
+          "Bước 1 (Soi móc nối vàng 'Both advantages'): Cụm 'Both advantages' (Cả hai lợi ích) bắt buộc ngay phía trước phải vừa liệt kê xong ĐÚNG 2 lợi ích!",
+          "Bước 2 (Loại [1] và [2]): Trước [1] chưa nêu lợi ích nào; trước [2] mới chỉ nêu 1 lợi ích ('First, ... costs much less') → Loại cả [1] và [2].",
+          "Bước 3 (Kiểm tra [3]): Trước [3] đã liệt kê đủ cả 2 lợi ích ('First...' và 'Second...'). Câu ngay sau [3] mở đầu bằng 'Still, many beginners worry...' tạo sự tương phản mượt mà với ý 'trying to cook more often'!",
+          "Bước 4 (Loại [4]): Câu trước [4] nói về nỗi lo mất thời gian chứ không phải 2 lợi ích → Chọn C ([3])."
+        ]
+      }
+    ],
+    "exercises": [
       {
-        "id": "qt-ins-pr2",
-        "source": "VSTEP Owl - Đề 212 - Part 4",
-        "topic": "Fiddler Crabs and Coastal Wetlands",
-        "topicVi": "Áp lực đe dọa vùng đất ngập nước ven biển của cua còng",
-        "level": "B2–C1",
+        "id": "qt-ins-pr1",
+        "source": "VSTEP Reading Studio - B1 Practice",
+        "topic": "Taking Short Breaks While Studying",
+        "topicVi": "Nghỉ giải lao ngắn khi học bài",
+        "level": "B1",
         "excerpt": [
           {
-            "label": "Đoạn 6",
-            "en": "Fiddler crabs are not, however, immune to the pressures now bearing on coastal wetlands. [A] Development steadily erases the mudflats they need, particularly where shorelines are hardened with concrete or stone. [B] Rising seas add a slower but potentially serious threat, since marshes hemmed in by seawalls and buildings cannot migrate inland as the water advances. [C] Whether fiddler crabs cope will therefore depend largely on whether marshes are given room to move. [D]",
-            "vi": "Tuy nhiên, cua còng không hề miễn nhiễm trước những áp lực đang đè nặng lên các vùng đất ngập nước ven biển. [A] Quá trình đô thị hóa dần xóa sổ các bãi bùn chúng cần, đặc biệt nơi bờ biển bị bê tông hóa hoặc kè đá. [B] Nước biển dâng thêm một mối đe dọa chậm hơn nhưng tiềm ẩn mức độ nghiêm trọng, vì đầm lầy bị kẹt bởi đê biển và công trình không thể lùi vào đất liền khi nước tiến vào. [C] Vì thế, việc cua còng có xoay xở được hay không phần lớn phụ thuộc vào việc đầm lầy có được chừa không gian để dịch chuyển hay không. [D]",
+            "label": "Đoạn 2",
+            "en": "Many students try to study for three or four hours without stopping, especially before an important exam. [1] After the first hour, however, their minds grow tired and they start to forget what they read. [2] For instance, they can study with full focus for twenty-five minutes and then rest for five minutes. [3] During this short break, stretching or drinking water works much better than scrolling on a phone. [4]",
+            "vi": "Nhiều học sinh cố gắng học liên tục ba hoặc bốn tiếng không nghỉ, đặc biệt trước một kỳ thi quan trọng. [1] Tuy nhiên, sau giờ đầu tiên, đầu óc họ trở nên mệt mỏi và họ bắt đầu quên những gì đã đọc. [2] Chẳng hạn, họ có thể học tập trung hoàn toàn trong hai mươi lăm phút rồi nghỉ năm phút. [3] Trong giờ nghỉ ngắn này, vươn vai hoặc uống nước hiệu quả hơn nhiều so với việc lướt điện thoại. [4]",
             "sentences": [
               {
-                "id": "qt-ins-pr2-p0-s0",
-                "en": "Fiddler crabs are not, however, immune to the pressures now bearing on coastal wetlands.",
-                "vi": "Tuy nhiên, cua còng không hề miễn nhiễm trước những áp lực đang đè nặng lên các vùng đất ngập nước ven biển."
+                "id": "qt-ins-pr1-p0-s0",
+                "en": "Many students try to study for three or four hours without stopping, especially before an important exam.",
+                "vi": "Nhiều học sinh cố gắng học liên tục ba hoặc bốn tiếng không nghỉ, đặc biệt trước một kỳ thi quan trọng."
               },
               {
-                "id": "qt-ins-pr2-p0-s1",
-                "en": "[A] Development steadily erases the mudflats they need, particularly where shorelines are hardened with concrete or stone.",
-                "vi": "[A] Quá trình đô thị hóa dần xóa sổ các bãi bùn chúng cần, đặc biệt nơi bờ biển bị bê tông hóa hoặc kè đá."
+                "id": "qt-ins-pr1-p0-s1",
+                "en": "[1] After the first hour, however, their minds grow tired and they start to forget what they read.",
+                "vi": "[1] Tuy nhiên, sau giờ đầu tiên, đầu óc họ trở nên mệt mỏi và họ bắt đầu quên những gì đã đọc."
               },
               {
-                "id": "qt-ins-pr2-p0-s2",
-                "en": "[B] Rising seas add a slower but potentially serious threat, since marshes hemmed in by seawalls and buildings cannot migrate inland as the water advances.",
-                "vi": "[B] Nước biển dâng thêm một mối đe dọa chậm hơn nhưng tiềm ẩn mức độ nghiêm trọng, vì đầm lầy bị kẹt bởi đê biển và công trình không thể lùi vào đất liền khi nước tiến vào."
+                "id": "qt-ins-pr1-p0-s2",
+                "en": "[2] For instance, they can study with full focus for twenty-five minutes and then rest for five minutes.",
+                "vi": "[2] Chẳng hạn, họ có thể học tập trung hoàn toàn trong hai mươi lăm phút rồi nghỉ năm phút."
               },
               {
-                "id": "qt-ins-pr2-p0-s3",
-                "en": "[C] Whether fiddler crabs cope will therefore depend largely on whether marshes are given room to move.",
-                "vi": "[C] Vì thế, việc cua còng có xoay xở được hay không phần lớn phụ thuộc vào việc đầm lầy có được chừa không gian để dịch chuyển hay không."
+                "id": "qt-ins-pr1-p0-s3",
+                "en": "[3] During this short break, stretching or drinking water works much better than scrolling on a phone.",
+                "vi": "[3] Trong giờ nghỉ ngắn này, vươn vai hoặc uống nước hiệu quả hơn nhiều so với việc lướt điện thoại."
               },
               {
-                "id": "qt-ins-pr2-p0-s4",
-                "en": "[D]",
-                "vi": "[D]"
+                "id": "qt-ins-pr1-p0-s4",
+                "en": "[4]",
+                "vi": "[4]"
               }
             ]
           }
         ],
-        "evidenceText": "Rising seas add a slower but potentially serious threat, since marshes hemmed in by seawalls and buildings cannot migrate inland as the water advances. [C]",
-        "highlightTarget": "[C]",
-        "question": "Look at the four squares [A], [B], [C], and [D] in paragraph 6 that show where the following sentence could be added: \"Both pressures narrow the band of intertidal mud where the crabs can live.\" Where would the sentence best fit?",
+        "evidenceText": "[1] After the first hour, however, their minds grow tired and they start to forget what they read.",
+        "highlightTarget": "[2]",
+        "question": "Which of the following square brackets [1], [2], [3], or [4] best indicates where the following sentence could be added? \"To avoid this problem, teachers often recommend taking regular short breaks.\"",
         "options": [
           {
             "letter": "A",
-            "text": "[A]"
+            "text": "[1]"
           },
           {
             "letter": "B",
-            "text": "[B]"
+            "text": "[2]"
           },
           {
             "letter": "C",
-            "text": "[C]"
+            "text": "[3]"
           },
           {
             "letter": "D",
-            "text": "[D]"
+            "text": "[4]"
           }
         ],
-        "answer": "C",
-        "explain": "Móc nối vàng là cụm 'Both pressures' (Cả hai áp lực)! Trước [A] chưa nêu áp lực nào; trước [B] mới nêu ĐÚNG 1 áp lực (Development); đến trước [C] mới nêu đủ CẢ HAI áp lực (1: Development + 2: Rising seas) → Chèn vào [C] là duy nhất hợp logic → Chọn C ([C])."
+        "answer": "B",
+        "explain": "Câu cần chèn có 2 móc nối cực rõ: (1) 'To avoid this problem' gọi lại vấn đề mệt mỏi và hay quên vừa nêu ngay trước [2]; (2) 'taking regular short breaks' mở đường cho câu ví dụ ngay sau [2] ('For instance, ... study twenty-five minutes and then rest for five minutes') → Chọn B ([2])."
+      },
+      {
+        "id": "qt-ins-pr2",
+        "source": "VSTEP Reading Studio - B1 Practice",
+        "topic": "Community Gardens in Cities",
+        "topicVi": "Vườn cộng đồng trong thành phố",
+        "level": "B1",
+        "excerpt": [
+          {
+            "label": "Đoạn 3",
+            "en": "In many crowded cities, empty lots are being turned into small community gardens where local residents can grow vegetables and herbs. [1] Families who live in tall apartment buildings finally have a place to touch the soil and harvest fresh tomatoes or lettuce. [2] Children also enjoy helping their parents water the plants and watching seeds slowly grow into food. [3] Older neighbors often stop by in the afternoon to share gardening tips and chat with younger families. [4]",
+            "vi": "Ở nhiều thành phố đông đúc, các bãi đất trống đang được biến thành những khu vườn cộng đồng nhỏ nơi người dân địa phương có thể trồng rau và thảo mộc. [1] Các gia đình sống trong chung cư cao tầng cuối cùng cũng có nơi để chạm vào đất và thu hoạch cà chua hay rau xà lách tươi. [2] Trẻ em cũng thích giúp bố mẹ tưới cây và ngắm hạt giống lớn dần thành thực phẩm. [3] Hàng xóm lớn tuổi thường ghé qua vào buổi chiều để chia sẻ mẹo làm vườn và trò chuyện với các gia đình trẻ. [4]",
+            "sentences": [
+              {
+                "id": "qt-ins-pr2-p0-s0",
+                "en": "In many crowded cities, empty lots are being turned into small community gardens where local residents can grow vegetables and herbs.",
+                "vi": "Ở nhiều thành phố đông đúc, các bãi đất trống đang được biến thành những khu vườn cộng đồng nhỏ nơi người dân địa phương có thể trồng rau và thảo mộc."
+              },
+              {
+                "id": "qt-ins-pr2-p0-s1",
+                "en": "[1] Families who live in tall apartment buildings finally have a place to touch the soil and harvest fresh tomatoes or lettuce.",
+                "vi": "[1] Các gia đình sống trong chung cư cao tầng cuối cùng cũng có nơi để chạm vào đất và thu hoạch cà chua hay rau xà lách tươi."
+              },
+              {
+                "id": "qt-ins-pr2-p0-s2",
+                "en": "[2] Children also enjoy helping their parents water the plants and watching seeds slowly grow into food.",
+                "vi": "[2] Trẻ em cũng thích giúp bố mẹ tưới cây và ngắm hạt giống lớn dần thành thực phẩm."
+              },
+              {
+                "id": "qt-ins-pr2-p0-s3",
+                "en": "[3] Older neighbors often stop by in the afternoon to share gardening tips and chat with younger families.",
+                "vi": "[3] Hàng xóm lớn tuổi thường ghé qua vào buổi chiều để chia sẻ mẹo làm vườn và trò chuyện với các gia đình trẻ."
+              },
+              {
+                "id": "qt-ins-pr2-p0-s4",
+                "en": "[4]",
+                "vi": "[4]"
+              }
+            ]
+          }
+        ],
+        "evidenceText": "[3] Older neighbors often stop by in the afternoon to share gardening tips and chat with younger families.",
+        "highlightTarget": "[4]",
+        "question": "Which of the following square brackets [1], [2], [3], or [4] best indicates where the following sentence could be added? \"As a result, these shared green spaces do more than produce food; they also bring people of different ages closer together.\"",
+        "options": [
+          {
+            "letter": "A",
+            "text": "[1]"
+          },
+          {
+            "letter": "B",
+            "text": "[2]"
+          },
+          {
+            "letter": "C",
+            "text": "[3]"
+          },
+          {
+            "letter": "D",
+            "text": "[4]"
+          }
+        ],
+        "answer": "D",
+        "explain": "Cụm 'As a result, ... bring people of different ages closer together' là câu kết luận tổng hợp sau khi đoạn văn đã lần lượt nhắc đủ cả các gia đình trẻ, trẻ em và hàng xóm lớn tuổi (ngay trước [4]). Ở [1], [2], [3] vẫn chưa nêu đủ các nhóm tuổi khác nhau giao lưu với nhau → Chọn D ([4])."
       },
       {
         "id": "qt-ins-pr3",
-        "source": "VSTEP Owl - Đề 211 - Part 4",
-        "topic": "Mask Wearing and Skincare in Singapore",
-        "topicVi": "Thói quen trang điểm thay đổi khi đeo khẩu trang ở Singapore",
-        "level": "B2–C1",
+        "source": "VSTEP Reading Studio - B1–B2 Practice",
+        "topic": "Using Reusable Water Bottles",
+        "topicVi": "Sử dụng bình nước tái sử dụng",
+        "level": "B1–B2",
         "excerpt": [
           {
-            "label": "Đoạn 4",
-            "en": "Beauty habits changed in tandem. [A] Many women abandoned or reduced foundation, which smears against fabric and can clog pores beneath it. [B] Lip products, which smudge onto the mask and go unseen, reportedly suffered a similar decline. [C] Attention turned instead to the eyes, which remained visible above the mask, and to a simpler routine of cleansing, moisturizing, and sun protection recommended by clinics and magazines alike. [D]",
-            "vi": "Thói quen làm đẹp cũng thay đổi song song. [A] Nhiều phụ nữ bỏ hoặc giảm dùng kem nền, loại dễ lem vào vải khẩu trang và có thể làm bít lỗ chân lông bên dưới. [B] Các sản phẩm môi, vốn dễ dính lên khẩu trang và bị che khuất, cũng được ghi nhận sụt giảm tương tự. [C] Sự chú ý thay vào đó chuyển sang đôi mắt — phần vẫn lộ ra phía trên khẩu trang — và sang quy trình đơn giản hơn gồm làm sạch, dưỡng ẩm và chống nắng được cả phòng khám lẫn tạp chí khuyên dùng. [D]",
+            "label": "Đoạn 2",
+            "en": "Every day, millions of single-use plastic water bottles are bought, emptied in a few minutes, and thrown away. [A] Fortunately, switching to a reusable bottle is an easy step that almost anyone can take. [B] Although a good metal or glass bottle costs a little more at first, it can last for years and quickly saves money. [C] Many schools, offices, and airports now offer free refilling stations to make the habit even easier. [D]",
+            "vi": "Mỗi ngày, hàng triệu chai nước nhựa dùng một lần được mua, uống hết trong vài phút rồi vứt bỏ. [A] May mắn thay, chuyển sang bình nước tái sử dụng là bước đi đơn giản mà hầu như ai cũng làm được. [B] Dù một chiếc bình kim loại hoặc thủy tinh tốt ban đầu đắt hơn một chút, nó có thể dùng nhiều năm và nhanh chóng giúp tiết kiệm tiền. [C] Nhiều trường học, văn phòng và sân bay hiện nay cung cấp trạm tiếp nước miễn phí để thói quen này càng dễ thực hiện hơn. [D]",
             "sentences": [
               {
                 "id": "qt-ins-pr3-p0-s0",
-                "en": "Beauty habits changed in tandem.",
-                "vi": "Thói quen làm đẹp cũng thay đổi song song."
+                "en": "Every day, millions of single-use plastic water bottles are bought, emptied in a few minutes, and thrown away.",
+                "vi": "Mỗi ngày, hàng triệu chai nước nhựa dùng một lần được mua, uống hết trong vài phút rồi vứt bỏ."
               },
               {
                 "id": "qt-ins-pr3-p0-s1",
-                "en": "[A] Many women abandoned or reduced foundation, which smears against fabric and can clog pores beneath it.",
-                "vi": "[A] Nhiều phụ nữ bỏ hoặc giảm dùng kem nền, loại dễ lem vào vải khẩu trang và có thể làm bít lỗ chân lông bên dưới."
+                "en": "[A] Fortunately, switching to a reusable bottle is an easy step that almost anyone can take.",
+                "vi": "[A] May mắn thay, chuyển sang bình nước tái sử dụng là bước đi đơn giản mà hầu như ai cũng làm được."
               },
               {
                 "id": "qt-ins-pr3-p0-s2",
-                "en": "[B] Lip products, which smudge onto the mask and go unseen, reportedly suffered a similar decline.",
-                "vi": "[B] Các sản phẩm môi, vốn dễ dính lên khẩu trang và bị che khuất, cũng được ghi nhận sụt giảm tương tự."
+                "en": "[B] Although a good metal or glass bottle costs a little more at first, it can last for years and quickly saves money.",
+                "vi": "[B] Dù một chiếc bình kim loại hoặc thủy tinh tốt ban đầu đắt hơn một chút, nó có thể dùng nhiều năm và nhanh chóng giúp tiết kiệm tiền."
               },
               {
                 "id": "qt-ins-pr3-p0-s3",
-                "en": "[C] Attention turned instead to the eyes, which remained visible above the mask, and to a simpler routine of cleansing, moisturizing, and sun protection recommended by clinics and magazines alike.",
-                "vi": "[C] Sự chú ý thay vào đó chuyển sang đôi mắt — phần vẫn lộ ra phía trên khẩu trang — và sang quy trình đơn giản hơn gồm làm sạch, dưỡng ẩm và chống nắng được cả phòng khám lẫn tạp chí khuyên dùng."
+                "en": "[C] Many schools, offices, and airports now offer free refilling stations to make the habit even easier.",
+                "vi": "[C] Nhiều trường học, văn phòng và sân bay hiện nay cung cấp trạm tiếp nước miễn phí để thói quen này càng dễ thực hiện hơn."
               },
               {
                 "id": "qt-ins-pr3-p0-s4",
@@ -4223,9 +4175,9 @@ window.VSTEP_QUESTION_TYPES = [
             ]
           }
         ],
-        "evidenceText": "Lip products, which smudge onto the mask and go unseen, reportedly suffered a similar decline. [C]",
-        "highlightTarget": "[C]",
-        "question": "Look at the four squares [A], [B], [C], and [D] in paragraph 4 that show where the following sentence could be added: \"Both products had long been staples of many women's daily routines.\" Where would the sentence best fit?",
+        "evidenceText": "Every day, millions of single-use plastic water bottles are bought, emptied in a few minutes, and thrown away.",
+        "highlightTarget": "[A]",
+        "question": "Look at the four squares [A], [B], [C], and [D] in paragraph 2 that show where the following sentence could be added: \"Most of these plastic bottles are never recycled and end up polluting rivers, beaches, and landfills.\" Where would the sentence best fit?",
         "options": [
           {
             "letter": "A",
@@ -4244,52 +4196,52 @@ window.VSTEP_QUESTION_TYPES = [
             "text": "[D]"
           }
         ],
-        "answer": "C",
-        "explain": "Cụm 'Both products' (Cả hai sản phẩm) đòi hỏi 2 sản phẩm phải vừa được liệt kê xong ngay phía trước! Sau [A] là sản phẩm 1 (foundation - kem nền), sau [B] là sản phẩm 2 (lip products - son/sản phẩm môi). Do đó vị trí khớp khít để nhận xét về cả hai sản phẩm chính là [C] → Chọn C ([C])."
+        "answer": "A",
+        "explain": "Cụm 'Most of these plastic bottles' quy chiếu trực tiếp về 'millions of single-use plastic water bottles' ngay trước [A], nêu rõ hậu quả ô nhiễm rồi dẫn tự nhiên sang giải pháp 'Fortunately, switching to a reusable bottle...' ngay sau [A]. Từ [B] trở đi đoạn văn đã chuyển sang bình kim loại/thủy tinh tái sử dụng → Chọn A ([A])."
       },
       {
         "id": "qt-ins-pr4",
-        "source": "VSTEP Owl - Đề 213 - Part 4",
-        "topic": "The Future of Global English",
-        "topicVi": "Hai xu hướng thay đổi từ bên trong của tiếng Anh toàn cầu",
-        "level": "B2–C1",
+        "source": "VSTEP Reading Studio - B1–B2 Practice",
+        "topic": "Why Paper Books Are Still Popular",
+        "topicVi": "Vì sao sách giấy vẫn được ưa chuộng",
+        "level": "B1–B2",
         "excerpt": [
           {
-            "label": "Đoạn 4",
-            "en": "English is also changing from within. [A] In Singapore, India, Nigeria, and many other countries, local varieties have developed their own vocabulary, grammar, and rhythm, and many speakers regard them as legitimate forms of English rather than as mistakes. [B] At the same time, in business and academia, people with different first languages increasingly use English among themselves, often with no native speaker present, adapting it to be clear rather than correct. [C] That shift is already visible in dictionaries and examinations, where regional forms once marked as errors are increasingly accepted. [D] Some educators worry that growing diversity will make mutual understanding harder, while others argue that flexibility has always been the secret of the language's success.",
-            "vi": "Tiếng Anh cũng đang thay đổi từ bên trong. [A] Ở Singapore, Ấn Độ, Nigeria và nhiều nước khác, các biến thể địa phương đã phát triển từ vựng, ngữ pháp và nhịp điệu riêng, và nhiều người coi chúng là các dạng tiếng Anh hợp lệ thay vì lỗi sai. [B] Đồng thời, trong kinh doanh và học thuật, những người có tiếng mẹ đẻ khác nhau ngày càng dùng tiếng Anh với nhau mà thường không có người bản ngữ tham dự, điều chỉnh nó để rõ ràng thay vì chuẩn xác tuyệt đối. [C] Sự dịch chuyển đó đã thể hiện rõ trong từ điển và kỳ thi, nơi các dạng địa phương từng bị gạch là lỗi nay ngày càng được chấp nhận. [D] Một số nhà giáo dục lo ngại sự đa dạng tăng lên sẽ làm khó hiểu nhau hơn, trong khi số khác cho rằng sự linh hoạt luôn là bí quyết thành công của ngôn ngữ này.",
+            "label": "Đoạn 3",
+            "en": "Although e-books are easy to carry, printed books remain surprisingly popular with readers of all ages. [A] First, reading on paper gives tired eyes a welcome break from bright phone and computer screens. [B] Second, many readers enjoy the physical feeling of turning real pages and collecting books on a shelf at home. [C] Bookstores have noticed this lasting interest and now often include cozy cafés or reading corners to welcome visitors. [D]",
+            "vi": "Dù sách điện tử rất tiện mang theo, sách in vẫn được độc giả ở mọi lứa tuổi ưa chuộng một cách đáng ngạc nhiên. [A] Thứ nhất, đọc trên giấy giúp đôi mắt mệt mỏi có khoảng nghỉ dễ chịu khỏi màn hình điện thoại và máy tính sáng chói. [B] Thứ hai, nhiều độc giả yêu thích cảm giác thực khi lật từng trang giấy và sưu tầm sách trên kệ tại nhà. [C] Các hiệu sách đã nhận ra sự yêu thích bền bỉ này và ngày nay thường bố trí thêm quán cà phê ấm cúng hoặc góc đọc sách để chào đón khách ghé thăm. [D]",
             "sentences": [
               {
                 "id": "qt-ins-pr4-p0-s0",
-                "en": "English is also changing from within.",
-                "vi": "Tiếng Anh cũng đang thay đổi từ bên trong."
+                "en": "Although e-books are easy to carry, printed books remain surprisingly popular with readers of all ages.",
+                "vi": "Dù sách điện tử rất tiện mang theo, sách in vẫn được độc giả ở mọi lứa tuổi ưa chuộng một cách đáng ngạc nhiên."
               },
               {
                 "id": "qt-ins-pr4-p0-s1",
-                "en": "[A] In Singapore, India, Nigeria, and many other countries, local varieties have developed their own vocabulary, grammar, and rhythm, and many speakers regard them as legitimate forms of English rather than as mistakes.",
-                "vi": "[A] Ở Singapore, Ấn Độ, Nigeria và nhiều nước khác, các biến thể địa phương đã phát triển từ vựng, ngữ pháp và nhịp điệu riêng, và nhiều người coi chúng là các dạng tiếng Anh hợp lệ thay vì lỗi sai."
+                "en": "[A] First, reading on paper gives tired eyes a welcome break from bright phone and computer screens.",
+                "vi": "[A] Thứ nhất, đọc trên giấy giúp đôi mắt mệt mỏi có khoảng nghỉ dễ chịu khỏi màn hình điện thoại và máy tính sáng chói."
               },
               {
                 "id": "qt-ins-pr4-p0-s2",
-                "en": "[B] At the same time, in business and academia, people with different first languages increasingly use English among themselves, often with no native speaker present, adapting it to be clear rather than correct.",
-                "vi": "[B] Đồng thời, trong kinh doanh và học thuật, những người có tiếng mẹ đẻ khác nhau ngày càng dùng tiếng Anh với nhau mà thường không có người bản ngữ tham dự, điều chỉnh nó để rõ ràng thay vì chuẩn xác tuyệt đối."
+                "en": "[B] Second, many readers enjoy the physical feeling of turning real pages and collecting books on a shelf at home.",
+                "vi": "[B] Thứ hai, nhiều độc giả yêu thích cảm giác thực khi lật từng trang giấy và sưu tầm sách trên kệ tại nhà."
               },
               {
                 "id": "qt-ins-pr4-p0-s3",
-                "en": "[C] That shift is already visible in dictionaries and examinations, where regional forms once marked as errors are increasingly accepted.",
-                "vi": "[C] Sự dịch chuyển đó đã thể hiện rõ trong từ điển và kỳ thi, nơi các dạng địa phương từng bị gạch là lỗi nay ngày càng được chấp nhận."
+                "en": "[C] Bookstores have noticed this lasting interest and now often include cozy cafés or reading corners to welcome visitors.",
+                "vi": "[C] Các hiệu sách đã nhận ra sự yêu thích bền bỉ này và ngày nay thường bố trí thêm quán cà phê ấm cúng hoặc góc đọc sách để chào đón khách ghé thăm."
               },
               {
                 "id": "qt-ins-pr4-p0-s4",
-                "en": "[D] Some educators worry that growing diversity will make mutual understanding harder, while others argue that flexibility has always been the secret of the language's success.",
-                "vi": "[D] Một số nhà giáo dục lo ngại sự đa dạng tăng lên sẽ làm khó hiểu nhau hơn, trong khi số khác cho rằng sự linh hoạt luôn là bí quyết thành công của ngôn ngữ này."
+                "en": "[D]",
+                "vi": "[D]"
               }
             ]
           }
         ],
-        "evidenceText": "At the same time, in business and academia, people with different first languages increasingly use English among themselves, often with no native speaker present, adapting it to be clear rather than correct. [C]",
+        "evidenceText": "[A] First, reading on paper gives tired eyes a welcome break from bright phone and computer screens. [B] Second, many readers enjoy the physical feeling of turning real pages and collecting books on a shelf at home.",
         "highlightTarget": "[C]",
-        "question": "Look at the four squares [A], [B], [C], and [D] in paragraph 4 that show where the following sentence could be added to the passage. \"Both trends, however, suggest that the language's future will be decided less by its original homelands than by its daily users.\" Where would the sentence best fit?",
+        "question": "Look at the four squares [A], [B], [C], and [D] in paragraph 3 that show where the following sentence could be added: \"Both reasons help explain why sales of paper books have stayed strong in the digital age.\" Where would the sentence best fit?",
         "options": [
           {
             "letter": "A",
@@ -4309,7 +4261,7 @@ window.VSTEP_QUESTION_TYPES = [
           }
         ],
         "answer": "C",
-        "explain": "Cụm 'Both trends' (Cả hai xu hướng) chỉ 2 xu hướng vừa được giới thiệu liên tiếp: (1) biến thể địa phương ở Singapore/Ấn Độ/Nigeria (giữa [A] và [B]) và (2) giao tiếp bằng tiếng Anh giữa những người không bản ngữ ('At the same time...' giữa [B] và [C]). Ngay sau [C], cụm 'That shift' nối tiếp hoàn hảo với nhận định về sự chuyển quyền quyết định sang người dùng hằng ngày → Chọn C ([C])."
+        "explain": "Cụm 'Both reasons' (Cả hai lý do) đòi hỏi 2 lý do phải vừa được nêu đủ ngay phía trước! Giữa [A]–[B] là lý do 1 ('First, ... gives tired eyes a welcome break'), giữa [B]–[C] là lý do 2 ('Second, ... turning real pages'). Chèn vào [C] nối mượt sang cụm 'this lasting interest' ở câu kế tiếp → Chọn C ([C])."
       }
     ]
   }
