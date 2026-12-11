@@ -1170,7 +1170,24 @@
     if (state.view === "question-types") {
       return `question-types::${state.currentQuestionTypeId || "hub"}`;
     }
+    if (state.view === "listening-qtypes") {
+      return `listening-qtypes::${state.currentListeningQtId || "hub"}`;
+    }
+    if (state.view === "listening-home") {
+      return `listening-home::${state.currentListeningPartId || "hub"}`;
+    }
     return String(state.view || "home");
+  }
+
+  function hasActiveSelectionInside(el) {
+    try {
+      const sel = window.getSelection ? window.getSelection() : null;
+      if (!sel || sel.isCollapsed || sel.rangeCount === 0) return false;
+      if (!sel.toString().trim()) return false;
+      return sel.getRangeAt(0).intersectsNode(el);
+    } catch (e) {
+      return false;
+    }
   }
 
   function getPageHighlightsForCurrentScope() {
@@ -1200,7 +1217,7 @@
     if (!el || el.nodeType !== 1) return false;
     if (HL_SKIP_TAGS.has(el.tagName)) return true;
     if (el.id === "hl-context-menu") return true;
-    if (el.classList && (el.classList.contains("hl-context-menu") || el.classList.contains("sent-vi-inline"))) return true;
+    if (el.classList && (el.classList.contains("hl-context-menu") || el.classList.contains("sent-vi-inline") || el.classList.contains("mcq-opt-letter"))) return true;
     if (el.hasAttribute && el.hasAttribute("data-sentence-id")) return true;
     return false;
   }
@@ -2659,7 +2676,7 @@
             </p>
 
             <ul class="skill-feature-list">
-              <li><span class="skill-bullet">01</span><span><strong>${LISTENING_QTYPES.length} Dạng Câu Hỏi Listening</strong> — 10 Ví dụ + 15 Bài tập luyện phản xạ từng dạng</span></li>
+              <li><span class="skill-bullet">01</span><span><strong>${LISTENING_QTYPES.length} Dạng Câu Hỏi Listening</strong> — 15 Ví dụ + 15 Bài tập luyện phản xạ từng dạng</span></li>
               <li><span class="skill-bullet">02</span><span><strong>Part 1, Part 2, Part 3</strong> — 9 Ví dụ + 12 Bài tập chuẩn format đề thi VSTEP</span></li>
               <li><span class="skill-bullet">03</span><span><strong>46 tệp Audio thực tế</strong> kèm Transcript ẩn/hiện &amp; Dịch từng câu</span></li>
             </ul>
@@ -3004,9 +3021,8 @@
                   <div class="qt-item-head">
                     <div class="qt-item-head-left">
                       <span class="qt-item-num-tag">VÍ DỤ ${idx + 1}/${exTotal}</span>
-                      <span class="qt-source-meta"><strong>${escapeHtml(ex.title)}</strong> · ${exQList.length} câu hỏi</span>
+                      <span class="qt-source-meta"><strong>${escapeHtml(ex.title)}</strong></span>
                     </div>
-                    <span class="para-level-badge">${isExChecked ? `Đúng ${exCorrect}/${exQList.length}` : escapeHtml(ex.level)}</span>
                   </div>
 
                   ${renderListeningAudioPlayerHtml(ex)}
@@ -3015,7 +3031,6 @@
                   <div class="ls-questions-stack">
                     ${exQList.map(q => {
                       const picked = String(state.lsExampleSelections[q.id] || "").toUpperCase();
-                      const isRight = isExChecked && picked === q.answer;
                       return `
                         <div class="ls-q-block">
                           <div class="qt-question-stem">${exQList.length > 1 ? `Câu ${q.num}. ` : "Câu hỏi: "}${escapeHtml(q.question)}</div>
@@ -3025,36 +3040,27 @@
                               const isRightOpt = opt.letter === q.answer;
                               let cls = "mcq-option-btn";
                               if (isExChecked) {
+                                cls += " is-disabled";
                                 if (isRightOpt) cls += " is-correct-opt";
                                 else if (isSel && !isRightOpt) cls += " is-wrong-opt";
                               } else if (isSel) {
                                 cls += " selected";
                               }
                               return `
-                                <button
-                                  type="button"
+                                <div
+                                  role="button"
+                                  tabindex="${isExChecked ? "-1" : "0"}"
                                   class="${cls}"
                                   data-ls-ex-qid="${escapeHtml(q.id)}"
                                   data-ls-ex-letter="${opt.letter}"
-                                  ${isExChecked ? "disabled" : ""}
+                                  aria-disabled="${isExChecked ? "true" : "false"}"
                                 >
                                   <span class="mcq-opt-letter">${opt.letter}</span>
-                                  <span>${escapeHtml(opt.text)}</span>
-                                </button>
+                                  <span class="mcq-opt-text">${escapeHtml(opt.text)}</span>
+                                </div>
                               `;
                             }).join("")}
                           </div>
-                          ${isExChecked ? `
-                            <div class="qt-analysis-box" style="margin-top:10px;">
-                              <div class="qt-analysis-title">
-                                ✓ Đáp án đúng: ${escapeHtml(q.answer)}
-                                ${isRight ? " (Bạn chọn đúng)" : ` (Bạn chọn: ${escapeHtml(picked || "Trống")})`} — Phân tích từng bước
-                              </div>
-                              <ul class="qt-analysis-list">
-                                ${(q.analysisSteps || []).map(st => `<li>${escapeHtml(st)}</li>`).join("")}
-                              </ul>
-                            </div>
-                          ` : ""}
                         </div>
                       `;
                     }).join("")}
@@ -3111,9 +3117,8 @@
                   <div class="qt-item-head">
                     <div class="qt-item-head-left">
                       <span class="qt-item-num-tag exercise">BÀI TẬP ${idx + 1}/${prTotal}</span>
-                      <span class="qt-source-meta"><strong>${escapeHtml(ex.title)}</strong> · ${qList.length} câu hỏi</span>
+                      <span class="qt-source-meta"><strong>${escapeHtml(ex.title)}</strong></span>
                     </div>
-                    <span class="para-level-badge">${isChecked ? `Đúng ${exCorrect}/${qList.length}` : `${exAnswered}/${qList.length} câu`}</span>
                   </div>
 
                   ${renderListeningAudioPlayerHtml(ex)}
@@ -3132,22 +3137,24 @@
                               const isRightOpt = opt.letter === q.answer;
                               let optCls = "mcq-option-btn";
                               if (isChecked) {
+                                optCls += " is-disabled";
                                 if (isRightOpt) optCls += " is-correct-opt";
                                 else if (isSel && !isRightOpt) optCls += " is-wrong-opt";
                               } else if (isSel) {
                                 optCls += " selected";
                               }
                               return `
-                                <button
-                                  type="button"
+                                <div
+                                  role="button"
+                                  tabindex="${isChecked ? "-1" : "0"}"
                                   class="${optCls}"
                                   data-ls-pr-qid="${escapeHtml(q.id)}"
                                   data-ls-pr-letter="${opt.letter}"
-                                  ${isChecked ? "disabled" : ""}
+                                  aria-disabled="${isChecked ? "true" : "false"}"
                                 >
                                   <span class="mcq-opt-letter">${opt.letter}</span>
-                                  <span>${escapeHtml(opt.text)}</span>
-                                </button>
+                                  <span class="mcq-opt-text">${escapeHtml(opt.text)}</span>
+                                </div>
                               `;
                             }).join("")}
                           </div>
@@ -3234,7 +3241,7 @@
             <div class="home-eyebrow">KỸ NĂNG LISTENING · LUYỆN PHẢN XẠ THEO DẠNG CÂU HỎI</div>
             <h1 class="home-h1">${LISTENING_QTYPES.length} DẠNG CÂU HỎI LISTENING HAY XUẤT HIỆN</h1>
             <p class="home-desc">
-              Luyện riêng từng dạng câu hỏi cốt lõi trước khi vào luyện đầy đủ Part 1 – Part 2 – Part 3. Mỗi dạng gồm lý thuyết nhận diện, mẹo né bẫy, <strong>2 ví dụ audio thực tế</strong> và <strong>3 bài tập chấm điểm ngay</strong>.
+              Luyện riêng từng dạng câu hỏi cốt lõi trước khi vào luyện đầy đủ Part 1 – Part 2 – Part 3. Mỗi dạng gồm lý thuyết nhận diện, mẹo né bẫy, <strong>3 ví dụ audio thực tế</strong> và <strong>3 bài tập chấm điểm ngay</strong>.
             </p>
           </div>
         </div>
@@ -3251,7 +3258,7 @@
                       ? `Đúng ${p.correctQ}/${p.totalQ} câu ✓`
                       : p.checkedExCount > 0
                         ? `Đã làm ${p.checkedExCount}/${p.totalEx} bài tập`
-                        : "2 Ví dụ · 3 Bài tập"}
+                        : "3 Ví dụ · 3 Bài tập"}
                   </span>
                 </div>
 
@@ -3269,7 +3276,7 @@
                 ` : ""}
 
                 <div class="topic-card-footer">
-                  <span>${p.checkedQ > 0 ? `Kết quả: ${p.correctQ}/${p.totalQ} câu đúng` : `Lý thuyết + 2 Ví dụ + 3 Bài tập`}</span>
+                  <span>${p.checkedQ > 0 ? `Kết quả: ${p.correctQ}/${p.totalQ} câu đúng` : `Lý thuyết + 3 Ví dụ + 3 Bài tập`}</span>
                   <span>Vào học &amp; nghe →</span>
                 </div>
               </article>
@@ -3758,15 +3765,16 @@
                     ${(ex.options || []).map(opt => {
                       const isSel = picked === opt.letter;
                       return `
-                        <button
-                          type="button"
+                        <div
+                          role="button"
+                          tabindex="0"
                           class="mcq-option-btn ${isSel ? "selected" : ""}"
                           data-qt-example-id="${escapeHtml(ex.id)}"
                           data-qt-example-letter="${opt.letter}"
                         >
                           <span class="mcq-opt-letter">${opt.letter}</span>
-                          <span>${escapeHtml(opt.text)}</span>
-                        </button>
+                          <span class="mcq-opt-text">${escapeHtml(opt.text)}</span>
+                        </div>
                       `;
                     }).join("")}
                   </div>
@@ -3814,22 +3822,24 @@
                       const isRightOpt = opt.letter === ex.answer;
                       let optCls = "mcq-option-btn";
                       if (isChecked) {
+                        optCls += " is-disabled";
                         if (isRightOpt) optCls += " is-correct-opt";
                         else if (isSel && !isRightOpt) optCls += " is-wrong-opt";
                       } else if (isSel) {
                         optCls += " selected";
                       }
                       return `
-                        <button
-                          type="button"
+                        <div
+                          role="button"
+                          tabindex="${isChecked ? "-1" : "0"}"
                           class="${optCls}"
                           data-qt-ex-id="${escapeHtml(ex.id)}"
                           data-qt-letter="${opt.letter}"
-                          ${isChecked ? "disabled" : ""}
+                          aria-disabled="${isChecked ? "true" : "false"}"
                         >
                           <span class="mcq-opt-letter">${opt.letter}</span>
-                          <span>${escapeHtml(opt.text)}</span>
-                        </button>
+                          <span class="mcq-opt-text">${escapeHtml(opt.text)}</span>
+                        </div>
                       `;
                     }).join("")}
                   </div>
@@ -4237,22 +4247,24 @@
                         const isCorrectOpt = (q.accepted || [q.displayAnswer]).includes(opt.letter);
                         let optCls = "mcq-option-btn";
                         if (isTestSubmitted) {
+                          optCls += " is-disabled";
                           if (isCorrectOpt) optCls += " is-correct-opt";
                           else if (isSel && !isCorrectOpt) optCls += " is-wrong-opt";
                         } else if (isSel) {
                           optCls += " selected";
                         }
                         return `
-                          <button
-                            type="button"
+                          <div
+                            role="button"
+                            tabindex="${isTestSubmitted ? "-1" : "0"}"
                             class="${optCls}"
                             data-mcq-qid="${escapeHtml(q.id)}"
                             data-mcq-letter="${opt.letter}"
-                            ${isTestSubmitted ? "disabled" : ""}
+                            aria-disabled="${isTestSubmitted ? "true" : "false"}"
                           >
                             <span class="mcq-opt-letter">${opt.letter}</span>
-                            <span>${escapeHtml(opt.text)}</span>
-                          </button>
+                            <span class="mcq-opt-text">${escapeHtml(opt.text)}</span>
+                          </div>
                         `;
                       }).join("")}
                     </div>
@@ -5479,11 +5491,17 @@
       });
 
       document.querySelectorAll("[data-ls-ex-qid]").forEach(btn => {
-        btn.onclick = () => {
+        const trigger = () => {
+          if (btn.getAttribute("aria-disabled") === "true") return;
+          if (hasActiveSelectionInside(btn)) return;
           const qId = btn.getAttribute("data-ls-ex-qid");
           const letter = btn.getAttribute("data-ls-ex-letter");
           state.lsExampleSelections[qId] = state.lsExampleSelections[qId] === letter ? "" : letter;
           renderApp();
+        };
+        btn.onclick = trigger;
+        btn.onkeydown = e => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); trigger(); }
         };
       });
 
@@ -5508,12 +5526,18 @@
       });
 
       document.querySelectorAll("[data-ls-pr-qid]").forEach(btn => {
-        btn.onclick = () => {
+        const trigger = () => {
+          if (btn.getAttribute("aria-disabled") === "true") return;
+          if (hasActiveSelectionInside(btn)) return;
           const qId = btn.getAttribute("data-ls-pr-qid");
           const letter = btn.getAttribute("data-ls-pr-letter");
           lsRec.answers[qId] = letter;
           persist();
           renderApp();
+        };
+        btn.onclick = trigger;
+        btn.onkeydown = e => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); trigger(); }
         };
       });
 
@@ -5633,23 +5657,34 @@
       });
 
       document.querySelectorAll("[data-qt-example-id]").forEach(btn => {
-        btn.onclick = () => {
+        const trigger = () => {
+          if (hasActiveSelectionInside(btn)) return;
           const exId = btn.getAttribute("data-qt-example-id");
           const letter = btn.getAttribute("data-qt-example-letter");
           if (!exId) return;
           state.qtExampleSelections[exId] = state.qtExampleSelections[exId] === letter ? "" : letter;
           renderApp();
         };
+        btn.onclick = trigger;
+        btn.onkeydown = e => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); trigger(); }
+        };
       });
 
       document.querySelectorAll("[data-qt-ex-id]").forEach(btn => {
-        btn.onclick = () => {
+        const trigger = () => {
+          if (btn.getAttribute("aria-disabled") === "true") return;
+          if (hasActiveSelectionInside(btn)) return;
           const exId = btn.getAttribute("data-qt-ex-id");
           const letter = btn.getAttribute("data-qt-letter");
           if (!exId || qtRec.submitted || qtRec.checked[exId]) return;
           qtRec.answers[exId] = letter;
           persist();
           renderApp();
+        };
+        btn.onclick = trigger;
+        btn.onkeydown = e => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); trigger(); }
         };
       });
 
@@ -5889,11 +5924,17 @@
       }
 
       document.querySelectorAll("[data-mcq-qid]").forEach(btn => {
-        btn.onclick = () => {
+        const trigger = () => {
+          if (btn.getAttribute("aria-disabled") === "true") return;
+          if (hasActiveSelectionInside(btn)) return;
           if (!pState || pState.submitted) return;
           pState.answers[btn.getAttribute("data-mcq-qid")] = btn.getAttribute("data-mcq-letter");
           persist();
           renderApp();
+        };
+        btn.onclick = trigger;
+        btn.onkeydown = e => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); trigger(); }
         };
       });
 

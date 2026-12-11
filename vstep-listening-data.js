@@ -1,10 +1,10 @@
 // ============================================================================
 // VSTEP LISTENING STUDIO — COMPLETE LESSONS DATA (100% AUTHENTIC VSTEP)
-// 1) VSTEP_LISTENING_QTYPES: 5 Core Question Types (10 Examples + 15 Exercises)
-//    Source: Authentic Hapioclass VSTEP B1 Listening Part 1 exams
+// 1) VSTEP_LISTENING_QTYPES: 5 Core Question Types (15 Examples + 15 Exercises)
+//    Source: Authentic Hapioclass VSTEP B1 & VSTEP Owl Part 1 exams
 // 2) VSTEP_LISTENING_PARTS:  Part 1 (1-speaker announcements), Part 2, Part 3
-//    (9 Examples + 12 Exercises · VSTEP Owl)
-// Total: 46 unique non-overlapping local .m4a audio clips, verbatim transcripts,
+//    (9 Examples + 12 Exercises · Hapioclass B1–B2, VSTEP Minh họa & VSTEP Owl)
+// Total: 51 unique non-overlapping local .m4a audio clips, verbatim transcripts,
 // sentence-level Vietnamese translations, evidence highlights, and analysis.
 // ============================================================================
 
@@ -175,6 +175,68 @@ window.VSTEP_LISTENING_QTYPES = [
               "Bước 1 (Nghe câu ngay sau lời xưng tên): 'I'd like some assistance with planning my fall vacation abroad.'",
               "Bước 2 (Khớp Paraphrase B1): 'assistance with planning' = 'get help arranging'; 'vacation abroad' = 'overseas vacation' → Khớp chính xác phương án B.",
               "Bước 3 (Loại bẫy): Cô ấy nhắc 'colleague' (Betty) chỉ là người giới thiệu, không phải đi hội nghị hay công tác (loại C, D) và không nhắc họ hàng (loại A) → Chọn B."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lqt-purpose-ex3",
+        "num": 3,
+        "source": "VSTEP Owl - Đề Listening 12 - Part 1 (Câu 1)",
+        "title": "Phòng khám bác sĩ Kim gọi xác nhận lịch hẹn",
+        "level": "B1",
+        "audioUrl": "./audio/listening/lqt-purpose-ex3.m4a",
+        "durationLabel": "0:30",
+        "transcript": [
+          {
+            "id": "lqt-purpose-ex3-s0",
+            "speaker": "Voicemail",
+            "en": "Good afternoon. I'm calling for Julie Gibbs. This is Donald Carson from Doctor Kim's office.",
+            "vi": "Chào buổi chiều. Tôi gọi cho cô Julie Gibbs. Tôi là Donald Carson từ phòng khám của Bác sĩ Kim."
+          },
+          {
+            "id": "lqt-purpose-ex3-s1",
+            "speaker": "Voicemail",
+            "en": "I just wanted to confirm your appointment for your annual physical checkup on Friday, June 27 at 3 o'clock. The checkup shouldn't last longer than an hour and a half.",
+            "vi": "Tôi chỉ muốn xác nhận lịch hẹn khám sức khỏe tổng quát hằng năm của cô vào thứ Sáu ngày 27 tháng 6 lúc 3 giờ. Buổi khám sẽ không kéo dài quá một tiếng rưỡi."
+          },
+          {
+            "id": "lqt-purpose-ex3-s2",
+            "speaker": "Voicemail",
+            "en": "Since this is your first visit with Doctor Kim, we'd like you to come to the clinic about 20 minutes early so that we can create a file for you. If you cannot make the appointment, please contact the office at least a day in advance. Thanks.",
+            "vi": "Vì đây là lần đầu cô đến khám bác sĩ Kim, vui lòng đến phòng khám sớm khoảng 20 phút để chúng tôi lập hồ sơ. Nếu không thể đến được, vui lòng báo trước ít nhất một ngày. Cảm ơn."
+          }
+        ],
+        "questions": [
+          {
+            "id": "lqt-purpose-ex3-q1",
+            "num": 1,
+            "question": "What is the purpose of the message?",
+            "options": [
+              {
+                "letter": "A",
+                "text": "To schedule a checkup"
+              },
+              {
+                "letter": "B",
+                "text": "To delay a meeting"
+              },
+              {
+                "letter": "C",
+                "text": "To confirm an appointment"
+              },
+              {
+                "letter": "D",
+                "text": "To request some files"
+              }
+            ],
+            "answer": "C",
+            "evidenceSentenceIds": [
+              "lqt-purpose-ex3-s1"
+            ],
+            "analysisSteps": [
+              "Bước 1 (Soi động từ): A (schedule = đặt lịch mới), B (delay = hoãn), C (confirm = xác nhận lịch đã có), D (request files = yêu cầu hồ sơ).",
+              "Bước 2 (Nghe câu thứ 2): Cụm tín hiệu 'I just wanted to confirm your appointment' khớp trực tiếp với C."
             ]
           }
         ]
@@ -528,6 +590,68 @@ window.VSTEP_LISTENING_QTYPES = [
             ]
           }
         ]
+      },
+      {
+        "id": "lqt-action-ex3",
+        "num": 3,
+        "source": "Hapioclass VSTEP B1 - Đề vlu1010pmc - Part 1 (Câu 5)",
+        "title": "Hỏi nhân viên bãi biển về chuyến đi tàu buổi chiều",
+        "level": "B1",
+        "audioUrl": "./audio/listening/lqt-action-ex3.m4a",
+        "durationLabel": "0:26",
+        "transcript": [
+          {
+            "id": "lqt-action-ex3-s0",
+            "speaker": "Beach Officer",
+            "en": "The red flags mean the waves are dangerous today, so swimming isn't allowed on this beach.",
+            "vi": "Cờ đỏ báo hiệu hôm nay sóng lớn nguy hiểm nên không được phép bơi ở bãi biển này."
+          },
+          {
+            "id": "lqt-action-ex3-s1",
+            "speaker": "Visitor",
+            "en": "Oh no. Does that mean our boat trip this afternoon is cancelled too?",
+            "vi": "Ôi không. Vậy có nghĩa là chuyến đi tàu chiều nay của chúng tôi cũng bị hủy luôn sao?"
+          },
+          {
+            "id": "lqt-action-ex3-s2",
+            "speaker": "Beach Officer",
+            "en": "Not necessarily. The boat may use the quiet bay instead. The tour company will send you a message before 12 o'clock.",
+            "vi": "Chưa hẳn đâu. Tàu có thể sẽ đi vào vùng vịnh lặng sóng thay thế. Công ty du lịch sẽ gửi tin nhắn báo cho quý khách trước 12 giờ trưa."
+          }
+        ],
+        "questions": [
+          {
+            "id": "lqt-action-ex3-q1",
+            "num": 1,
+            "question": "What should the visitor do about the boat trip?",
+            "options": [
+              {
+                "letter": "A",
+                "text": "Go swimming in the quiet bay"
+              },
+              {
+                "letter": "B",
+                "text": "Ask for a refund straight away"
+              },
+              {
+                "letter": "C",
+                "text": "Wait to hear from the company"
+              },
+              {
+                "letter": "D",
+                "text": "Go to the boat at twelve"
+              }
+            ],
+            "answer": "C",
+            "evidenceSentenceIds": [
+              "lqt-action-ex3-s2"
+            ],
+            "analysisSteps": [
+              "Bước 1 (Bắt thông tin cuối đoạn): Chuyến tàu chưa chắc bị hủy ('Not necessarily') và 'The tour company will send you a message before 12 o'clock.'",
+              "Bước 2 (Khớp hành động): Du khách chỉ cần chờ thông báo từ công ty du lịch ('Wait to hear from the company') → Chọn C."
+            ]
+          }
+        ]
       }
     ],
     "exercises": [
@@ -873,6 +997,69 @@ window.VSTEP_LISTENING_QTYPES = [
             "analysisSteps": [
               "Bước 1 (Loại lịch buổi sáng): 'presentations' (A) và 'panel discussions' (C) diễn ra vào BUỔI SÁNG ('Each morning...').",
               "Bước 2 (Chờ mốc 'In the afternoon'): 'participants will join small groups to work on action plans' ↔ 'Develop practical plans in small teams' → Chọn B."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lqt-detail-ex3",
+        "num": 3,
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full04 - Part 1 (Câu 5)",
+        "title": "Cuộc họp doanh số quý về sản phẩm máy tính bảng",
+        "level": "B1",
+        "audioUrl": "./audio/listening/lqt-detail-ex3.m4a",
+        "durationLabel": "0:28",
+        "transcript": [
+          {
+            "id": "lqt-detail-ex3-s0",
+            "speaker": "Sales Manager",
+            "en": "Good morning everyone. Thanks for attending this quarterly sales meeting. As you can see on the chart, sales of our mobile tablets have dropped sharply this quarter compared to the same period last year.",
+            "vi": "Chào buổi sáng mọi người. Cảm ơn các bạn đã tham dự cuộc họp doanh số hằng quý. Như mọi người thấy trên biểu đồ, doanh số máy tính bảng di động quý này đã giảm mạnh so với cùng kỳ năm ngoái."
+          },
+          {
+            "id": "lqt-detail-ex3-s1",
+            "speaker": "Sales Manager",
+            "en": "We need to think about how to attract more customers, perhaps through seasonal promotions or special events.",
+            "vi": "Chúng ta cần suy nghĩ cách thu hút thêm khách hàng, có thể thông qua các chương trình khuyến mãi theo mùa hoặc sự kiện đặc biệt."
+          },
+          {
+            "id": "lqt-detail-ex3-s2",
+            "speaker": "Sales Manager",
+            "en": "Let's divide into groups to brainstorm practical strategies for the next quarter.",
+            "vi": "Hãy chia thành các nhóm để cùng lên ý tưởng chiến lược thực tế cho quý tới."
+          }
+        ],
+        "questions": [
+          {
+            "id": "lqt-detail-ex3-q1",
+            "num": 1,
+            "question": "What should employees produce during the group activity?",
+            "options": [
+              {
+                "letter": "A",
+                "text": "Updated charts for last year"
+              },
+              {
+                "letter": "B",
+                "text": "Ideas for improving future sales"
+              },
+              {
+                "letter": "C",
+                "text": "Reports on defective tablet models"
+              },
+              {
+                "letter": "D",
+                "text": "Schedules for seasonal staff training"
+              }
+            ],
+            "answer": "B",
+            "evidenceSentenceIds": [
+              "lqt-detail-ex3-s1",
+              "lqt-detail-ex3-s2"
+            ],
+            "analysisSteps": [
+              "Bước 1 (Loại bẫy lặp từ): 'chart' & 'last year' (A), 'tablets' (C), 'seasonal' (D) đều bị ghép sai nghĩa.",
+              "Bước 2 (Khớp mục tiêu hoạt động nhóm): 'attract more customers ... brainstorm practical strategies for the next quarter' ↔ 'Ideas for improving future sales' → Chọn B."
             ]
           }
         ]
@@ -1227,6 +1414,68 @@ window.VSTEP_LISTENING_QTYPES = [
             "analysisSteps": [
               "Bước 1 (Khoanh từ giới hạn 'FIRST put on'): Huấn luyện viên nói trực tiếp: 'put on sun cream before you leave home, not when practice starts' → loại C và khớp D.",
               "Bước 2 (Loại bẫy mốc giờ khác): Giờ trưa ('lunchtime' — B) là lúc thoa LẠI lần 2 ('again'); '10 o'clock' (A) là lúc nắng gắt → Chọn D."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lqt-loc-ex3",
+        "num": 3,
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full03 - Part 1 (Câu 6)",
+        "title": "Phân công tình nguyện viên dọn vệ sinh Công viên Pine",
+        "level": "B1",
+        "audioUrl": "./audio/listening/lqt-loc-ex3.m4a",
+        "durationLabel": "0:27",
+        "transcript": [
+          {
+            "id": "lqt-loc-ex3-s0",
+            "speaker": "Organizer",
+            "en": "Thank you all for joining today's cleanup activity at Pine Park. We truly appreciate your time and effort.",
+            "vi": "Cảm ơn tất cả các bạn đã tham gia hoạt động dọn dẹp tại Công viên Pine hôm nay. Chúng tôi thực sự trân trọng thời gian và công sức của các bạn."
+          },
+          {
+            "id": "lqt-loc-ex3-s1",
+            "speaker": "Organizer",
+            "en": "This morning, you'll work in groups of four, with each team responsible for a specific section of the park. The area is quite large, so let's begin quickly.",
+            "vi": "Sáng nay, các bạn sẽ làm việc theo nhóm bốn người, mỗi nhóm phụ trách một khu vực cụ thể trong công viên. Khu vực khá rộng nên chúng ta hãy bắt đầu nhanh nhé."
+          },
+          {
+            "id": "lqt-loc-ex3-s2",
+            "speaker": "Organizer",
+            "en": "If you follow me to the van near the flowerbeds, I'll hand out the tools you'll need to get started.",
+            "vi": "Nếu các bạn đi theo tôi ra chiếc xe tải nhỏ gần bồn hoa, tôi sẽ phát các dụng cụ cần thiết để bắt đầu."
+          }
+        ],
+        "questions": [
+          {
+            "id": "lqt-loc-ex3-q1",
+            "num": 1,
+            "question": "What will the organizer do beside the van?",
+            "options": [
+              {
+                "letter": "A",
+                "text": "Distribute equipment needed by volunteers"
+              },
+              {
+                "letter": "B",
+                "text": "Prepare meals for cleanup participants"
+              },
+              {
+                "letter": "C",
+                "text": "Transport teams between park sections"
+              },
+              {
+                "letter": "D",
+                "text": "Receive bags filled with rubbish"
+              }
+            ],
+            "answer": "A",
+            "evidenceSentenceIds": [
+              "lqt-loc-ex3-s2"
+            ],
+            "analysisSteps": [
+              "Bước 1 (Chờ địa điểm 'the van'): Câu cuối nhắc chính xác vị trí 'to the van near the flowerbeds'.",
+              "Bước 2 (Khớp hành động): 'hand out the tools you'll need' = 'Distribute equipment needed by volunteers' → Chọn A."
             ]
           }
         ]
@@ -1586,6 +1835,69 @@ window.VSTEP_LISTENING_QTYPES = [
             ]
           }
         ]
+      },
+      {
+        "id": "lqt-infer-ex3",
+        "num": 3,
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full04 - Part 1 (Câu 7)",
+        "title": "Vinh danh Nhân viên Xuất sắc của Năm Stephanie Campbell",
+        "level": "B1",
+        "audioUrl": "./audio/listening/lqt-infer-ex3.m4a",
+        "durationLabel": "0:32",
+        "transcript": [
+          {
+            "id": "lqt-infer-ex3-s0",
+            "speaker": "Award Host",
+            "en": "Good morning, ladies and gentlemen. Today it's a privilege to recognize our employee of the year, Stephanie Campbell, who leads the vaccine development team.",
+            "vi": "Chào buổi sáng quý vị. Hôm nay thật vinh dự khi được vinh danh nhân viên xuất sắc của năm, cô Stephanie Campbell, người dẫn dắt nhóm phát triển vắc-xin."
+          },
+          {
+            "id": "lqt-infer-ex3-s1",
+            "speaker": "Award Host",
+            "en": "For the past decade, she has overseen 30 researchers and contributed to the creation of vaccines that protect people from dangerous viruses.",
+            "vi": "Trong suốt thập kỷ qua, cô đã phụ trách 30 nhà nghiên cứu và đóng góp vào việc tạo ra các loại vắc-xin bảo vệ con người khỏi những loại vi-rút nguy hiểm."
+          },
+          {
+            "id": "lqt-infer-ex3-s2",
+            "speaker": "Award Host",
+            "en": "Beyond her scientific skills, her compassion and dedication make her an outstanding leader. Please join me in congratulating her on this award.",
+            "vi": "Bên cạnh năng lực khoa học, lòng nhân ái và sự tận tâm đã giúp cô trở thành một nhà lãnh đạo xuất sắc. Xin mời quý vị cùng chúc mừng cô với giải thưởng này."
+          }
+        ],
+        "questions": [
+          {
+            "id": "lqt-infer-ex3-q1",
+            "num": 1,
+            "question": "Why is Stephanie Campbell presented as an outstanding leader?",
+            "options": [
+              {
+                "letter": "A",
+                "text": "She teaches vaccine science at universities"
+              },
+              {
+                "letter": "B",
+                "text": "She combines research leadership with compassion"
+              },
+              {
+                "letter": "C",
+                "text": "She advises officials on public policy"
+              },
+              {
+                "letter": "D",
+                "text": "She achieved record annual product sales"
+              }
+            ],
+            "answer": "B",
+            "evidenceSentenceIds": [
+              "lqt-infer-ex3-s1",
+              "lqt-infer-ex3-s2"
+            ],
+            "analysisSteps": [
+              "Bước 1 (Bắt câu chứa từ khóa 'outstanding leader'): 'Beyond her scientific skills, her compassion and dedication make her an outstanding leader.'",
+              "Bước 2 (Kết hợp vai trò dẫn dắt 30 nhà nghiên cứu): Cô vừa lãnh đạo nghiên cứu vừa giàu lòng nhân ái ('combines research leadership with compassion') → Chọn B."
+            ]
+          }
+        ]
       }
     ],
     "exercises": [
@@ -1796,104 +2108,99 @@ window.VSTEP_LISTENING_PARTS = [
     "num": "01",
     "shortName": "Part 1 · Thông báo ngắn",
     "name": "Part 1 — Thông báo & Hướng dẫn ngắn",
-    "examMeta": "8 câu độc lập (Thông báo 1 người nói) · Mức B1",
-    "targetLevel": "B1",
-    "meaning": "Part 1 gồm 8 đoạn thông báo, lời nhắn thoại hoặc hướng dẫn ngắn (khoảng 30–40 giây mỗi đoạn, phần lớn do 1 người nói) trong các bối cảnh thực tế như sân bay, nhà máy, công ty, siêu thị, trung tâm nghệ thuật, phòng khám... Mỗi đoạn đi kèm ĐÚNG 1 câu hỏi trắc nghiệm và chỉ phát 1 lần duy nhất. Nắm chắc Part 1 giúp học viên giữ vững 6–8/8 điểm nền tảng.",
+    "examMeta": "8 câu độc lập (Thông báo 1 người nói) · Mức B1–B2",
+    "targetLevel": "B1–B2",
+    "meaning": "Part 1 gồm 8 đoạn thông báo, bản tin ngắn hoặc lời nhắn thoại dài khoảng 30–35 giây (chủ yếu 1 người nói) trong bối cảnh thực tế như bản tin thành phố, tổng đài tự động, dự báo thời tiết, cuộc gọi tuyển dụng hay giải trí. Mỗi đoạn đi kèm ĐÚNG 1 câu hỏi và chỉ phát 1 lần duy nhất — dài hơn và nhiều thông tin gây nhiễu hơn phần 5 Dạng câu hỏi.",
     "recognition": [
-      "Đa số là [[thông báo 1 người nói (monologue / announcement / voicemail)]] dài khoảng 30–40 giây, tốc độ tự nhiên.",
-      "Câu hỏi thường xoay quanh [[mục đích thông báo, đối tượng người nghe, nội dung chính, thông tin chi tiết hoặc ngoại lệ (NOT)]].",
-      "Trong cùng một đoạn thông báo thường lồng ghép [[2–3 thông tin nhiễu có thật]] (địa danh, bộ phận, sản phẩm khác) để thử khả năng chọn đúng trọng tâm câu hỏi."
+      "Đa số là [[thông báo / bản tin / lời nhắn thoại 1 người nói]] dài 28–36 giây, tốc độ tự nhiên và chứa nhiều tên riêng, mốc giờ hoặc điều kiện.",
+      "Câu hỏi kiểm tra [[mục đích cuộc gọi, nguyên nhân, vai trò nhân vật, chi tiết thời tiết/giờ giấc hoặc thao tác cần làm theo điều kiện]].",
+      "Trong cùng một đoạn thường cài [[2–3 phương án gây nhiễu có thật trong băng]] (như thứ Bảy vs Chủ nhật, phím 2 vs phím 3 vs máy lẻ, tiền mặt vs thẻ tín dụng)."
     ],
     "sampleStems": [
-      "According to the announcement, what will be built near ...?",
-      "Who is this announcement probably for?",
-      "What is this message about?",
-      "Which part / item is NOT ... / only opened recently?"
+      "Why might museum admission become more expensive?",
+      "What is the purpose of the message / call?",
+      "What will the weather be like when the festival starts?",
+      "What should you do if you want to speak to a member of staff?"
     ],
     "steps": [
       {
-        "title": "Bước 1: Đọc trước câu hỏi & phân loại 4 đáp án (5 giây)",
-        "desc": "Xác định ngay câu hỏi hỏi CÁI GÌ (nội dung thông báo, đối tượng nghe, danh tính người nói, chi tiết vừa mở hay ngoại lệ NOT)."
+        "title": "Bước 1: Gạch chân từ khóa giới hạn ở câu hỏi (5 giây trước khi nghe)",
+        "desc": "Chú ý thật kỹ điều kiện giới hạn như 'when the festival STARTS', 'How did the man WANT to pay?', 'if you want to speak to a member of staff'."
       },
       {
-        "title": "Bước 2: Nghe kỹ 2 câu mở đầu của thông báo",
-        "desc": "Thông báo 1 người nói thường giới thiệu ngay bối cảnh, người nói hoặc mục đích ở 1–2 câu đầu ('This announcement is for...', 'Thank you for calling...', 'I am very pleased to announce...')."
+        "title": "Bước 2: Bám sát 2 câu mở đầu và các từ nối chuyển ý",
+        "desc": "Người nói thường nêu chủ đề ngay đầu băng, sau đó mới đổi hướng bằng 'However...', 'Although...', 'Overnight, however...' — đừng chọn vội khi mới nghe nửa câu đầu!"
       },
       {
-        "title": "Bước 3: Bắt từ khóa đồng nghĩa & loại phương án nhiễu",
-        "desc": "Đáp án đúng hay dùng cách diễn đạt tương đương (ví dụ: 'assembly line employees' = 'Factory employees'; 'relocate to the 10th floor' = 'An office relocation')."
+        "title": "Bước 3: Chuyển đổi nhanh Paraphrase giữa băng và đáp án",
+        "desc": "Ví dụ: 'funding ... will be reduced' ↔ 'city support is shrinking'; 'booking manager' ↔ 'coordinating performer arrangements'; 'schedule an interview' ↔ 'make an appointment'."
       },
       {
-        "title": "Bước 4: Chốt đáp án & nhìn ngay sang câu tiếp theo",
-        "desc": "Không chần chừ sau khi băng dừng — chốt ngay phương án khớp nhất và tận dụng 4–5 giây nghỉ để đọc trước câu kế tiếp."
+        "title": "Bước 4: Chốt nhanh và hướng mắt sang câu tiếp theo",
+        "desc": "Băng chỉ phát 1 lần nên ngay khi chốt đáp án, hãy đọc trước câu hỏi kế tiếp để không bị động."
       }
     ],
     "traps": [
-      "Bẫy lặp từ (Word-matching trap): Băng nhắc 'local university' hay 'manager's office' nhưng đó chỉ là thông tin nền, KHÔNG phải câu trả lời cho điều câu hỏi đang hỏi.",
-      "Bẫy nhầm câu hỏi ngoại lệ (NOT): Ở dạng 'Which is NOT on special offers?', băng liệt kê 3 món có giảm giá, nên phải gạch bỏ 3 món nghe thấy và chọn món KHÔNG được nhắc tới.",
-      "Bẫy không nhận ra từ đồng nghĩa nghề nghiệp/bối cảnh: 'assembly line' → nhà máy (factory); 'founded ... 13 years ago' → nhà sáng lập (founder); 'new home' → mới mở gần đây."
+      "Bẫy nhầm mốc thời gian hoặc điều kiện: Hỏi thời tiết lúc khai mạc (thứ Bảy nắng) nhưng cuối băng lại nhắc Chủ nhật có mây và mưa; hoặc hỏi nhánh phím 2 vs phím 3 vs bấm số máy lẻ.",
+      "Bẫy nhầm 'hủy hẳn' (cancel) với 'dời lịch' (reschedule): Câu giữa nói 'cancel our meeting' nhưng câu cuối lại hẹn 'meet me tomorrow' → mục đích thật là dời lịch!",
+      "Bẫy nhầm ý định ban đầu với thực tế bị ép: Hỏi người đàn ông MUỐN trả bằng cách nào ('want to pay' → tiền mặt), KHÔNG phải cách khách sạn bắt dùng (thẻ tín dụng)."
     ],
     "examples": [
       {
         "id": "ls-p1-ex1",
         "num": 1,
-        "source": "VSTEP Owl - Đề Listening 12 - Part 1 (Câu 3)",
-        "title": "Thông báo mở rộng sân bay tại Berryville",
-        "level": "B1",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full03 - Part 1 (Câu 1)",
+        "title": "Bản tin trưa về ngân sách thành phố & giá vé bảo tàng",
+        "level": "B1+",
         "audioUrl": "./audio/listening/p1-ex1.m4a",
         "durationLabel": "0:28",
         "transcript": [
           {
             "id": "ls-p1-ex1-s0",
-            "speaker": "Announcement",
-            "en": "I am very pleased to announce that city leaders in Berryville have finally approved a proposal to enlarge the airport on Hathor Road.",
-            "vi": "Tôi rất vui mừng thông báo rằng lãnh đạo thành phố Berryville cuối cùng đã phê duyệt đề xuất mở rộng sân bay trên đường Hathor."
+            "speaker": "News Anchor",
+            "en": "Welcome to the Channel 7 lunchtime news. Today's lead story is the announcement of next year's city budget.",
+            "vi": "Chào mừng quý vị đến với bản tin trưa của Kênh 7. Tin nổi bật hôm nay là công bố ngân sách thành phố cho năm tới."
           },
           {
             "id": "ls-p1-ex1-s1",
-            "speaker": "Announcement",
-            "en": "We have given the building contract to Heaton Construction. The new terminal will join our older, existing facilities.",
-            "vi": "Chúng tôi đã trao hợp đồng xây dựng cho công ty Heaton Construction. Nhà ga mới sẽ kết nối với các cơ sở hiện có trước đây."
+            "speaker": "News Anchor",
+            "en": "Funding for museums and community groups will be reduced, but more money will go to transportation to help solve traffic problems.",
+            "vi": "Ngân sách tài trợ cho các bảo tàng và tổ chức cộng đồng sẽ bị cắt giảm, nhưng nhiều tiền hơn sẽ được dành cho giao thông để giải quyết vấn đề ùn tắc."
           },
           {
             "id": "ls-p1-ex1-s2",
-            "speaker": "Announcement",
-            "en": "Berryville's population has been growing at a rapid rate over the past 15 years, due to the addition of a local university and the recent expansion of several businesses.",
-            "vi": "Dân số Berryville đã tăng trưởng nhanh chóng trong 15 năm qua nhờ sự xuất hiện của một trường đại học địa phương và việc mở rộng gần đây của nhiều doanh nghiệp."
+            "speaker": "News Anchor",
+            "en": "Mayor Catherine Carter described the budget as fair but necessary. Some community groups are planning protests, while museums may raise ticket prices later this month.",
+            "vi": "Thị trưởng Catherine Carter mô tả bản ngân sách này là công bằng nhưng cần thiết. Một số nhóm cộng đồng đang lên kế hoạch biểu tình, trong khi các bảo tàng có thể tăng giá vé vào cuối tháng này."
           }
         ],
         "questions": [
           {
             "id": "ls-p1-ex1-q1",
             "num": 1,
-            "question": "According to the announcement, what will be built near Berryville?",
+            "question": "Why might museum admission become more expensive?",
             "options": [
               {
                 "letter": "A",
-                "text": "A university"
+                "text": "Transportation spending is being reduced"
               },
               {
                 "letter": "B",
-                "text": "A high school"
+                "text": "City support for museums is shrinking"
               },
               {
                 "letter": "C",
-                "text": "A new hospital wing"
+                "text": "Community protests damaged museum buildings"
               },
               {
                 "letter": "D",
-                "text": "An airport terminal"
+                "text": "The mayor requested higher prices"
               }
             ],
-            "answer": "D",
+            "answer": "B",
             "evidenceSentenceIds": [
-              "ls-p1-ex1-s0",
-              "ls-p1-ex1-s1"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Đọc trước câu hỏi): Hỏi công trình SẼ được xây dựng ('what will be built near Berryville').",
-              "Bước 2 (Nghe 2 câu đầu): Thành phố phê duyệt đề xuất mở rộng sân bay ('enlarge the airport') và xây 'The new terminal' (= An airport terminal).",
-              "Bước 3 (Tránh bẫy A ở cuối băng): Cuối đoạn có nhắc 'a local university' nhưng đó là yếu tố ĐÃ có trong 15 năm qua giúp tăng dân số, không phải công trình sắp xây → Chọn D."
+              "ls-p1-ex1-s1",
+              "ls-p1-ex1-s2"
             ]
           }
         ]
@@ -1901,62 +2208,57 @@ window.VSTEP_LISTENING_PARTS = [
       {
         "id": "ls-p1-ex2",
         "num": 2,
-        "source": "VSTEP Owl - Đề Listening 12 - Part 1 (Câu 4)",
-        "title": "Thông báo nội quy đầu ca cho công nhân dây chuyền",
-        "level": "B1",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full04 - Part 1 (Câu 3)",
+        "title": "Bản tin giải trí về Lễ hội Âm nhạc Calgary",
+        "level": "B1+",
         "audioUrl": "./audio/listening/p1-ex2.m4a",
-        "durationLabel": "0:36",
+        "durationLabel": "0:35",
         "transcript": [
           {
             "id": "ls-p1-ex2-s0",
-            "speaker": "Announcement",
-            "en": "This announcement is for all assembly line employees.",
-            "vi": "Thông báo này dành cho toàn bộ nhân viên dây chuyền lắp ráp."
+            "speaker": "Entertainment News",
+            "en": "Welcome to Entertainment News. The Calgary Music Festival will feature an exciting reunion. DJ James Money will perform with his former partner Carl Slocum for the first time in over 10 years.",
+            "vi": "Chào mừng đến với Bản tin Giải trí. Lễ hội Âm nhạc Calgary sẽ có một màn tái hợp đầy hào hứng. DJ James Money sẽ biểu diễn cùng người cộng sự cũ Carl Slocum lần đầu tiên sau hơn 10 năm."
           },
           {
             "id": "ls-p1-ex2-s1",
-            "speaker": "Announcement",
-            "en": "Please make sure to check your work schedule as soon as you arrive in the morning to see where you will be working for the day. You will need to sign in by putting your signature in the space by your name.",
-            "vi": "Vui lòng kiểm tra lịch làm việc ngay khi đến vào buổi sáng để biết vị trí làm việc trong ngày. Bạn cần ký tên điểm danh vào ô bên cạnh tên mình."
+            "speaker": "Entertainment News",
+            "en": "Lisa Gomez, the booking manager, confirmed the news in a press release. Festival passes are $49, while single-day tickets cost $30.",
+            "vi": "Lisa Gomez, quản lý đặt lịch biểu diễn, đã xác nhận tin này trong thông cáo báo chí. Vé trọn lễ hội có giá 49 đô la, còn vé một ngày là 30 đô la."
           },
           {
             "id": "ls-p1-ex2-s2",
-            "speaker": "Announcement",
-            "en": "After that, please check the announcement board next to the manager's office for any daily notices. Finally, don't forget to pick up your protective aprons and glasses from the safety area.",
-            "vi": "Sau đó, hãy xem bảng thông báo cạnh văn phòng quản lý để cập nhật tin hằng ngày. Cuối cùng, đừng quên lấy tạp dề và kính bảo hộ tại khu vực an toàn."
+            "speaker": "Entertainment News",
+            "en": "Half of all proceeds will be donated to a local orphanage, so audiences will enjoy great music and support a good cause.",
+            "vi": "Một nửa doanh thu sẽ được quyên góp cho một trại trẻ mồ côi địa phương, vì vậy khán giả vừa được thưởng thức âm nhạc tuyệt vời vừa ủng hộ một mục đích ý nghĩa."
           }
         ],
         "questions": [
           {
             "id": "ls-p1-ex2-q1",
             "num": 1,
-            "question": "Who is this announcement probably for?",
+            "question": "What is Lisa Gomez's likely responsibility?",
             "options": [
               {
                 "letter": "A",
-                "text": "Factory employees"
+                "text": "Person coordinating performer arrangements"
               },
               {
                 "letter": "B",
-                "text": "Office managers"
+                "text": "Artist appearing in reunion performance"
               },
               {
                 "letter": "C",
-                "text": "Safety supervisors"
+                "text": "Journalist delivering entertainment reports"
               },
               {
                 "letter": "D",
-                "text": "Hotel workers"
+                "text": "Volunteer managing orphanage donations"
               }
             ],
             "answer": "A",
             "evidenceSentenceIds": [
-              "ls-p1-ex2-s0",
-              "ls-p1-ex2-s2"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Bắt câu mở đầu): 'This announcement is for all assembly line employees' (nhân viên dây chuyền lắp ráp) + chi tiết 'protective aprons and glasses' → đối tượng là công nhân nhà máy ('Factory employees').",
-              "Bước 2 (Loại bẫy lặp từ B & C): Băng có nhắc 'manager's office' (chỉ vị trí bảng thông báo) và 'safety area' (khu lấy đồ bảo hộ), không phải đối tượng nhận thông báo → Chọn A."
+              "ls-p1-ex2-s1"
             ]
           }
         ]
@@ -1964,61 +2266,51 @@ window.VSTEP_LISTENING_PARTS = [
       {
         "id": "ls-p1-ex3",
         "num": 3,
-        "source": "VSTEP Owl - Đề Listening 12 - Part 1 (Câu 7)",
-        "title": "Thông báo chuyển văn phòng Bộ phận An ninh Tower Place",
+        "source": "VSTEP Owl - Đề Listening 12 - Part 1 (Câu 6)",
+        "title": "Trưởng phòng nhân sự Linderman Enterprises hẹn phỏng vấn",
         "level": "B1",
         "audioUrl": "./audio/listening/p1-ex3.m4a",
-        "durationLabel": "0:34",
+        "durationLabel": "0:30",
         "transcript": [
           {
             "id": "ls-p1-ex3-s0",
-            "speaker": "Recorded Message",
-            "en": "Thank you for calling the Tower Place security department.",
-            "vi": "Cảm ơn quý khách đã gọi tới bộ phận an ninh của Tower Place."
+            "speaker": "Voicemail",
+            "en": "Hello, Mr. Nakamura. This is Eric Parkman, manager of the personnel department for Linderman Enterprises. We received your resume last week for the accounting position in our shipping department.",
+            "vi": "Xin chào anh Nakamura. Tôi là Eric Parkman, trưởng phòng nhân sự công ty Linderman Enterprises. Tuần trước chúng tôi đã nhận được hồ sơ ứng tuyển vị trí kế toán phòng vận chuyển của anh."
           },
           {
             "id": "ls-p1-ex3-s1",
-            "speaker": "Recorded Message",
-            "en": "This office will be closing at 11:00 a.m. Wednesday morning as we relocate to the 10th floor. All security officers will be on duty during this time.",
-            "vi": "Văn phòng này sẽ đóng cửa lúc 11 giờ sáng thứ Tư để chuyển lên tầng 10. Toàn bộ nhân viên an ninh vẫn làm nhiệm vụ trong thời gian này."
-          },
-          {
-            "id": "ls-p1-ex3-s2",
-            "speaker": "Recorded Message",
-            "en": "The 10th floor office will be open at 9 a.m. Thursday. Please contact the security officer on duty, Roy Williams, at 555-7251 if you need to speak with security personnel after 11 on Wednesday. Thank you.",
-            "vi": "Văn phòng tầng 10 sẽ mở cửa lúc 9 giờ sáng thứ Năm. Vui lòng liên hệ nhân viên trực Roy Williams qua số 555-7251 nếu cần trao đổi sau 11 giờ trưa thứ Tư. Xin cảm ơn."
+            "speaker": "Voicemail",
+            "en": "I was very impressed with your experience and education. I would like to schedule an interview at our office on Friday, April 29 at 10 o'clock. Please give me a call and let me know if that time is good for you. Thank you.",
+            "vi": "Tôi rất ấn tượng với kinh nghiệm và học vấn của anh. Tôi muốn sắp xếp một buổi phỏng vấn tại văn phòng lúc 10 giờ sáng thứ Sáu ngày 29 tháng 4. Vui lòng gọi lại cho tôi biết giờ đó có tiện không nhé. Cảm ơn."
           }
         ],
         "questions": [
           {
             "id": "ls-p1-ex3-q1",
             "num": 1,
-            "question": "What is this message about?",
+            "question": "What is the purpose of the message?",
             "options": [
               {
                 "letter": "A",
-                "text": "A new security policy"
+                "text": "To make an appointment"
               },
               {
                 "letter": "B",
-                "text": "The business hours"
+                "text": "To offer a position"
               },
               {
                 "letter": "C",
-                "text": "An office relocation"
+                "text": "To cancel an interview"
               },
               {
                 "letter": "D",
-                "text": "A permanent closure"
+                "text": "To confirm receipt of an application"
               }
             ],
-            "answer": "C",
+            "answer": "A",
             "evidenceSentenceIds": [
               "ls-p1-ex3-s1"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Bắt từ khóa trọng tâm ở câu 2): 'closing at 11:00 a.m. Wednesday morning as we relocate to the 10th floor'.",
-              "Bước 2 (Loại bẫy D & B): Không phải đóng cửa vĩnh viễn ('permanent closure' — loại D) vì 9 giờ sáng thứ Năm văn phòng mới ở tầng 10 mở lại; các mốc giờ chỉ phục vụ cho việc chuyển văn phòng ('relocate' = 'An office relocation') → Chọn C."
             ]
           }
         ]
@@ -2028,238 +2320,232 @@ window.VSTEP_LISTENING_PARTS = [
       {
         "id": "ls-p1-pr1",
         "num": 1,
-        "source": "VSTEP Owl - Đề Listening 12 - Part 1 (Câu 2)",
-        "title": "Quảng cáo dịch vụ thư giãn tại Istanbul Spa",
+        "source": "VSTEP Owl - Đề Listening 20 - Part 1 (Câu 2)",
+        "title": "Dự báo thời tiết lễ hội âm nhạc cuối tuần",
         "level": "B1",
         "audioUrl": "./audio/listening/p1-pr1.m4a",
-        "durationLabel": "0:30",
+        "durationLabel": "0:33",
         "transcript": [
           {
             "id": "ls-p1-pr1-s0",
-            "speaker": "Advertisement",
-            "en": "Do you need a way to relieve your stress? Whether you're looking for a full-time membership or just a day of relaxation, Istanbul Spa has something for you!",
-            "vi": "Bạn đang cần cách giải tỏa căng thẳng? Dù bạn muốn đăng ký hội viên dài hạn hay chỉ một ngày thư giãn, Istanbul Spa đều có dịch vụ dành cho bạn!"
+            "speaker": "Weather Forecast",
+            "en": "And now for the weather forecast for this Saturday and Sunday. People heading to the music festival starting on Saturday on the South coast should be prepared for different conditions over the next two days.",
+            "vi": "Và sau đây là dự báo thời tiết cho thứ Bảy và Chủ nhật tuần này. Khán giả đến lễ hội âm nhạc khai mạc vào thứ Bảy tại bờ biển phía Nam nên chuẩn bị cho thời tiết thay đổi trong hai ngày tới."
           },
           {
             "id": "ls-p1-pr1-s1",
-            "speaker": "Advertisement",
-            "en": "We have several different services for all your treatment needs. This week, we're offering a full-day service including a full-body massage, aromatherapy and a facial for just one low price.",
-            "vi": "Chúng tôi có nhiều dịch vụ đáp ứng mọi nhu cầu trị liệu. Tuần này, chúng tôi cung cấp gói dịch vụ trọn ngày gồm massage toàn thân, liệu pháp hương thơm và chăm sóc da mặt với duy nhất một mức giá ưu đãi."
+            "speaker": "Weather Forecast",
+            "en": "Saturday will bring bright sunshine but cool temperatures for this time of year.",
+            "vi": "Thứ Bảy trời sẽ nắng rực rỡ nhưng nhiệt độ mát mẻ so với thời điểm này trong năm."
           },
           {
             "id": "ls-p1-pr1-s2",
-            "speaker": "Advertisement",
-            "en": "You can also enjoy our hospitality with a healthy and refreshing beverage at our tea lounge.",
-            "vi": "Bạn cũng có thể tận hưởng sự hiếu khách của chúng tôi cùng một ly đồ uống tốt cho sức khỏe tại phòng trà."
+            "speaker": "Weather Forecast",
+            "en": "Overnight, however, clouds are expected to move in and Sunday will see dull skies bringing a further drop in temperatures, and there will be a good chance of rain later on.",
+            "vi": "Tuy nhiên qua đêm mây sẽ kéo đến và Chủ nhật bầu trời u ám, nhiệt độ giảm thêm cùng khả năng cao có mưa về sau."
           }
         ],
         "questions": [
           {
             "id": "ls-p1-pr1-q1",
             "num": 1,
-            "question": "What is being advertised?",
+            "question": "What will the weather be like when the festival starts?",
             "options": [
               {
                 "letter": "A",
-                "text": "A city tour"
+                "text": "sunny"
               },
               {
                 "letter": "B",
-                "text": "A spa package"
+                "text": "cloudy"
               },
               {
                 "letter": "C",
-                "text": "A hotel"
+                "text": "rainy"
               },
               {
                 "letter": "D",
-                "text": "A hospital"
+                "text": "rainy and cloudy"
               }
             ],
-            "answer": "B",
+            "answer": "A",
             "evidenceSentenceIds": [
               "ls-p1-pr1-s0",
               "ls-p1-pr1-s1"
             ],
-            "explain": "Quảng cáo giới thiệu 'Istanbul Spa' đang ưu đãi gói trọn ngày ('a full-day service including a full-body massage, aromatherapy and a facial for just one low price') → chính là một gói dịch vụ spa ('A spa package'). Chọn B."
+            "explain": "Lễ hội bắt đầu vào thứ Bảy ('starting on Saturday') và băng nêu rõ: 'Saturday will bring bright sunshine' (= sunny). Mây và mưa xuất hiện từ đêm sang Chủ nhật → Chọn A."
           }
         ]
       },
       {
         "id": "ls-p1-pr2",
         "num": 2,
-        "source": "VSTEP Owl - Đề Listening 12 - Part 1 (Câu 8)",
-        "title": "Phát biểu khai mạc tiệc trao giải Winton Property",
-        "level": "B1",
+        "source": "VSTEP Owl - Đề Listening 50 - Part 1 (Câu 5)",
+        "title": "Stylista Hair Salon gọi dời lịch phỏng vấn",
+        "level": "B1–B2",
         "audioUrl": "./audio/listening/p1-pr2.m4a",
-        "durationLabel": "0:31",
+        "durationLabel": "0:30",
         "transcript": [
           {
             "id": "ls-p1-pr2-s0",
-            "speaker": "Speaker",
-            "en": "Staff members of Winton Property Development, welcome to the 8th annual Top Achievers Awards Dinner.",
-            "vi": "Chào mừng toàn thể nhân viên Winton Property Development đến với Tiệc Trao giải Cá nhân Xuất sắc thường niên lần thứ 8."
+            "speaker": "Voicemail",
+            "en": "This is Julie calling from the Stylista Hair Salon. I'm trying to reach Mr. Andrews concerning the interview we scheduled for this afternoon.",
+            "vi": "Tôi là Julie gọi từ Stylista Hair Salon. Tôi đang liên hệ anh Andrews về buổi phỏng vấn chúng ta đã hẹn chiều nay."
           },
           {
             "id": "ls-p1-pr2-s1",
-            "speaker": "Speaker",
-            "en": "When I founded Winton Property Development 13 years ago, I knew that I alone could not make the company the success that it is today.",
-            "vi": "Khi tôi sáng lập Winton Property Development 13 năm trước, tôi biết rằng một mình tôi không thể đưa công ty đạt được thành công như ngày hôm nay."
+            "speaker": "Voicemail",
+            "en": "I'm not feeling well today, so I'm afraid I have to cancel our meeting. However, we are very interested in your application for our hairstylist position.",
+            "vi": "Hôm nay tôi không được khỏe nên rất tiếc phải hủy cuộc hẹn. Tuy nhiên, chúng tôi rất quan tâm đến hồ sơ ứng tuyển vị trí nhà tạo mẫu tóc của anh."
           },
           {
             "id": "ls-p1-pr2-s2",
-            "speaker": "Speaker",
-            "en": "I knew that it would take people like you to help me achieve that goal. The reason why I host this dinner every year is to express my deep appreciation to everyone for working so hard for the continued growth of this company.",
-            "vi": "Tôi biết cần những con người như các bạn cùng giúp tôi đạt mục tiêu đó. Lý do tôi tổ chức bữa tiệc này mỗi năm là để bày tỏ lòng biết ơn sâu sắc vì sự nỗ lực không ngừng của mọi người."
+            "speaker": "Voicemail",
+            "en": "I hope to be back in the office tomorrow, so please call my secretary and let her know if you are available to meet me tomorrow.",
+            "vi": "Tôi hy vọng ngày mai sẽ đi làm lại, nên anh hãy gọi cho thư ký của tôi để báo xem ngày mai anh có rảnh gặp tôi không nhé."
           }
         ],
         "questions": [
           {
             "id": "ls-p1-pr2-q1",
             "num": 1,
-            "question": "Who is the speaker?",
+            "question": "What is the main purpose of the call?",
             "options": [
               {
                 "letter": "A",
-                "text": "A new employee"
+                "text": "To reschedule an interview"
               },
               {
                 "letter": "B",
-                "text": "The founder"
+                "text": "To arrange a class"
               },
               {
                 "letter": "C",
-                "text": "The chairman of the board"
+                "text": "To postpone an exhibition"
               },
               {
                 "letter": "D",
-                "text": "The personnel director"
+                "text": "To request an application"
               }
             ],
-            "answer": "B",
+            "answer": "A",
             "evidenceSentenceIds": [
-              "ls-p1-pr2-s1"
+              "ls-p1-pr2-s1",
+              "ls-p1-pr2-s2"
             ],
-            "explain": "Người nói khẳng định trực tiếp ở câu thứ 2: 'When I founded Winton Property Development 13 years ago' (Khi tôi sáng lập công ty 13 năm trước) → người nói chính là nhà sáng lập ('The founder'). Chọn B."
+            "explain": "Dù phải hủy buổi hẹn chiều nay vì bị ốm, Julie ngay sau đó hẹn gặp lại vào ngày mai ('available to meet me tomorrow') → mục đích là dời lịch phỏng vấn ('To reschedule an interview') → Chọn A."
           }
         ]
       },
       {
         "id": "ls-p1-pr3",
         "num": 3,
-        "source": "VSTEP Owl - Đề Listening 20 - Part 1 (Câu 4)",
-        "title": "Giới thiệu các khu vực tại Trung tâm Nghệ thuật thành phố",
+        "source": "VSTEP Owl - Đề Listening 20 - Part 1 (Câu 6)",
+        "title": "Chuyện thanh toán hóa đơn khách sạn trên Money Today",
         "level": "B1–B2",
         "audioUrl": "./audio/listening/p1-pr3.m4a",
-        "durationLabel": "0:38",
+        "durationLabel": "0:28",
         "transcript": [
           {
             "id": "ls-p1-pr3-s0",
-            "speaker": "Announcement",
-            "en": "In the heart of the city, the Arts Centre includes a concert hall, cinema and an art gallery. The cinema is presenting a programme of films by younger film-makers and is attracting larger audiences than ever.",
-            "vi": "Nằm ngay trung tâm thành phố, Trung tâm Nghệ thuật gồm phòng hòa nhạc, rạp chiếu phim và phòng triển lãm nghệ thuật. Rạp chiếu phim đang chiếu loạt phim của các nhà làm phim trẻ và thu hút lượng khán giả đông hơn bao giờ hết."
+            "speaker": "Host",
+            "en": "You'd think that paying a bill would be easy. On tonight's Money Today, I'm looking at some of the difficulties there can be. The story starts with my own experience.",
+            "vi": "Hẳn bạn nghĩ thanh toán hóa đơn là chuyện dễ dàng. Trong chương trình Money Today tối nay, tôi sẽ nói về những rắc rối có thể xảy ra, bắt đầu từ chính trải nghiệm của tôi."
           },
           {
             "id": "ls-p1-pr3-s1",
-            "speaker": "Announcement",
-            "en": "The open-air concert area is the new home to the City Orchestra with an exciting concert programme of new composers and guest performers, while the City Art Gallery has a major programme of exhibitions all summer.",
-            "vi": "Khu hòa nhạc ngoài trời là ngôi nhà mới của Dàn nhạc Giao hưởng Thành phố với chương trình biểu diễn hấp dẫn của các nhà soạn nhạc mới và nghệ sĩ khách mời, trong khi Phòng triển lãm tổ chức chuỗi triển lãm lớn suốt mùa hè."
-          },
-          {
-            "id": "ls-p1-pr3-s2",
-            "speaker": "Announcement",
-            "en": "Guests can enjoy dinner in the popular restaurant and enjoy the wonderful views of the city and river.",
-            "vi": "Khách tham quan có thể dùng bữa tối tại nhà hàng nổi tiếng và ngắm khung cảnh tuyệt đẹp của thành phố và dòng sông."
+            "speaker": "Host",
+            "en": "Thinking it'd be simpler, I made the mistake of trying to pay a hotel bill in cash. Well, amazingly they insisted on me using a credit card. I didn't have one with me, so I had to get onto my internet banking site using my mobile phone to get my card details.",
+            "vi": "Nghĩ rằng sẽ đơn giản hơn, tôi đã mắc sai lầm khi định thanh toán hóa đơn khách sạn bằng tiền mặt. Thật khó tin là họ khăng khăng đòi tôi dùng thẻ tín dụng. Tôi không mang thẻ nên phải mở ngân hàng trực tuyến trên điện thoại để lấy thông tin thẻ."
           }
         ],
         "questions": [
           {
             "id": "ls-p1-pr3-q1",
             "num": 1,
-            "question": "Which part of the Arts Centre only opened recently?",
+            "question": "How did the man want to pay?",
             "options": [
               {
                 "letter": "A",
-                "text": "an open-air concert area"
+                "text": "in cash"
               },
               {
                 "letter": "B",
-                "text": "a cinema"
+                "text": "by credit card"
               },
               {
                 "letter": "C",
-                "text": "an art gallery"
+                "text": "by cheque"
               },
               {
                 "letter": "D",
-                "text": "a restaurant"
+                "text": "bank transfer"
               }
             ],
             "answer": "A",
             "evidenceSentenceIds": [
               "ls-p1-pr3-s1"
             ],
-            "explain": "Cả 4 địa điểm đều xuất hiện trong băng, nhưng chỉ riêng 'The open-air concert area' được giới thiệu là 'the new home to the City Orchestra' (mới mở gần đây) → Chọn A."
+            "explain": "Câu hỏi hỏi cách người đàn ông MUỐN trả ('want to pay'): 'trying to pay a hotel bill in cash'. Thẻ tín dụng (B) là cách khách sạn ép buộc dùng → Chọn A."
           }
         ]
       },
       {
         "id": "ls-p1-pr4",
         "num": 4,
-        "source": "VSTEP Owl - Đề Listening 35 - Part 1 (Câu 3)",
-        "title": "Thông báo khuyến mãi các gian hàng trong trung tâm thương mại",
-        "level": "B1",
+        "source": "VSTEP Owl - Đề Listening 35 - Part 1 (Câu 7)",
+        "title": "Hướng dẫn bấm phím tổng đài tự động Bảo tàng Putney",
+        "level": "B1–B2",
         "audioUrl": "./audio/listening/p1-pr4.m4a",
-        "durationLabel": "0:33",
+        "durationLabel": "0:30",
         "transcript": [
           {
             "id": "ls-p1-pr4-s0",
-            "speaker": "Announcement",
-            "en": "This is a customer announcement. We have a range of special offers in several departments.",
-            "vi": "Đây là thông báo dành cho khách hàng. Chúng tôi đang có hàng loạt chương trình ưu đãi đặc biệt tại nhiều gian hàng."
+            "speaker": "Automated Menu",
+            "en": "Thank you for calling the Putney Museum. I'm afraid all our telephonists are busy at the moment.",
+            "vi": "Cảm ơn quý khách đã gọi tới Bảo tàng Putney. Rất tiếc toàn bộ tổng đài viên hiện đang bận."
           },
           {
             "id": "ls-p1-pr4-s1",
-            "speaker": "Announcement",
-            "en": "In our fashion department on the first floor we have a sale in men’s designer shirts. On the second floor in household goods, there are special offers in kitchenware and small appliances.",
-            "vi": "Tại gian thời trang tầng một có giảm giá áo sơ mi nam thiết kế. Trên tầng hai khu đồ gia dụng có ưu đãi đặc biệt cho dụng cụ nhà bếp và thiết bị điện nhỏ."
+            "speaker": "Automated Menu",
+            "en": "If you want to wait you should press 3 after the short tone and your call will be stacked. If you have an enquiry about opening times, you can hear a recorded message by pressing 2 after the short tone.",
+            "vi": "Nếu muốn chờ, hãy bấm phím 3 sau tiếng bíp ngắn. Nếu muốn hỏi giờ mở cửa, hãy bấm phím 2 để nghe bản ghi âm."
           },
           {
             "id": "ls-p1-pr4-s2",
-            "speaker": "Announcement",
-            "en": "And in our food hall on the ground floor, some outstanding discounts on cuts of beef...",
-            "vi": "Và tại khu thực phẩm ở tầng trệt có mức giảm giá cực hấp dẫn cho các phần thịt bò..."
+            "speaker": "Automated Menu",
+            "en": "If you want to speak to a member of staff and you know their extension, you can dial their number after the short tone. If you want to leave a message, please speak after the long tone.",
+            "vi": "Nếu muốn nói chuyện với một nhân viên và đã biết số máy lẻ, hãy bấm số máy lẻ sau tiếng bíp ngắn. Nếu muốn để lại lời nhắn, hãy nói sau tiếng bíp dài."
           }
         ],
         "questions": [
           {
             "id": "ls-p1-pr4-q1",
             "num": 1,
-            "question": "Which is NOT on special offers?",
+            "question": "What should you do if you want to speak to a member of staff?",
             "options": [
               {
                 "letter": "A",
-                "text": "men's designer shirts"
+                "text": "press 3"
               },
               {
                 "letter": "B",
-                "text": "fruits"
+                "text": "press 2"
               },
               {
                 "letter": "C",
-                "text": "kitchenware"
+                "text": "speak after the tone"
               },
               {
                 "letter": "D",
-                "text": "beef"
+                "text": "dial his extension"
               }
             ],
-            "answer": "B",
+            "answer": "D",
             "evidenceSentenceIds": [
-              "ls-p1-pr4-s1",
               "ls-p1-pr4-s2"
             ],
-            "explain": "Băng nêu rõ 3 mặt hàng giảm giá: 'men's designer shirts' (A), 'kitchenware' (C), và 'cuts of beef' (D). Riêng trái cây ('fruits') hoàn toàn không được nhắc tới → Chọn B."
+            "explain": "Nhánh điều kiện đúng với câu hỏi nằm ở câu 3: 'If you want to speak to a member of staff and you know their extension, you can dial their number' → Chọn D."
           }
         ]
       }
@@ -2272,235 +2558,222 @@ window.VSTEP_LISTENING_PARTS = [
     "name": "Part 2 — Hội thoại ngắn (Conversations)",
     "examMeta": "3 hội thoại × 4 câu = 12 câu · Mức B1–B2",
     "targetLevel": "B1–B2",
-    "meaning": "Part 2 gồm 3 đoạn hội thoại hoặc phỏng vấn dài khoảng 1,5–2,5 phút giữa 2 nhân vật (phóng viên – khách mời, nhân viên tư vấn – khách hàng, hai sinh viên trao đổi...). Mỗi đoạn đi kèm 4 câu hỏi trắc nghiệm theo đúng trình tự thời gian của cuộc nói chuyện. Đây là phần quyết định điểm B2 vì đòi hỏi nghe hiểu mạch hội thoại và diễn đạt lại (paraphrase).",
+    "meaning": "Part 2 gồm 3 đoạn hội thoại dài khoảng 1,5–3 phút giữa 2 nhân vật trong các tình huống đời sống, học tập và dịch vụ (đồng nghiệp lập kế hoạch, sinh viên hỏi chỗ ở, tư vấn trung tâm âm nhạc, bảo tàng, bể bơi, rạp chiếu phim...). Mỗi đoạn có 4 câu hỏi đi theo đúng trình tự cuộc trò chuyện, đòi hỏi bắt được chi tiết và câu giải thích/paraphrase ở mức B1–B2.",
     "recognition": [
-      "Mỗi đoạn dài khoảng [[1,5 – 2,5 phút]] giữa [[2 người nói]] (nam – nữ hoặc người phỏng vấn – nhân vật chính).",
-      "4 câu hỏi đi theo [[đúng thứ tự từ đầu đến cuối đoạn hội thoại]] — câu đầu nằm ở đầu băng, câu cuối nằm ở đoạn chốt.",
-      "Đáp án đúng hiếm khi lặp nguyên văn từ trong băng mà thường [[diễn đạt lại ý (paraphrase)]]: ví dụ băng nói 'made my eyes burn ... strange, orange colour' → đáp án viết 'eye discomfort ... unusual water discoloration'."
+      "Mỗi đoạn dài khoảng [[1,5 – 3 phút]] giữa [[2 người nói]] (nam – nữ) trao đổi hỏi đáp rõ ràng theo từng chủ đề nhỏ.",
+      "4 câu hỏi đi theo [[đúng trình tự từ đầu đến cuối hội thoại]] — mỗi lượt hỏi mới của nhân vật thường đánh dấu chuyển sang câu hỏi kế tiếp.",
+      "Đáp án thường [[diễn đạt lại ý (paraphrase)]] thay vì lặp y nguyên từng từ (ví dụ: 'hold it from half past four' ↔ 'at four thirty'; 'put the rent next to your weekly budget' ↔ 'check on affordability')."
     ],
     "sampleStems": [
-      "What primary appeal does ... hold for ...?",
-      "Why does the caller / passenger / speaker ...?",
-      "How did ... discover / decide ...?",
-      "What does ... finally decide to do?"
+      "What are the speakers mainly planning / discussing?",
+      "Why does the woman / man mention ...?",
+      "How does ... affect / view ...?",
+      "What should ... do if ...?"
     ],
     "steps": [
       {
-        "title": "Bước 1: Đọc lướt cả 4 câu hỏi trước khi băng chạy",
-        "desc": "Gạch tên nhân vật, chủ đề và câu hỏi chốt ở từng câu (1→4) để biết trước 'điểm rơi' thông tin trên trục thời gian."
+        "title": "Bước 1: Đọc lướt cả 4 câu hỏi để hình dung 4 chặng hội thoại",
+        "desc": "Trong 15–20 giây trước khi băng chạy, gạch nhanh từ khóa ở 4 câu hỏi — bạn sẽ biết ngay thứ tự nội dung hai người sắp bàn (ví dụ: mục đích → giờ mở cửa → kinh nghiệm năm ngoái → lý do phải trao đổi với cả nhóm)."
       },
       {
-        "title": "Bước 2: Bám theo câu hỏi của người phỏng vấn / nhân viên",
-        "desc": "Trong hội thoại phỏng vấn hoặc tư vấn, mỗi lượt hỏi mới của người A chính là dấu hiệu báo sắp sang câu hỏi trắc nghiệm tiếp theo!"
+        "title": "Bước 2: Bám theo câu hỏi mở ý của nhân vật A",
+        "desc": "Mỗi khi người hỏi chuyển sang chủ đề mới ('What about...', 'I also saw...', 'Could I send a screenshot?'), đó chính là tín hiệu chuyển sang câu trắc nghiệm tiếp theo!"
       },
       {
-        "title": "Bước 3: Chú ý lời sửa sai, phủ định & làm rõ",
-        "desc": "Khi nhân vật nói 'Actually...', 'No, no...', 'Well, ... but...', câu ngay sau đó gần như luôn là đáp án chuẩn."
+        "title": "Bước 3: Chú ý lời giải thích, điều kiện và ngoại lệ của nhân vật B",
+        "desc": "Khi nhân vật tư vấn nói 'Yes, but...', 'Not automatically...', 'Only if...', phần ngay sau từ chuyển ý chính là đáp án đúng."
       },
       {
-        "title": "Bước 4: Nếu lỡ 1 câu, lập tức bỏ qua bám câu kế tiếp",
-        "desc": "Vì 4 câu đi theo thứ tự băng, đừng đứng hình ở câu bị lỡ — hãy nhìn ngay sang từ khoá của câu kế tiếp để giữ trọn 3 câu còn lại."
+        "title": "Bước 4: Lỡ 1 câu thì bỏ qua ngay để bám câu tiếp theo",
+        "desc": "Vì 4 câu đi theo thứ tự thời gian, giữ bình tĩnh chuyển mắt sang câu sau sẽ giúp bạn không bị trôi cả 3 câu còn lại."
       }
     ],
     "traps": [
-      "Bẫy nhầm nhân vật nói: Câu hỏi hỏi ý kiến của người nữ nhưng người nam lại nêu một phương án khác — phải phân biệt rõ ai đồng ý, ai phản đối.",
-      "Bẫy nhắc lại từ trong đáp án sai (word-matching trap): Băng nhắc 'history class', 'vegetarian', 'insurance company' nhưng đi kèm phủ định ('not a vegetarian', 'once contacted... but nearly always an agency').",
-      "Bẫy đồng âm & con số gần giống: Ví dụ 'Helendale' vs 'Helensvale', '1500cc / 1800cc' vs '2500cc', 'Lisa' (first name) vs 'Marie' (middle name)."
+      "Bẫy chọn từ khóa xuất hiện trước rồi bị phủ định hoặc loại bỏ (ví dụ: bàn về 'walk' hay 'old hall' nhưng cuối cùng chọn 'community hall' / 'shared flat').",
+      "Bẫy hiểu quá rộng quyền lợi dịch vụ: Vé lớp bơi (£9) hay voucher 'two for one' chỉ áp dụng cho phần cơ bản, KHÔNG bao gồm bơi tự do hay phụ phí ghế ngả.",
+      "Bẫy nhầm vai trò hai nhân vật hoặc mục đích ví dụ (ví dụ: nhắc chuyện 'dancing in the kitchen' để cho thấy người em gái rất thích bài hát đó, không phải xin học nhảy)."
     ],
     "examples": [
       {
         "id": "ls-p2-ex1",
         "num": 1,
-        "source": "VSTEP Owl - Đề Listening 01 - Part 2 (Conversation 1)",
-        "title": "Simon và dự án cứu dòng sông Stanton",
-        "level": "B1–B2",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full01 - Part 2 (Conversation 1)",
+        "title": "Kế hoạch tổ chức hoạt động gắn kết đội nhóm",
+        "level": "B1",
         "audioUrl": "./audio/listening/p2-ex1.m4a",
-        "durationLabel": "2:20",
+        "durationLabel": "1:54",
         "transcript": [
           {
             "id": "ls-p2-ex1-s0",
-            "speaker": "Interviewer",
-            "en": "Simon, tell us about yourself.",
-            "vi": "Simon, hãy kể cho chúng tôi nghe về bản thân bạn."
+            "speaker": "Woman",
+            "en": "We need an activity for the new office team on Friday. I liked your suggestion of a walk, but some people will arrive straight from work and may not have suitable shoes.",
+            "vi": "Chúng ta cần một hoạt động cho nhóm nhân viên mới vào thứ Sáu. Mình thích gợi ý đi bộ của cậu, nhưng vài người sẽ đi thẳng từ chỗ làm tới và có thể không mang giày phù hợp."
           },
           {
             "id": "ls-p2-ex1-s1",
-            "speaker": "Simon",
-            "en": "Well, like lots of other kids my age, I’ve grown up taking my boat onto the rivers in this area. One of my favourite rivers is the River Stanton, which is fast with excellent white water – so things can get pretty dangerous but it’s exciting and I’m experienced.",
-            "vi": "Giống như nhiều bạn trẻ cùng trang lứa, tôi lớn lên cùng những chuyến chèo thuyền trên các con sông quanh đây. Một trong những con sông yêu thích của tôi là sông Stanton, dòng chảy xiết với ghềnh nước trắng tuyệt vời – nên có thể khá nguy hiểm nhưng rất phấn khích và tôi cũng có kinh nghiệm rồi."
+            "speaker": "Man",
+            "en": "In that case, let's use the community hall. The large room is busy until four, but I've asked the staff to hold it for us from half past four.",
+            "vi": "Vậy thì chúng ta dùng hội trường cộng đồng đi. Phòng lớn bận đến 4 giờ, nhưng mình đã nhờ nhân viên giữ chỗ cho nhóm từ 4 giờ 30."
           },
           {
             "id": "ls-p2-ex1-s2",
-            "speaker": "Interviewer",
-            "en": "Now, it was while you were on the River Stanton that you noticed something was wrong.",
-            "vi": "Chính trong lúc ở trên sông Stanton, bạn đã nhận thấy có điều gì đó bất thường."
+            "speaker": "Woman",
+            "en": "That leaves us two hours before dinner. What about giving each small group a paper map and asking them to plan a pretend trip together?",
+            "vi": "Như vậy chúng ta còn hai tiếng trước bữa tối. Hay là phát cho mỗi nhóm nhỏ một tấm bản đồ giấy và yêu cầu họ cùng lên kế hoạch cho một chuyến đi giả định?"
           },
           {
             "id": "ls-p2-ex1-s3",
-            "speaker": "Simon",
-            "en": "Yeah, I always wondered why the water made my eyes burn if it got on my face... and why it was a strange, orange colour, especially when the water was running low.",
-            "vi": "Đúng vậy, tôi luôn thắc mắc tại sao nước lại làm cay mắt tôi khi bắn lên mặt... và tại sao nước có màu cam kỳ lạ, đặc biệt là khi mực nước xuống thấp."
+            "speaker": "Man",
+            "en": "I like that. Last year we gave prizes to the fastest group, and two people ended up doing nearly everything while the others watched.",
+            "vi": "Mình thích ý đó đấy. Năm ngoái chúng ta trao giải cho nhóm nhanh nhất, kết quả là hai người làm gần hết mọi việc còn những người khác chỉ ngồi xem."
           },
           {
             "id": "ls-p2-ex1-s4",
-            "speaker": "Interviewer",
-            "en": "So you decided to find out more.",
-            "vi": "Thế là bạn quyết định tìm hiểu kỹ hơn."
+            "speaker": "Woman",
+            "en": "We could give each person a different piece of information. One person might know the opening hours, while another knows how much the group can spend.",
+            "vi": "Chúng ta có thể phát cho mỗi người một mảnh thông tin khác nhau. Một người biết giờ mở cửa, trong khi người khác biết ngân sách cả nhóm được chi."
           },
           {
             "id": "ls-p2-ex1-s5",
-            "speaker": "Simon",
-            "en": "Yeah, I asked other people using the river and I visited a few websites and found out that the river was orange because of pollution from the old mines in the area. There was a lot of mining for coal done in this part of the country. I knew that from my history class at school, but what I didn’t know was that pollution was coming from those old mine works and escaping into the rivers.",
-            "vi": "Vâng, tôi hỏi những người khác đi trên sông và xem vài trang web rồi phát hiện nước sông có màu cam là do ô nhiễm từ các mỏ cũ trong vùng. Khu vực này trước đây khai thác than rất nhiều. Tôi biết điều đó từ giờ lịch sử ở trường, nhưng điều tôi không biết là chất ô nhiễm từ các hầm mỏ cũ ấy đang rò rỉ ra sông."
+            "speaker": "Man",
+            "en": "Good. If they want to finish the plan, they'll have to ask everyone in the group at least one question. That should get the quieter people into the conversation.",
+            "vi": "Hay lắm. Nếu muốn hoàn thành kế hoạch, họ sẽ phải hỏi từng người trong nhóm ít nhất một câu. Cách đó sẽ kéo những người ít nói cùng tham gia trao đổi."
           },
           {
             "id": "ls-p2-ex1-s6",
-            "speaker": "Interviewer",
-            "en": "Then you did a qualification, didn’t you?",
-            "vi": "Sau đó bạn còn học lấy một chứng chỉ phải không?"
+            "speaker": "Woman",
+            "en": "And when they present their routes, let's ask each group to explain one choice they disagreed about and how they settled it.",
+            "vi": "Và khi các nhóm trình bày lộ trình, hãy yêu cầu mỗi nhóm giải thích một lựa chọn họ từng bất đồng và cách họ thống nhất."
           },
           {
             "id": "ls-p2-ex1-s7",
-            "speaker": "Simon",
-            "en": "Yes, I found out about an organization called 'The Friends of the River Stanton'. They told me they did a special course where I could learn how to test the river water to see if it was healthy or not. So that’s what I did and I got really interested in the subject.",
-            "vi": "Đúng, tôi biết đến một tổ chức tên là 'Những người bạn của sông Stanton'. Họ bảo có một khóa học đặc biệt dạy cách kiểm tra nước sông xem có sạch hay không. Thế là tôi tham gia và thực sự say mê chủ đề này."
+            "speaker": "Man",
+            "en": "I'll prepare the cards and bring spare pencils. Can you let the team know where to meet and that the hall doors won't open before half past four?",
+            "vi": "Mình sẽ chuẩn bị thẻ thông tin và mang thêm bút chì dự phòng. Cậu báo cho cả nhóm địa điểm gặp và nhắc rằng cửa hội trường sẽ không mở trước 4 giờ 30 nhé?"
           },
           {
             "id": "ls-p2-ex1-s8",
-            "speaker": "Interviewer",
-            "en": "In fact, you got so interested that you actually started to look for an answer to the pollution problem!",
-            "vi": "Thực tế là bạn hứng thú tới mức đã bắt đầu tự tìm giải pháp cho vấn đề ô nhiễm luôn!"
+            "speaker": "Woman",
+            "en": "Yes. I'll also ask the cafe to keep a table free for us at half past six, so we can walk over together when the activity ends.",
+            "vi": "Được chứ. Mình cũng sẽ đặt quán cà phê giữ sẵn bàn lúc 6 giờ 30 để cả nhóm cùng đi bộ sang sau khi xong hoạt động."
           },
           {
             "id": "ls-p2-ex1-s9",
-            "speaker": "Simon",
-            "en": "I learned as much as I could about the chemistry behind the pollution. I can’t really explain all the detail, but basically if you add something called limestone to the river, it can improve the chemistry. That means that the plants and fish which had died because of all the mining companies that used to be in the area... could live in the river again. So that made me really happy.",
-            "vi": "Tôi tìm hiểu nhiều nhất có thể về cơ chế hóa học đằng sau sự ô nhiễm. Tôi không giải thích hết chi tiết được, nhưng về cơ bản nếu thả đá vôi xuống sông thì có thể cải thiện tính chất hóa học của nước. Điều đó có nghĩa là cây cối và cá từng bị chết do các công ty khai mỏ trước đây... có thể sống trở lại trên sông. Điều đó làm tôi vô cùng hạnh phúc."
+            "speaker": "Man",
+            "en": "Great. I'll send you the finished cards on Thursday afternoon.",
+            "vi": "Tuyệt vời. Chiều thứ Năm mình sẽ gửi các thẻ đã làm xong cho cậu."
           }
         ],
         "questions": [
           {
             "id": "ls-p2-ex1-q1",
             "num": 1,
-            "question": "What primary appeal does the River Stanton hold for Simon?",
+            "question": "What are the speakers mainly planning?",
             "options": [
               {
                 "letter": "A",
-                "text": "The demanding water flow that provides an exciting challenge."
+                "text": "A meal for visiting office staff"
               },
               {
                 "letter": "B",
-                "text": "The tranquil environment suitable for less experienced rowers."
+                "text": "An activity that encourages staff cooperation"
               },
               {
                 "letter": "C",
-                "text": "The picturesque natural scenery surrounding the fast river banks."
+                "text": "A walking tour of community buildings"
               },
               {
                 "letter": "D",
-                "text": "The high safety standards guaranteed by local boating clubs."
+                "text": "A competition to find the fastest workers"
               }
             ],
-            "answer": "A",
+            "answer": "B",
             "evidenceSentenceIds": [
-              "ls-p2-ex1-s1"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Định vị lượt nói đầu): Simon mô tả sông Stanton: 'fast with excellent white water – so things can get pretty dangerous but it's exciting'.",
-              "Bước 2 (Đối chiếu Paraphrase): 'fast / dangerous / exciting' ↔ 'demanding water flow that provides an exciting challenge' → Chọn A (B và D nói ngược hẳn với 'dangerous' và 'I'm experienced')."
+              "ls-p2-ex1-s0",
+              "ls-p2-ex1-s2"
             ]
           },
           {
             "id": "ls-p2-ex1-q2",
             "num": 2,
-            "question": "What initial symptom led Simon to suspect the water was polluted?",
+            "question": "When can the team enter the hall?",
             "options": [
               {
                 "letter": "A",
-                "text": "A sudden drop in the water level during the summer period."
+                "text": "At four in the afternoon"
               },
               {
                 "letter": "B",
-                "text": "An eye discomfort accompanied by an unusual water discoloration."
+                "text": "At six in the evening"
               },
               {
                 "letter": "C",
-                "text": "A strong metallic odor emerging from the river surface constantly."
+                "text": "At four thirty"
               },
               {
                 "letter": "D",
-                "text": "An unexpected disappearance of aquatic plants along the riverbed."
+                "text": "At six thirty"
               }
             ],
-            "answer": "B",
+            "answer": "C",
             "evidenceSentenceIds": [
-              "ls-p2-ex1-s3"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Bám câu dẫn của MC): MC hỏi 'noticed something was wrong' → nghe ngay lượt đáp của Simon.",
-              "Bước 2 (Khớp 2 triệu chứng): 'made my eyes burn' (= eye discomfort) + 'strange, orange colour' (= unusual water discoloration) → Chọn B."
+              "ls-p2-ex1-s1",
+              "ls-p2-ex1-s7"
             ]
           },
           {
             "id": "ls-p2-ex1-q3",
             "num": 3,
-            "question": "How did Simon discover the true origin of the river’s contamination?",
+            "question": "How does the man view last year's competition?",
             "options": [
               {
                 "letter": "A",
-                "text": "He remembered details taught during his high school history lessons."
+                "text": "It made the task too slow"
               },
               {
                 "letter": "B",
-                "text": "He consulted water testing experts at a local university laboratory."
+                "text": "It encouraged careful group decisions"
               },
               {
                 "letter": "C",
-                "text": "He combined online research with feedback from fellow river users."
+                "text": "It gave quieter members useful practice"
               },
               {
                 "letter": "D",
-                "text": "He conducted independent scientific experiments on river samples."
+                "text": "It drew unequal effort from members"
               }
             ],
-            "answer": "C",
+            "answer": "D",
             "evidenceSentenceIds": [
-              "ls-p2-ex1-s5"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Bắt 2 hành động tìm hiểu): 'asked other people using the river' (= feedback from fellow river users) + 'visited a few websites' (= online research).",
-              "Bước 2 (Tránh bẫy A): Simon có nhắc 'history class at school' nhưng nói rõ 'what I didn't know was that pollution was coming from those old mine works' → Loại A, Chọn C."
+              "ls-p2-ex1-s3"
             ]
           },
           {
             "id": "ls-p2-ex1-q4",
             "num": 4,
-            "question": "Simon was particularly pleased because his proposed chemical solution could",
+            "question": "Why will people have to speak to every teammate?",
             "options": [
               {
                 "letter": "A",
-                "text": "force former mining firms to take legal responsibility for damages."
+                "text": "Each member holds a needed clue"
               },
               {
                 "letter": "B",
-                "text": "allow local marine life and vegetation to thrive in the river again."
+                "text": "Everyone draws an entirely different map"
               },
               {
                 "letter": "C",
-                "text": "completely replace the traditional water treatment plant operations."
+                "text": "Each person judges the final presentation"
               },
               {
                 "letter": "D",
-                "text": "prevent future industrial contaminants from entering local streams."
+                "text": "Everyone must lend the others pencils"
               }
             ],
-            "answer": "B",
+            "answer": "A",
             "evidenceSentenceIds": [
-              "ls-p2-ex1-s9"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Nghe câu kết có từ 'happy'): 'plants and fish ... could live in the river again. So that made me really happy.'",
-              "Bước 2 (Paraphrase): 'plants and fish ... live in the river again' ↔ 'allow local marine life and vegetation to thrive in the river again' → Chọn B."
+              "ls-p2-ex1-s4",
+              "ls-p2-ex1-s5"
             ]
           }
         ]
@@ -2508,208 +2781,182 @@ window.VSTEP_LISTENING_PARTS = [
       {
         "id": "ls-p2-ex2",
         "num": 2,
-        "source": "VSTEP Owl - Đề Listening 01 - Part 2 (Conversation 2)",
-        "title": "Đăng ký ở nhà bản xứ (Homestay)",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full01 - Part 2 (Conversation 2)",
+        "title": "Tư vấn chọn phòng ở cho sinh viên",
         "level": "B1",
         "audioUrl": "./audio/listening/p2-ex2.m4a",
-        "durationLabel": "1:44",
+        "durationLabel": "1:49",
         "transcript": [
           {
             "id": "ls-p2-ex2-s0",
-            "speaker": "Officer",
-            "en": "Yes, what can I do for you?",
-            "vi": "Vâng, tôi có thể giúp gì cho bạn?"
+            "speaker": "Student",
+            "en": "I'm starting my course in September and I haven't decided where to live. The rooms in the old hall are the cheapest, aren't they?",
+            "vi": "Em sẽ bắt đầu khóa học vào tháng 9 và vẫn chưa quyết định sẽ ở đâu. Phòng ở khu ký túc xá cũ là rẻ nhất đúng không ạ?"
           },
           {
             "id": "ls-p2-ex2-s1",
-            "speaker": "Student",
-            "en": "My friend is in homestay... and she really enjoys it... so I’d like to join a family as well.",
-            "vi": "Bạn của em đang ở homestay... và bạn ấy rất thích... nên em cũng muốn đăng ký ở cùng một gia đình bản xứ ạ."
+            "speaker": "Staff",
+            "en": "Yes. Each student gets a room, but there are two showers for a whole floor. Most people cook together in one large kitchen downstairs.",
+            "vi": "Đúng rồi. Mỗi sinh viên có một phòng riêng, nhưng cả tầng chỉ có hai phòng tắm. Đa số mọi người nấu ăn chung trong một gian bếp lớn ở tầng dưới."
           },
           {
             "id": "ls-p2-ex2-s2",
-            "speaker": "Officer",
-            "en": "Okay, so let me get some details. What’s your name? ... And your nationality? ... And you’re how old?",
-            "vi": "Được rồi, để tôi ghi lại vài thông tin. Tên bạn là gì? ... Quốc tịch? ... Và bạn bao nhiêu tuổi?"
+            "speaker": "Student",
+            "en": "That kitchen sounds friendly. I used to share with my brothers, so noise doesn't really bother me. It's getting to class that worries me.",
+            "vi": "Gian bếp đó nghe có vẻ thân thiện đấy ạ. Em từng ở chung với các anh em trai nên tiếng ồn không làm phiền em. Điều em lo là việc đi lại đến lớp."
           },
           {
             "id": "ls-p2-ex2-s3",
-            "speaker": "Student",
-            "en": "My name is Keiko Yuichini. I’m Japanese. I’m twenty-eight years old. Willow College, Room 21C. About four months. Well, I’ve enrolled for twenty weeks in the Advanced English Studies.",
-            "vi": "Tên em là Keiko Yuichini. Em là người Nhật, 28 tuổi. Hiện ở ký túc xá Willow College, phòng 21C. Em dự định ở khoảng 4 tháng. Em đã đăng ký khóa Tiếng Anh Nâng cao 20 tuần."
+            "speaker": "Staff",
+            "en": "From the old hall you take a bus. It runs every 15 minutes during the day, but the last one back leaves before your evening class finishes.",
+            "vi": "Từ khu ký túc xá cũ bạn sẽ đi xe buýt. Ban ngày cứ 15 phút có một chuyến, nhưng chuyến cuối về khu ký túc khởi hành trước khi lớp học buổi tối của bạn kết thúc."
           },
           {
             "id": "ls-p2-ex2-s4",
-            "speaker": "Officer",
-            "en": "Okay. Do you have any preference for a family with children or without children?",
-            "vi": "Được rồi. Bạn có ưu tiên gia đình có trẻ nhỏ hay không có trẻ nhỏ không?"
+            "speaker": "Student",
+            "en": "Then what about the studios? The pictures show a cooker and a shower inside each room, so I assume I wouldn't have to share.",
+            "vi": "Vậy còn căn hộ studio thì sao ạ? Hình ảnh cho thấy có bếp nấu và phòng tắm ngay trong từng phòng, nên em đoán là không cần dùng chung."
           },
           {
             "id": "ls-p2-ex2-s5",
-            "speaker": "Student",
-            "en": "I prefer— I mean I like young children, but I’d like to be with older people.",
-            "vi": "Em thích— ý em là em quý trẻ nhỏ, nhưng em muốn ở với người lớn tuổi hơn."
+            "speaker": "Staff",
+            "en": "That's right. You can walk to class in five minutes. Before you decide though, put the rent for a studio next to your weekly budget.",
+            "vi": "Đúng rồi. Bạn có thể đi bộ đến lớp trong 5 phút. Tuy nhiên trước khi quyết định, hãy so sánh tiền thuê studio với ngân sách hằng tuần của bạn nhé."
           },
           {
             "id": "ls-p2-ex2-s6",
-            "speaker": "Officer",
-            "en": "All right. Now what about you? Are you a vegetarian or do you have any special food requirements?",
-            "vi": "Hiểu rồi. Còn chế độ ăn thì sao? Bạn có ăn chay hay yêu cầu đặc biệt nào về thức ăn không?"
+            "speaker": "Student",
+            "en": "I've just checked. That would leave almost nothing for food. I saw another option called a shared flat. How does that one work?",
+            "vi": "Em vừa kiểm tra rồi. Như thế sẽ hầu như chẳng còn tiền ăn uống. Em thấy có một lựa chọn khác là căn hộ ở ghép. Loại đó như thế nào ạ?"
           },
           {
             "id": "ls-p2-ex2-s7",
-            "speaker": "Student",
-            "en": "No, I am not a vegetarian, but I don’t eat a lot of meat. I really like seafood.",
-            "vi": "Không, em không ăn chay, nhưng em không ăn nhiều thịt. Em rất thích hải sản."
+            "speaker": "Staff",
+            "en": "Four students have their own bedrooms. They share a kitchen and a living room. It's a 10-minute walk from the building where you have evening classes.",
+            "vi": "Bốn sinh viên có phòng ngủ riêng, dùng chung bếp và phòng khách. Từ đó đi bộ 10 phút là tới tòa nhà nơi bạn học các lớp buổi tối."
           },
           {
             "id": "ls-p2-ex2-s8",
-            "speaker": "Officer",
-            "en": "Are you familiar with the public transport system? What about the trains?",
-            "vi": "Bạn có quen với hệ thống giao thông công cộng không? Tàu hỏa thì sao?"
+            "speaker": "Student",
+            "en": "That sounds more realistic. I can live with a shared kitchen if I don't have to worry about the last bus.",
+            "vi": "Nghe có vẻ thực tế hơn nhiều ạ. Em hoàn toàn ổn với việc dùng chung bếp miễn là không phải lo lỡ chuyến xe buýt cuối."
           },
           {
             "id": "ls-p2-ex2-s9",
-            "speaker": "Student",
-            "en": "No. I like catching the train. They are much faster.",
-            "vi": "Chưa ạ. Em thích đi tàu hỏa vì nhanh hơn nhiều."
-          },
-          {
-            "id": "ls-p2-ex2-s10",
-            "speaker": "Officer",
-            "en": "Now let me go check on the computer and see who I’ve got. I’ll check my records and I’ll give you details this afternoon.",
-            "vi": "Bây giờ để tôi kiểm tra trên máy tính xem còn gia đình nào phù hợp. Tôi sẽ xem hồ sơ và gửi thông tin chi tiết cho bạn vào chiều nay."
-          },
-          {
-            "id": "ls-p2-ex2-s11",
-            "speaker": "Student",
-            "en": "Thank you for helping me.",
-            "vi": "Cảm ơn anh đã giúp em ạ."
+            "speaker": "Staff",
+            "en": "There are two flats still on the list. They have the same rent. I can show you the one upstairs this afternoon if you like.",
+            "vi": "Vẫn còn hai căn hộ trong danh sách với mức giá thuê như nhau. Nếu thích, chiều nay tôi có thể dẫn bạn đi xem căn ở tầng trên."
           }
         ],
         "questions": [
           {
             "id": "ls-p2-ex2-q1",
             "num": 1,
-            "question": "What prompted the student to apply for the homestay program?",
+            "question": "What are the speakers mainly discussing?",
             "options": [
               {
                 "letter": "A",
-                "text": "Her wish to reduce accommodation expenses while studying."
+                "text": "Where the student could live"
               },
               {
                 "letter": "B",
-                "text": "Her dissatisfaction with the living facilities at Willow College."
+                "text": "How to change evening courses"
               },
               {
                 "letter": "C",
-                "text": "Her intention to immerse herself in an English-speaking setting."
+                "text": "Ways of cooking with flatmates"
               },
               {
                 "letter": "D",
-                "text": "Her friend's positive personal experience with a host family."
+                "text": "How to get cheaper bus tickets"
               }
             ],
-            "answer": "D",
+            "answer": "A",
             "evidenceSentenceIds": [
-              "ls-p2-ex2-s1"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Nghe ngay câu mở đầu của sinh viên): 'My friend is in homestay... and she really enjoys it... so I'd like to join a family as well.'",
-              "Bước 2 (Khớp ý): Trải nghiệm tích cực của người bạn ('she really enjoys it') là lý do khiến cô đăng ký → Chọn D."
+              "ls-p2-ex2-s0"
             ]
           },
           {
             "id": "ls-p2-ex2-q2",
             "num": 2,
-            "question": "Regarding her living preferences, the applicant states that she",
+            "question": "What do old hall residents share?",
             "options": [
               {
                 "letter": "A",
-                "text": "would prefer residing with mature hosts rather than young children."
+                "text": "A bedroom beside the stairs"
               },
               {
                 "letter": "B",
-                "text": "refuses to live in any household that keeps domestic pets indoors."
+                "text": "Cooking space on a lower level"
               },
               {
                 "letter": "C",
-                "text": "insists on staying with a family located near a main train station."
+                "text": "Private showers inside every room"
               },
               {
                 "letter": "D",
-                "text": "requires a host family willing to prepare strict vegetarian meals."
+                "text": "A cooker in each bedroom"
               }
             ],
-            "answer": "A",
+            "answer": "B",
             "evidenceSentenceIds": [
-              "ls-p2-ex2-s5"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Bắt tín hiệu chuyển ý 'but'): 'I like young children, but I'd like to be with older people.'",
-              "Bước 2 (Paraphrase): 'be with older people' ↔ 'residing with mature hosts rather than young children' → Chọn A."
+              "ls-p2-ex2-s1"
             ]
           },
           {
             "id": "ls-p2-ex2-q3",
             "num": 3,
-            "question": "What are the student's dietary preferences?",
+            "question": "Why does the woman mention the weekly budget?",
             "options": [
               {
                 "letter": "A",
-                "text": "She follows a strict vegetarian diet excluding all animal products."
+                "text": "To show how to pay online"
               },
               {
                 "letter": "B",
-                "text": "She consumes meat regularly but tries to avoid fish and shellfish."
+                "text": "To offer a different payment date"
               },
               {
                 "letter": "C",
-                "text": "She eats limited amounts of meat and shows a preference for fish."
+                "text": "To prompt a check on affordability"
               },
               {
                 "letter": "D",
-                "text": "She requires specialized gluten-free meals prepared by host families."
+                "text": "To explain how bus fares changed"
               }
             ],
             "answer": "C",
             "evidenceSentenceIds": [
-              "ls-p2-ex2-s7"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Loại bẫy A): Cô ấy phủ định ngay 'No, I am not a vegetarian'.",
-              "Bước 2 (Khớp 2 vế sau): 'don't eat a lot of meat' (= limited amounts of meat) + 'really like seafood' (= preference for fish) → Chọn C."
+              "ls-p2-ex2-s5",
+              "ls-p2-ex2-s6"
             ]
           },
           {
             "id": "ls-p2-ex2-q4",
             "num": 4,
-            "question": "When is the officer expected to inform the student of her placement?",
+            "question": "Why is the shared flat likely to suit him?",
             "options": [
               {
                 "letter": "A",
-                "text": "Immediately after entering her details into the database."
+                "text": "It has the fewest other residents"
               },
               {
                 "letter": "B",
-                "text": "Later during the course of the current afternoon session."
+                "text": "It has a private cooking area"
               },
               {
                 "letter": "C",
-                "text": "First thing the following morning via institutional email."
+                "text": "It offers a regular evening bus"
               },
               {
                 "letter": "D",
-                "text": "Within four months before her language course commences."
+                "text": "It lets him walk home after class"
               }
             ],
-            "answer": "B",
+            "answer": "D",
             "evidenceSentenceIds": [
-              "ls-p2-ex2-s10"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Nghe mốc thời gian ở cuối hội thoại): 'I'll check my records and I'll give you details this afternoon.'",
-              "Bước 2 (Paraphrase): 'this afternoon' ↔ 'Later during the course of the current afternoon session' → Chọn B."
+              "ls-p2-ex2-s7",
+              "ls-p2-ex2-s8"
             ]
           }
         ]
@@ -2717,196 +2964,181 @@ window.VSTEP_LISTENING_PARTS = [
       {
         "id": "ls-p2-ex3",
         "num": 3,
-        "source": "VSTEP Owl - Đề Listening 01 - Part 2 (Conversation 3)",
-        "title": "Phỏng vấn biên dịch viên Sophie",
-        "level": "B2",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full01 - Part 2 (Conversation 3)",
+        "title": "Tìm hiểu buổi trị liệu bằng âm nhạc",
+        "level": "B1",
         "audioUrl": "./audio/listening/p2-ex3.m4a",
-        "durationLabel": "1:36",
+        "durationLabel": "1:53",
         "transcript": [
           {
             "id": "ls-p2-ex3-s0",
-            "speaker": "Interviewer",
-            "en": "Sophie, you’re a native English speaker and you’ve been working as a translator for some time now.",
-            "vi": "Sophie, bạn là người bản ngữ tiếng Anh và đã làm biên dịch viên được một thời gian rồi."
+            "speaker": "Man",
+            "en": "I've come to ask about the music sessions at the center. My sister loves records, but she has never learned to play an instrument. Would she be able to join in?",
+            "vi": "Tôi đến hỏi về các buổi sinh hoạt âm nhạc tại trung tâm. Em gái tôi rất thích đĩa nhạc, nhưng chưa bao giờ học chơi nhạc cụ. Liệu em ấy có thể tham gia không?"
           },
           {
             "id": "ls-p2-ex3-s1",
-            "speaker": "Sophie",
-            "en": "I’m currently doing a lot of legal texts – the details of court cases can be interesting and the language quite challenging.",
-            "vi": "Hiện tại tôi dịch khá nhiều văn bản pháp lý – chi tiết các vụ án khá thú vị và ngôn ngữ cũng khá thách thức."
+            "speaker": "Staff",
+            "en": "Certainly. In a first session, I might play a steady beat and invite her to tap along. Some people prefer to listen, especially when they're getting used to the room.",
+            "vi": "Chắc chắn rồi. Trong buổi đầu, tôi có thể đánh một nhịp đều và mời em ấy gõ theo. Một số người thích nghe trước, đặc biệt là khi đang làm quen với căn phòng."
           },
           {
             "id": "ls-p2-ex3-s2",
-            "speaker": "Interviewer",
-            "en": "And what kind of language gives you the most problems? The kind of expressions used in technology, perhaps, or science?",
-            "vi": "Vậy loại ngôn ngữ nào gây khó khăn nhất cho bạn? Các cách diễn đạt trong công nghệ hay khoa học chăng?"
+            "speaker": "Man",
+            "en": "So this is quite different from the beginner guitar class upstairs. What would you and my sister work on if she came here?",
+            "vi": "Vậy buổi này khá khác với lớp guitar vỡ lòng ở tầng trên. Cô và em gái tôi sẽ tập những gì nếu em ấy đến đây?"
           },
           {
             "id": "ls-p2-ex3-s3",
-            "speaker": "Sophie",
-            "en": "Actually, I don’t have much trouble with those. What’s still quite tricky, though, is when someone mentions a person or an event, perhaps in their country’s history.",
-            "vi": "Thực ra tôi không gặp nhiều rắc rối với mấy mảng đó. Tuy nhiên, điều vẫn khá hóc búa là khi ai đó nhắc đến một nhân vật hay một sự kiện nào đó trong lịch sử đất nước họ."
+            "speaker": "Staff",
+            "en": "We'd talk first. If she finds it difficult to take turns in a conversation, we could use a drum to practice. One of us plays a short pattern, then the other responds.",
+            "vi": "Chúng tôi sẽ trò chuyện trước. Nếu em ấy gặp khó khăn khi lần lượt đối đáp trong giao tiếp, chúng tôi có thể dùng một chiếc trống để tập. Một người gõ một tiết tấu ngắn, người kia đáp lại."
           },
           {
             "id": "ls-p2-ex3-s4",
-            "speaker": "Interviewer",
-            "en": "So, do you normally deal with big private firms or with state institutions like local government?",
-            "vi": "Vậy bạn thường làm việc trực tiếp với các tập đoàn tư nhân lớn hay cơ quan nhà nước như chính quyền địa phương?"
+            "speaker": "Man",
+            "en": "I thought you might give her the same song every week. At home she gets upset if I change the music halfway through without asking.",
+            "vi": "Tôi cứ nghĩ cô sẽ mở cùng một bài hát mỗi tuần. Ở nhà em ấy dễ bực nếu tôi đổi nhạc giữa chừng mà không hỏi."
           },
           {
             "id": "ls-p2-ex3-s5",
-            "speaker": "Sophie",
-            "en": "Well, I was once contacted by an insurance company and I did a job for them, but nearly always it’s a case of an agency asking if I’d be willing to do a particular text.",
-            "vi": "À, tôi từng một lần được một công ty bảo hiểm liên hệ và nhận dịch cho họ, nhưng gần như lúc nào cũng là qua một công ty môi giới dịch thuật hỏi xem tôi có nhận dịch một văn bản cụ thể nào đó không."
+            "speaker": "Staff",
+            "en": "We can start with a song she knows. I'll let her decide whether we keep it. If she wants a change, we could find another song or let her make up a tune.",
+            "vi": "Chúng tôi có thể bắt đầu bằng một bài em ấy quen thuộc. Tôi sẽ để em ấy quyết định có giữ bài đó hay không. Nếu muốn đổi, chúng tôi có thể tìm bài khác hoặc để em ấy tự nghĩ ra giai điệu."
           },
           {
             "id": "ls-p2-ex3-s6",
-            "speaker": "Interviewer",
-            "en": "That must speed things up a lot.",
-            "vi": "Thế thì chắc tiết kiệm được nhiều thời gian lắm."
+            "speaker": "Man",
+            "en": "Would it help if I brought her favorite record? She used to dance around the kitchen whenever she heard the first song on it.",
+            "vi": "Nếu tôi mang đĩa nhạc yêu thích của em ấy tới thì có giúp ích không? Em ấy từng nhảy khắp bếp mỗi khi nghe bài đầu tiên trong đĩa đó."
           },
           {
             "id": "ls-p2-ex3-s7",
-            "speaker": "Sophie",
-            "en": "Yes, but it can still be a very long working day. I don’t mind which part of the day I’m working though – that’s one of the advantages of working from home.",
-            "vi": "Đúng, nhưng ngày làm việc vẫn có thể rất dài. Tuy nhiên tôi không ngại làm vào buổi nào trong ngày – đó là một trong những ưu điểm của việc làm việc tại nhà."
+            "speaker": "Staff",
+            "en": "Please do. We can put it on while we talk about what she wants from the sessions. I have a quiet room available on Tuesday after lunch.",
+            "vi": "Anh cứ mang nhé. Chúng ta có thể bật đĩa đó trong lúc trao đổi xem em ấy mong muốn gì ở các buổi học. Tôi có một phòng yên tĩnh trống vào chiều thứ Ba sau bữa trưa."
           },
           {
             "id": "ls-p2-ex3-s8",
-            "speaker": "Interviewer",
-            "en": "How do you see the long-term future of translating? Will it continue to be a good area to work in?",
-            "vi": "Bạn nhìn nhận thế nào về tương lai lâu dài của nghề dịch thuật? Nó sẽ tiếp tục là lĩnh vực tốt chứ?"
+            "speaker": "Man",
+            "en": "I'll ask her about Tuesday and call you this afternoon.",
+            "vi": "Tôi sẽ hỏi em ấy về lịch thứ Ba rồi gọi lại cho cô chiều nay."
           },
           {
             "id": "ls-p2-ex3-s9",
-            "speaker": "Sophie",
-            "en": "Oh, I think so. Professional standards are higher than they’ve ever been, and the increasingly wide range of languages used internationally means that the demand for high-quality translation will keep growing for many years to come.",
-            "vi": "Ồ, tôi nghĩ là có. Tiêu chuẩn nghề nghiệp cao hơn bao giờ hết, và sự đa dạng ngày càng lớn của các ngôn ngữ sử dụng quốc tế đồng nghĩa nhu cầu dịch thuật chất lượng cao sẽ còn tăng trong nhiều năm tới."
+            "speaker": "Staff",
+            "en": "I'll keep it free until you ring. We can start with just the three of us.",
+            "vi": "Tôi sẽ giữ phòng trống cho đến khi anh gọi. Chúng ta có thể bắt đầu chỉ với ba người chúng ta."
           }
         ],
         "questions": [
           {
             "id": "ls-p2-ex3-q1",
             "num": 1,
-            "question": "Which aspect of translation work presents the greatest difficulty for Sophie?",
+            "question": "What is the man finding out about?",
             "options": [
               {
                 "letter": "A",
-                "text": "Understanding complex technical jargon used in specialized fields."
+                "text": "Starting a beginner guitar class"
               },
               {
                 "letter": "B",
-                "text": "Translating intricate scientific concepts accurately into English."
+                "text": "Choosing records for the centre"
               },
               {
                 "letter": "C",
-                "text": "Decoding specialized legal terminology employed in courtroom cases."
+                "text": "Getting a room for dancing"
               },
               {
                 "letter": "D",
-                "text": "Handling contextual references to historical figures or local events."
+                "text": "How music sessions might support someone"
               }
             ],
             "answer": "D",
             "evidenceSentenceIds": [
-              "ls-p2-ex3-s3"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Loại bẫy MC gợi ý): MC nhắc 'technology' (A) và 'science' (B), nhưng Sophie bác bỏ ngay: 'Actually, I don't have much trouble with those.'",
-              "Bước 2 (Bắt cụm 'What's still quite tricky'): 'when someone mentions a person or an event ... in their country's history' ↔ 'references to historical figures or local events' → Chọn D."
+              "ls-p2-ex3-s0",
+              "ls-p2-ex3-s2"
             ]
           },
           {
             "id": "ls-p2-ex3-q2",
             "num": 2,
-            "question": "How does Sophie secure most of her current translation assignments?",
+            "question": "What instrument could help practise taking turns?",
             "options": [
               {
                 "letter": "A",
-                "text": "Through direct long-term contracts with private insurance firms."
+                "text": "A small guitar"
               },
               {
                 "letter": "B",
-                "text": "Via requests mediated by professional translation agencies."
+                "text": "A drum"
               },
               {
                 "letter": "C",
-                "text": "By submitting competitive bids to government institutions."
+                "text": "A spare piano"
               },
               {
                 "letter": "D",
-                "text": "Through personal recommendations from former legal clients."
+                "text": "A pair of bells"
               }
             ],
             "answer": "B",
             "evidenceSentenceIds": [
-              "ls-p2-ex3-s5"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Tránh bẫy 'once'): Cô ấy chỉ từng làm 1 lần cho 'insurance company' (loại A — sai từ khóa 'most').",
-              "Bước 2 (Nghe sau 'but nearly always'): 'it's a case of an agency asking...' ↔ 'requests mediated by professional translation agencies' → Chọn B."
+              "ls-p2-ex3-s3"
             ]
           },
           {
             "id": "ls-p2-ex3-q3",
             "num": 3,
-            "question": "What does Sophie consider the main advantage of working remotely?",
+            "question": "How does the woman feel about changing the music?",
             "options": [
               {
                 "letter": "A",
-                "text": "The freedom to organize her working schedule around her preference."
+                "text": "She leaves the choice to the listener"
               },
               {
                 "letter": "B",
-                "text": "The significant reduction in daily commuting time to corporate offices."
+                "text": "She wants a new song every week"
               },
               {
                 "letter": "C",
-                "text": "The ability to limit her total working hours to brief daily shifts."
+                "text": "She prefers only songs she knows"
               },
               {
                 "letter": "D",
-                "text": "The opportunity to negotiate higher payment rates with clients."
+                "text": "She wants relatives to choose first"
               }
             ],
             "answer": "A",
             "evidenceSentenceIds": [
-              "ls-p2-ex3-s7"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Bắt cụm 'one of the advantages of working from home'): 'I don't mind which part of the day I'm working though'.",
-              "Bước 2 (Paraphrase): Tự do chọn khung giờ làm việc trong ngày ↔ 'freedom to organize her working schedule around her preference' → Chọn A (loại C vì cô ấy nói 'can still be a very long working day')."
+              "ls-p2-ex3-s5"
             ]
           },
           {
             "id": "ls-p2-ex3-q4",
             "num": 4,
-            "question": "What is Sophie’s outlook on the future of the translation industry?",
+            "question": "Why does the man mention dancing in the kitchen?",
             "options": [
               {
                 "letter": "A",
-                "text": "Automated tools will eventually reduce the need for human experts."
+                "text": "To suggest moving the session home"
               },
               {
                 "letter": "B",
-                "text": "Demand for skilled translators will rise due to global language diversity."
+                "text": "To explain why his sister dislikes changes"
               },
               {
                 "letter": "C",
-                "text": "Job opportunities will decline as professional standards become too high."
+                "text": "To show her attachment to a song"
               },
               {
                 "letter": "D",
-                "text": "Freelance translators will find it harder to compete with large firms."
+                "text": "To ask for dance lessons as well"
               }
             ],
-            "answer": "B",
+            "answer": "C",
             "evidenceSentenceIds": [
-              "ls-p2-ex3-s9"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Nghe câu kết): 'increasingly wide range of languages used internationally means that the demand for high-quality translation will keep growing'.",
-              "Bước 2 (Khớp đáp án): 'wide range of languages' = 'global language diversity'; 'demand ... will keep growing' = 'Demand ... will rise' → Chọn B."
+              "ls-p2-ex3-s6"
             ]
           }
         ]
@@ -2916,721 +3148,725 @@ window.VSTEP_LISTENING_PARTS = [
       {
         "id": "ls-p2-pr1",
         "num": 1,
-        "source": "VSTEP Owl - Đề Listening 02 - Part 2 (Conversation 1)",
-        "title": "Gọi điện thay đổi hợp đồng bảo hiểm xe",
-        "level": "B1",
+        "source": "Hapioclass VSTEP B1 - Đề rv1122fb-full02 - Part 2 (Hobbies)",
+        "title": "Sở thích cuối tuần của đôi bạn (Leo núi trong nhà & làm gốm)",
+        "level": "B1–B2",
         "audioUrl": "./audio/listening/p2-pr1.m4a",
-        "durationLabel": "1:39",
+        "durationLabel": "1:13",
         "transcript": [
           {
             "id": "ls-p2-pr1-s0",
-            "speaker": "Man",
-            "en": "Good morning. Tauber Insurance Company. How can I help you?",
-            "vi": "Chào buổi sáng. Công ty Bảo hiểm Tauber xin nghe. Tôi có thể giúp gì cho cô?"
+            "speaker": "Woman",
+            "en": "Tom, I haven't seen you at the badminton club lately. Have you given it up?",
+            "vi": "Tom à, dạo này mình không thấy cậu ở câu lạc bộ cầu lông. Cậu nghỉ chơi rồi sao?"
           },
           {
             "id": "ls-p2-pr1-s1",
-            "speaker": "Woman",
-            "en": "Good morning. I want to alter my insurance policy. My vehicle. Certainly, I have it here in front of me. It’s ZQW5009. It’s a Mazda... a Mazda Marvel.",
-            "vi": "Chào anh. Tôi muốn thay đổi hợp đồng bảo hiểm xe của mình. Số hợp đồng là ZQW5009. Xe hiệu Mazda... dòng Mazda Marvel."
+            "speaker": "Tom",
+            "en": "Not completely, but I've been spending most of my weekends rock climbing now. A friend took me to an indoor climbing wall in March, and I was hooked straight away.",
+            "vi": "Không hẳn là nghỉ hoàn toàn, nhưng giờ hầu hết cuối tuần mình dành cho môn leo núi. Hồi tháng 3 một người bạn rủ mình đi leo tường trong nhà và mình mê ngay lập tức."
           },
           {
             "id": "ls-p2-pr1-s2",
-            "speaker": "Man",
-            "en": "And what is the cc rating? How big is the engine? Is it 1500 or 1800cc, for example?",
-            "vi": "Vậy dung tích động cơ là bao nhiêu? Động cơ lớn cỡ nào? Ví dụ 1500 hay 1800cc?"
+            "speaker": "Woman",
+            "en": "Rock climbing? That sounds a bit frightening. Isn't it dangerous?",
+            "vi": "Leo núi á? Nghe hơi đáng sợ nhỉ. Môn đó không nguy hiểm sao?"
           },
           {
             "id": "ls-p2-pr1-s3",
-            "speaker": "Woman",
-            "en": "Oh that... it’s actually much bigger than that. It’s 2500 cc.",
-            "vi": "Ồ cái đó... thực ra nó lớn hơn nhiều. Nó là 2500 cc."
+            "speaker": "Tom",
+            "en": "People assume that, but indoor climbing is actually very safe. You're always attached to a rope, and the staff check your equipment before every session. What I love is that it's like solving a puzzle. You have to plan which hold to reach for next.",
+            "vi": "Mọi người hay nghĩ vậy, nhưng leo tường trong nhà thực ra rất an toàn. Cậu luôn được buộc dây bảo hộ và nhân viên kiểm tra thiết bị trước mỗi buổi. Điều mình thích nhất là nó giống như giải đố: cậu phải tính toán xem nên bám vào mấu nào tiếp theo."
           },
           {
             "id": "ls-p2-pr1-s4",
-            "speaker": "Man",
-            "en": "Thank you. Now I just have to ask you a few questions to verify your identity. What name is the policy under? ... Yes, can I just confirm your first name, please?",
-            "vi": "Cảm ơn cô. Giờ tôi cần hỏi vài câu để xác minh danh tính. Hợp đồng đứng tên họ nào? ... Vâng, tôi có thể xác nhận tên gọi đầu tiên của cô được không?"
+            "speaker": "Woman",
+            "en": "So it's mental as well as physical. I suppose that's the real appeal.",
+            "vi": "Vậy là vừa rèn trí óc vừa rèn thể lực. Chắc đó mới là sức hút thực sự."
           },
           {
             "id": "ls-p2-pr1-s5",
-            "speaker": "Woman",
-            "en": "Heathcoat. Well, my first name is Lisa, but I’m known by my middle name – Marie.",
-            "vi": "Heathcoat. Tên đầu của tôi là Lisa, nhưng mọi người hay gọi tôi bằng tên đệm – Marie."
+            "speaker": "Tom",
+            "en": "Exactly. It keeps my mind busy, which helps me switch off from work. What about you? Are you still painting?",
+            "vi": "Chính xác. Nó giúp đầu óc mình tập trung và tạm quên công việc. Còn cậu thì sao? Cậu vẫn vẽ tranh chứ?"
           },
           {
             "id": "ls-p2-pr1-s6",
-            "speaker": "Man",
-            "en": "Right. I see both here, but Lisa is the one I want for ID purposes. And your date of birth, Lisa? ... I mean Marie.",
-            "vi": "Vâng. Tôi thấy cả hai tên trên hệ thống, nhưng Lisa là tên tôi cần để xác minh danh tính. Và ngày sinh của cô là gì, Lisa? ... Ý tôi là Marie."
+            "speaker": "Woman",
+            "en": "I've moved on to pottery actually. I signed up for an evening course at the community center. Honestly, the first few weeks were frustrating. Everything I made collapsed on the wheel.",
+            "vi": "Thực ra mình chuyển sang làm gốm rồi. Mình đăng ký một lớp buổi tối ở trung tâm cộng đồng. Thật lòng mà nói, vài tuần đầu khá nản vì mọi thứ mình nặn đều bị sập trên bàn xoay."
           },
           {
             "id": "ls-p2-pr1-s7",
+            "speaker": "Tom",
+            "en": "I can imagine. Did you think about quitting?",
+            "vi": "Mình hiểu cảm giác đó. Cậu có từng nghĩ đến chuyện bỏ cuộc không?"
+          },
+          {
+            "id": "ls-p2-pr1-s8",
             "speaker": "Woman",
-            "en": "The twenty-second of August, 1955.",
-            "vi": "Ngày 22 tháng 8 năm 1955."
+            "en": "I nearly did, but my teacher was so patient that I kept going. Now I can make simple bowls and cups. My family get one as a gift every birthday, whether they want it or not.",
+            "vi": "Mình suýt bỏ rồi đấy, nhưng cô giáo kiên nhẫn quá nên mình cố học tiếp. Giờ mình đã làm được bát và cốc đơn giản. Gia đình mình sinh nhật nào cũng được tặng một món, dù họ có muốn hay không."
+          },
+          {
+            "id": "ls-p2-pr1-s9",
+            "speaker": "Tom",
+            "en": "That's brilliant. At least your hobby produces something useful. Mine just leaves me with sore arms.",
+            "vi": "Tuyệt thật. Ít ra sở thích của cậu tạo ra đồ dùng hữu ích, còn môn của mình chỉ để lại đôi tay mỏi nhừ."
+          },
+          {
+            "id": "ls-p2-pr1-s10",
+            "speaker": "Woman",
+            "en": "True, but you should be proud of it. Maybe I'll come and watch you climb one day.",
+            "vi": "Đúng thế, nhưng cậu nên tự hào chứ. Có khi hôm nào mình sẽ qua xem cậu leo núi."
           }
         ],
         "questions": [
           {
             "id": "ls-p2-pr1-q1",
             "num": 1,
-            "question": "What does the caller clarify about her vehicle's engine?",
+            "question": "Which recent weekend pursuit has largely displaced the man's former club activity?",
             "options": [
               {
                 "letter": "A",
-                "text": "It has a 1500cc engine, which is one of the sizes first suggested."
+                "text": "Following planned routes up a protected vertical wall indoors."
               },
               {
                 "letter": "B",
-                "text": "It has an 1800cc engine, which is another size first suggested."
+                "text": "Returning regularly to the racket sport he used to play at the club."
               },
               {
                 "letter": "C",
-                "text": "It has a 2500cc engine, which is considerably larger than those sizes."
+                "text": "Resuming the creation of pictures with paint."
               },
               {
                 "letter": "D",
-                "text": "It has a 5009cc engine, which is the number shown on her policy."
+                "text": "Attending an evening course that shapes household objects from clay."
               }
             ],
-            "answer": "C",
+            "answer": "A",
             "evidenceSentenceIds": [
+              "ls-p2-pr1-s1",
               "ls-p2-pr1-s3"
             ],
-            "explain": "Nhân viên gợi ý 1500 hoặc 1800cc (bẫy A, B), nhưng khách hàng đính chính: 'it's actually much bigger than that. It's 2500 cc' → Chọn C (5009 là số hợp đồng ZQW5009, không phải dung tích động cơ)."
+            "explain": "Tom cho biết hầu hết cuối tuần nay anh chơi leo tường trong nhà ('indoor climbing wall', có dây bảo hộ an toàn) thay vì câu lạc bộ cầu lông cũ → Chọn A."
           },
           {
             "id": "ls-p2-pr1-q2",
             "num": 2,
-            "question": "Why does the agent need to confirm the name 'Lisa'?",
+            "question": "Which feature gives the man's new activity its strongest appeal?",
             "options": [
               {
                 "letter": "A",
-                "text": "It is the name the caller normally uses when speaking to the insurer."
+                "text": "It regularly expands his social network at the club."
               },
               {
                 "letter": "B",
-                "text": "It is the caller's first name and is needed for identification."
+                "text": "Choosing the next movement turns physical progress into a continuing problem-solving task."
               },
               {
                 "letter": "C",
-                "text": "It is the name recorded as the caller's middle name on the policy."
+                "text": "It provides frequent opportunities to defeat other participants."
               },
               {
                 "letter": "D",
-                "text": "It is the name registered as the caller's vehicle on the policy."
+                "text": "It can be practised safely without specialised equipment."
               }
             ],
             "answer": "B",
             "evidenceSentenceIds": [
-              "ls-p2-pr1-s5",
-              "ls-p2-pr1-s6"
+              "ls-p2-pr1-s3",
+              "ls-p2-pr1-s4"
             ],
-            "explain": "Khách hàng nói 'my first name is Lisa', và nhân viên chốt rõ: 'Lisa is the one I want for ID purposes' (cần để xác minh danh tính) → Chọn B."
+            "explain": "Tom nói rõ điều anh thích nhất: 'it's like solving a puzzle. You have to plan which hold to reach for next' (= bài toán giải đố liên tục kết hợp thể lực) → Chọn B."
           },
           {
             "id": "ls-p2-pr1-q3",
             "num": 3,
-            "question": "What information does the agent request after confirming the caller's first name?",
+            "question": "What was the woman's initial emotional response to learning the craft?",
             "options": [
               {
                 "letter": "A",
-                "text": "The date when the insurance policy was originally issued."
+                "text": "Immediate assurance because her first pieces held their shape."
               },
               {
                 "letter": "B",
-                "text": "The date when the caller purchased the vehicle."
+                "text": "Impatience with a calm process that offered too little stimulation."
               },
               {
                 "letter": "C",
-                "text": "The date when the caller was born."
+                "text": "Discouragement when repeated attempts failed structurally."
               },
               {
                 "letter": "D",
-                "text": "The date when the vehicle was first registered."
+                "text": "Anxiety that the course fee would exceed her budget."
               }
             ],
             "answer": "C",
             "evidenceSentenceIds": [
               "ls-p2-pr1-s6"
             ],
-            "explain": "Ngay sau khi xác nhận tên Lisa, nhân viên hỏi: 'And your date of birth, Lisa?' (= the date when the caller was born) → Chọn C."
+            "explain": "Cô chia sẻ vài tuần đầu rất nản chí ('frustrating') vì mọi món đồ nặn ra đều bị sập trên bàn xoay ('collapsed on the wheel') → Chọn C."
           },
           {
             "id": "ls-p2-pr1-q4",
             "num": 4,
-            "question": "Which date corresponds to the caller's date of birth?",
+            "question": "What regular destination do the finished pieces have?",
             "options": [
               {
                 "letter": "A",
-                "text": "The second of August, 1955."
+                "text": "They are offered for sale through the venue hosting the course."
               },
               {
                 "letter": "B",
-                "text": "The twelfth of August, 1955."
+                "text": "They become recurring birthday presents for members of her household and wider family."
               },
               {
                 "letter": "C",
-                "text": "The twenty-second of August, 1950."
+                "text": "They remain together as the maker's private collection."
               },
               {
                 "letter": "D",
-                "text": "The twenty-second of August, 1955."
+                "text": "They are returned to the instructor in appreciation for her patience."
               }
             ],
-            "answer": "D",
+            "answer": "B",
             "evidenceSentenceIds": [
-              "ls-p2-pr1-s7"
+              "ls-p2-pr1-s8"
             ],
-            "explain": "Khách hàng đọc rất rõ ở cuối hội thoại: 'The twenty-second of August, 1955' → Chọn D."
+            "explain": "Cô nói vui: 'My family get one as a gift every birthday' (= trở thành quà sinh nhật quen thuộc cho người thân trong gia đình) → Chọn B."
           }
         ]
       },
       {
         "id": "ls-p2-pr2",
         "num": 2,
-        "source": "VSTEP Owl - Đề Listening 02 - Part 2 (Conversation 2)",
-        "title": "Hỏi đường tới Harbour City qua tổng đài Travel Link",
+        "source": "Hapioclass VSTEP B1 - Đề vlu1010pmc - Part 2 (Conversation 1)",
+        "title": "Tìm hiểu gói thẻ thành viên gia đình tại bảo tàng",
         "level": "B1–B2",
         "audioUrl": "./audio/listening/p2-pr2.m4a",
-        "durationLabel": "1:47",
+        "durationLabel": "3:22",
         "transcript": [
           {
             "id": "ls-p2-pr2-s0",
             "speaker": "Woman",
-            "en": "Good morning, Travel Link. How can I help you?",
-            "vi": "Chào buổi sáng, tổng đài Travel Link xin nghe. Tôi có thể giúp gì cho ông?"
+            "en": "I'm considering the family membership. It says two adults and up to four children. If my husband is working, could my mother use his adult place instead?",
+            "vi": "Tôi đang cân nhắc gói thành viên gia đình dành cho hai người lớn và tối đa bốn trẻ em. Nếu chồng tôi bận đi làm, mẹ tôi có thể dùng suất người lớn của anh ấy thay thế không?"
           },
           {
             "id": "ls-p2-pr2-s1",
-            "speaker": "Man",
-            "en": "Good morning. I live in Bayswater and I’d like to get to Harbour City tomorrow before 11 a.m.",
-            "vi": "Chào cô. Tôi sống ở Bayswater và muốn đến Harbour City vào sáng mai trước 11 giờ."
+            "speaker": "Staff",
+            "en": "The number describes who can be registered, not a pool of anonymous entries. Both adults are named and linked to their own membership record, so the second adult benefit cannot simply pass to whichever relative is available that day.",
+            "vi": "Con số đó chỉ số người được đăng ký, chứ không phải suất vào cửa dùng chung cho người bất kỳ. Cả hai người lớn đều phải ghi tên và gắn với hồ sơ thành viên riêng, nên quyền lợi của người thứ hai không thể tùy ý chuyển cho người thân khác đi thay hôm đó."
           },
           {
             "id": "ls-p2-pr2-s2",
             "speaker": "Woman",
-            "en": "Well, to get to Bayswater...",
-            "vi": "À, để đi đến Bayswater thì..."
+            "en": "My mother often takes the children out. Could I name her instead of my husband? And my eldest is fifteen now but turns sixteen in February. Would she be removed immediately?",
+            "vi": "Mẹ tôi thường đưa các cháu đi chơi. Tôi có thể đăng ký tên mẹ thay vì chồng không? Với lại con gái lớn của tôi hiện 15 tuổi nhưng tháng 2 sẽ sang 16, cháu có bị loại khỏi thẻ ngay không?"
           },
           {
             "id": "ls-p2-pr2-s3",
-            "speaker": "Man",
-            "en": "No, no. I live in Bayswater – my destination is Harbour City.",
-            "vi": "Không, không. Tôi sống ở Bayswater – điểm đến của tôi là Harbour City."
+            "speaker": "Staff",
+            "en": "Yes, provided those two named adults remain the members until renewal. Children's eligibility is checked when the membership starts, so she remains on this family record until its expiry in June.",
+            "vi": "Được ạ, miễn là hai người lớn đã ghi tên đó giữ nguyên cho đến kỳ gia hạn. Điều kiện độ tuổi trẻ em được xét lúc bắt đầu làm thẻ, nên cháu vẫn nằm trong gói gia đình cho đến khi hết hạn vào tháng 6."
           },
           {
             "id": "ls-p2-pr2-s4",
             "speaker": "Woman",
-            "en": "Sorry. Right; so that’s Bayswater to Harbour City. Well, if you can make the 9.30 a.m. railway express, I’d recommend you do that. Helendale is the nearest train station to you.",
-            "vi": "Xin lỗi ông. Đúng rồi, đi từ Bayswater đến Harbour City. Nếu ông bắt kịp chuyến tàu tốc hành 9 giờ 30 sáng thì tôi khuyên nên đi chuyến đó. Helendale là ga tàu gần ông nhất."
+            "en": "The main reason for joining is the new archaeology exhibition. Is every visit free once we become members?",
+            "vi": "Lý do chính tôi muốn đăng ký là triển lãm khảo cổ mới. Khi trở thành thành viên rồi thì mọi lượt tham quan đều miễn phí chứ?"
           },
           {
             "id": "ls-p2-pr2-s5",
-            "speaker": "Man",
-            "en": "Did you say Helensvale?",
-            "vi": "Cô vừa nói là Helensvale phải không?"
+            "speaker": "Staff",
+            "en": "General museum admission is included. The archaeology exhibition has timed entry and borrowed objects, so it carries a separate charge. Members receive booking access two days before the public and pay a reduced supplement, but they still need to select a time and complete the exhibition booking for every person, including each child.",
+            "vi": "Vé vào bảo tàng thông thường được bao gồm. Triển lãm khảo cổ có khung giờ giới hạn và trưng bày hiện vật mượn nên tính phí riêng. Thành viên được đặt chỗ sớm hơn công chúng hai ngày và trả mức phụ phí ưu đãi, nhưng vẫn phải chọn giờ và đặt suất cho từng người, kể cả từng em nhỏ."
           },
           {
             "id": "ls-p2-pr2-s6",
             "speaker": "Woman",
-            "en": "No, Helendale – that’s H-E-L-E-N-D-A-L-E.",
-            "vi": "Không, Helendale – đánh vần là H-E-L-E-N-D-A-L-E."
+            "en": "We already bought family day tickets this morning. Would that money be wasted if I join now? I also have a receipt from the school holiday last month.",
+            "vi": "Sáng nay chúng tôi đã mua vé gia đình trong ngày rồi. Tiền đó có bị phí nếu tôi đăng ký bây giờ không? Tôi cũng còn hóa đơn từ kỳ nghỉ tháng trước nữa."
           },
           {
             "id": "ls-p2-pr2-s7",
-            "speaker": "Woman",
-            "en": "Option one would be to take the 706 bus from the Bayswater Shopping Centre to Central Street. When you get there, you transfer to another bus which will take you to the station. Or, the second option, if you don’t mind walking a couple of kilometres, is to go directly to Central Street and get straight on the bus going to the train station. The 792 will take you to the station.",
-            "vi": "Phương án một là đi xe buýt 706 từ Trung tâm mua sắm Bayswater đến phố Central, rồi chuyển sang xe buýt khác đến ga. Hoặc phương án hai, nếu ông không ngại đi bộ vài cây số, thì đi thẳng tới phố Central rồi lên luôn xe buýt 792 tới ga."
+            "speaker": "Staff",
+            "en": "Not if you complete the membership at this desk before leaving today. Show the original receipt and we can deduct today's eligible admission from the membership price. The conversion applies only to admission purchased on the membership start date, and extras such as the audio guide are excluded.",
+            "vi": "Sẽ không phí nếu chị hoàn tất đăng ký tại quầy này trước khi rời đi hôm nay. Chị chỉ cần xuất trình hóa đơn gốc, chúng tôi sẽ trừ phần vé vào cửa hợp lệ của hôm nay vào phí thành viên. Ưu đãi này chỉ áp dụng cho vé mua đúng ngày kích hoạt thẻ và không tính các dịch vụ phụ như máy thuyết minh."
           },
           {
             "id": "ls-p2-pr2-s8",
-            "speaker": "Man",
-            "en": "I guess the walk will be good for me, so that might be the better option.",
-            "vi": "Tôi nghĩ đi bộ sẽ tốt cho sức khỏe nên có lẽ đó là lựa chọn tốt hơn."
+            "speaker": "Woman",
+            "en": "If I activate it now, do we have to wait for cards in the post? Can I send my husband a screenshot of my digital code?",
+            "vi": "Nếu kích hoạt ngay bây giờ thì chúng tôi có phải đợi thẻ gửi qua bưu điện không? Tôi có thể gửi ảnh chụp màn hình mã thẻ của tôi cho chồng được không?"
+          },
+          {
+            "id": "ls-p2-pr2-s9",
+            "speaker": "Staff",
+            "en": "Physical cards are optional; each named adult gets a digital pass in the app whose QR pattern refreshes. A static image may be rejected because it cannot show the current rotating code, and your pass belongs to your identity in any case. Your husband should use the pass issued to his own account.",
+            "vi": "Thẻ cứng là tùy chọn; mỗi người lớn ghi tên sẽ có thẻ điện tử trong ứng dụng với mã QR tự làm mới. Ảnh chụp tĩnh có thể bị từ chối vì không hiển thị mã động hiện tại, và dù sao thẻ của chị cũng gắn với danh tính của chị. Chồng chị nên dùng thẻ cấp cho tài khoản riêng của anh ấy."
           }
         ],
         "questions": [
           {
             "id": "ls-p2-pr2-q1",
             "num": 1,
-            "question": "Why does the travel assistant initially misunderstand the man's request?",
+            "question": "Why can the woman's mother not simply use the husband's place on days when he is absent?",
             "options": [
               {
                 "letter": "A",
-                "text": "She interprets his starting point as the place he wants to reach."
+                "text": "Adult access is attached to registered identities rather than redistributed according to daily attendance"
               },
               {
                 "letter": "B",
-                "text": "She interprets his destination as the place where he currently lives."
+                "text": "The eldest child's birthday permanently occupies every available adult position"
               },
               {
                 "letter": "C",
-                "text": "She interprets his preferred transport as the destination he has chosen."
+                "text": "Grandparents are forbidden from being named when a family first purchases membership"
               },
               {
                 "letter": "D",
-                "text": "She interprets his arrival time as the station he needs to use."
+                "text": "Only relatives who visit on the renewal date may enter as the second adult"
               }
             ],
             "answer": "A",
             "evidenceSentenceIds": [
-              "ls-p2-pr2-s2",
-              "ls-p2-pr2-s3"
+              "ls-p2-pr2-s1"
             ],
-            "explain": "Nhân viên nói nhầm 'to get to Bayswater' — tức hiểu nhầm điểm xuất phát (Bayswater) thành nơi ông ấy muốn đến (Harbour City) → Chọn A."
+            "explain": "Nhân viên giải thích cả hai người lớn đều được đăng ký định danh riêng ('Both adults are named and linked to their own membership record'), không phải suất dùng chung ai rảnh thì đi thay → Chọn A."
           },
           {
             "id": "ls-p2-pr2-q2",
             "num": 2,
-            "question": "Why does the assistant spell out the name of the nearest station?",
+            "question": "How does membership affect the family's visit to the archaeology exhibition?",
             "options": [
               {
                 "letter": "A",
-                "text": "To confirm the station's distance from the passenger's home."
+                "text": "It removes the need to reserve places but leaves the public price unchanged"
               },
               {
                 "letter": "B",
-                "text": "To distinguish the station from another place with a similar name."
+                "text": "It provides earlier access and a lower charge without removing timed capacity controls"
               },
               {
                 "letter": "C",
-                "text": "To explain why the station is the best choice for his journey."
+                "text": "It guarantees free entry to any session once one named adult is present"
               },
               {
                 "letter": "D",
-                "text": "To clarify which bus will take him directly to the station."
+                "text": "It covers adults only, so children must join through the permanent collection"
               }
             ],
             "answer": "B",
             "evidenceSentenceIds": [
-              "ls-p2-pr2-s5",
-              "ls-p2-pr2-s6"
+              "ls-p2-pr2-s5"
             ],
-            "explain": "Hành khách nghe nhầm thành 'Helensvale', nên nhân viên phải đánh vần 'H-E-L-E-N-D-A-L-E' để phân biệt với địa danh na ná tên đó → Chọn B."
+            "explain": "Thành viên được đặt sớm hơn 2 ngày và trả phụ phí ưu đãi ('booking access two days before ... reduced supplement'), nhưng vẫn phải đặt khung giờ cho từng người → Chọn B."
           },
           {
             "id": "ls-p2-pr2-q3",
             "num": 3,
-            "question": "Why does the passenger prefer the second route?",
+            "question": "What must the woman do to offset the eligible cost of the family's current visit?",
             "options": [
               {
                 "letter": "A",
-                "text": "He expects it to reduce the total travel time."
+                "text": "Combine every museum receipt she owns and submit them after next month's visit"
               },
               {
                 "letter": "B",
-                "text": "He thinks it will make the journey more comfortable."
+                "text": "Keep today's receipt as an unrestricted voucher without activating membership"
               },
               {
                 "letter": "C",
-                "text": "He likes the opportunity to get some exercise."
+                "text": "Complete activation before leaving today and present the original same-day admission receipt"
               },
               {
                 "letter": "D",
-                "text": "He believes it will make catching the train easier."
+                "text": "Deduct the audio-guide charge instead of the admission because extras convert automatically"
               }
             ],
             "answer": "C",
             "evidenceSentenceIds": [
-              "ls-p2-pr2-s8"
+              "ls-p2-pr2-s7"
             ],
-            "explain": "Ông ấy chốt ở câu cuối: 'I guess the walk will be good for me' (đi bộ sẽ tốt cho sức khỏe = có dịp tập thể dục) → Chọn C."
+            "explain": "Chị phải hoàn tất kích hoạt thẻ ngay trong hôm nay trước khi rời bảo tàng và xuất trình hóa đơn vé gốc mua cùng ngày ('complete the membership ... before leaving today. Show the original receipt') → Chọn C."
           },
           {
             "id": "ls-p2-pr2-q4",
             "num": 4,
-            "question": "How does the second route differ from the first one?",
+            "question": "Why is a screenshot of the woman's digital pass an inadequate substitute for her husband's own pass?",
             "options": [
               {
                 "letter": "A",
-                "text": "It involves walking to Central Street instead of taking the first bus there."
+                "text": "Screenshots delay physical-card delivery and cancel the current family record"
               },
               {
                 "letter": "B",
-                "text": "It involves taking a different bus from the shopping centre to Central Street."
+                "text": "A static copy lacks the changing validity signal and is linked to the wrong named identity"
               },
               {
                 "letter": "C",
-                "text": "It involves using a different station before continuing to the train."
+                "text": "The postal service must approve all digital codes before another adult can enter"
               },
               {
                 "letter": "D",
-                "text": "It involves travelling directly to the station without changing buses."
+                "text": "The museum app permits one device for the entire family and blocks separate adult accounts"
               }
             ],
-            "answer": "A",
+            "answer": "B",
             "evidenceSentenceIds": [
-              "ls-p2-pr2-s7"
+              "ls-p2-pr2-s9"
             ],
-            "explain": "Phương án 1 đi xe buýt 706 tới Central Street rồi đổi sang xe 792; phương án 2 đi bộ thẳng tới Central Street thay vì đi chuyến xe buýt đầu tiên → Chọn A."
+            "explain": "Ảnh chụp tĩnh không có mã QR tự làm mới ('cannot show the current rotating code') và thẻ đó gắn với danh tính của người vợ chứ không phải của chồng → Chọn B."
           }
         ]
       },
       {
         "id": "ls-p2-pr3",
         "num": 3,
-        "source": "VSTEP Owl - Đề Listening 02 - Part 2 (Conversation 3)",
-        "title": "Phỏng vấn nữ đạo diễn trẻ Elena về phim Stolen Dream",
-        "level": "B2",
+        "source": "Hapioclass VSTEP B1 - Đề vlu1010pmc - Part 2 (Conversation 2)",
+        "title": "Lịch bơi buổi sáng và lớp cải thiện kỹ thuật bơi",
+        "level": "B1–B2",
         "audioUrl": "./audio/listening/p2-pr3.m4a",
-        "durationLabel": "2:23",
+        "durationLabel": "3:21",
         "transcript": [
           {
             "id": "ls-p2-pr3-s0",
-            "speaker": "Interviewer",
-            "en": "Elena, before we talk about how a sixteen-year-old can write, direct and star in her own film, tell me a bit about the character of Susie, the girl you played in your film, Stolen Dream.",
-            "vi": "Elena, trước khi nói về việc một cô gái 16 tuổi tự viết kịch bản, đạo diễn và đóng chính phim của mình, hãy kể đôi chút về nhân vật Susie mà bạn thủ vai trong phim Stolen Dream."
+            "speaker": "Man",
+            "en": "I want to train before work on Fridays. The website says the centre opens at six. Could I do fast intervals from six forty-five until seven thirty?",
+            "vi": "Tôi muốn tập bơi trước giờ làm vào các sáng thứ Sáu. Website ghi trung tâm mở cửa lúc 6 giờ. Tôi có thể tập bơi nhanh ngắt quãng từ 6 giờ 45 đến 7 giờ 30 không?"
           },
           {
             "id": "ls-p2-pr3-s1",
-            "speaker": "Elena",
-            "en": "She’s artistic and doesn’t really care what people think or say about her, or get upset about how people behave. I’m a lot like that too. I don’t worry too much about other people's opinions of me.",
-            "vi": "Cô ấy có thiên hướng nghệ thuật và không thực sự bận tâm người khác nghĩ hay nói gì về mình, cũng không buồn bực trước cách cư xử của mọi người. Tôi cũng rất giống thế. Tôi không quá lo lắng về đánh giá của người khác về mình."
+            "speaker": "Staff",
+            "en": "The building opens at six, but swimmers enter the water at six fifteen. At seven, the school squad takes four lanes, leaving one slow lane and one mixed-speed lane for the public until eight. Repeated fast intervals in the mixed lane would be unsafe when it becomes crowded, so either swim from six fifteen to six forty-five or wait until eight.",
+            "vi": "Tòa nhà mở lúc 6 giờ nhưng khách xuống nước lúc 6 giờ 15. Đến 7 giờ, đội tuyển trường lấy bốn làn, chỉ còn một làn chậm và một làn tốc độ hỗn hợp cho khách lẻ tới 8 giờ. Tập bơi nhanh liên tục ở làn hỗn hợp lúc đông người sẽ không an toàn, nên anh hãy bơi từ 6 giờ 15 đến 6 giờ 45 hoặc đợi đến 8 giờ."
           },
           {
             "id": "ls-p2-pr3-s2",
-            "speaker": "Interviewer",
-            "en": "So is being free of worry a message you wanted to communicate to your audience?",
-            "vi": "Vậy sống không âu lo có phải là thông điệp bạn muốn gửi gắm tới khán giả không?"
+            "speaker": "Man",
+            "en": "I also saw a Friday adult stroke clinic. I can swim eight hundred metres breaststroke, although my front crawl becomes untidy after about one hundred. Would that clinic help?",
+            "vi": "Tôi cũng thấy có lớp chuyên sâu kỹ thuật bơi cho người lớn vào thứ Sáu. Tôi bơi ếch được 800 mét, dù bơi sải hơi rối sau khoảng 100 mét. Lớp đó có giúp ích không?"
           },
           {
             "id": "ls-p2-pr3-s3",
-            "speaker": "Elena",
-            "en": "In a way. You need to be free. You shouldn’t be tied to your background, where you were born or anything you haven't chosen for yourself. People have dreams and I guess I’m saying that they should have belief in themselves, that they can make those dreams come real.",
-            "vi": "Cũng có phần như vậy. Bạn cần tự do, không nên bị trói buộc bởi xuất thân, nơi sinh hay bất cứ thứ gì bạn không tự chọn. Ai cũng có ước mơ và tôi muốn nhắn nhủ rằng mọi người hãy tin vào bản thân, tin rằng mình có thể biến ước mơ thành hiện thực."
+            "speaker": "Staff",
+            "en": "The Friday clinic assumes participants can already sustain four hundred metres of front crawl with regular breathing; it doesn't rebuild the basic stroke. The Tuesday improvers class works on breathing, body position and gradually extending front crawl. Tell the teacher about your recovering shoulder before entering the water.",
+            "vi": "Lớp chuyên sâu thứ Sáu giả định học viên đã có thể bơi sải liên tục 400 mét với nhịp thở đều; lớp không dạy lại động tác cơ bản. Lớp cải thiện kỹ thuật thứ Ba tập trung vào nhịp thở, tư thế thân người và tăng dần quãng bơi sải. Anh nhớ báo giáo viên về chấn thương vai đang hồi phục trước khi xuống nước nhé."
           },
           {
             "id": "ls-p2-pr3-s4",
-            "speaker": "Interviewer",
-            "en": "It must have been an exciting atmosphere to work in. Was making the film like your own dream coming true?",
-            "vi": "Không khí làm việc hẳn rất hào hứng. Quá trình làm phim có giống như giấc mơ của chính bạn thành hiện thực không?"
+            "speaker": "Man",
+            "en": "The class costs nine pounds. Does that let me arrive an hour early and swim lanes before it begins? And what if my shoulder becomes sore that morning?",
+            "vi": "Học phí lớp là 9 bảng. Số tiền đó có cho phép tôi đến sớm một tiếng để bơi làn trước giờ học không? Và nếu sáng hôm đó vai tôi bị đau thì sao?"
           },
           {
             "id": "ls-p2-pr3-s5",
-            "speaker": "Elena",
-            "en": "Definitely, although it wasn’t easy. I had very little time or money. People told me to relax but I knew I couldn’t – if I didn’t work, no one else would! But after a week or so, because everyone on the film was facing the same challenge, we came together. When we all left at the end it was sad because it was like a family breaking up.",
-            "vi": "Chắc chắn rồi, dù chẳng hề dễ dàng. Tôi có rất ít thời gian và tiền bạc. Mọi người bảo tôi nghỉ ngơi nhưng tôi biết mình không thể – nếu tôi không làm thì chẳng ai làm cả! Nhưng sau khoảng một tuần, vì tất cả mọi người trong đoàn đều đối mặt cùng một thử thách nên chúng tôi đã gắn kết với nhau. Lúc chia tay cuối dự án thật buồn như một gia đình phải xa nhau vậy."
+            "speaker": "Staff",
+            "en": "The class fee includes admission for the scheduled taught session only. If you want an independent lane swim beforehand, you need a general admission ticket or an active swim membership as well. If you cancel through your account at least six hours before the start, the class value returns as booking credit.",
+            "vi": "Học phí lớp chỉ bao gồm quyền vào bể cho đúng tiết học đã đăng ký. Nếu muốn bơi làn tự do trước đó, anh cần mua thêm vé vào cửa thông thường hoặc có thẻ hội viên bơi. Nếu hủy qua tài khoản trước ít nhất 6 tiếng, tiền lớp sẽ được hoàn thành tín dụng đặt lịch."
           },
           {
             "id": "ls-p2-pr3-s6",
-            "speaker": "Interviewer",
-            "en": "Tell me about a typical day's filming.",
-            "vi": "Hãy kể về một ngày quay phim điển hình của bạn."
+            "speaker": "Man",
+            "en": "There is also a banner saying 'main pool closed next Friday for the regional gala.' Does that mean every lesson is cancelled?",
+            "vi": "Ngoài ra còn có thông báo 'bể chính đóng cửa thứ Sáu tới để tổ chức giải bơi khu vực'. Điều đó có nghĩa là mọi lớp học đều bị hủy sao?"
           },
           {
             "id": "ls-p2-pr3-s7",
-            "speaker": "Elena",
-            "en": "I don’t think there was a typical day really. Each day I got up at 5 to start at 6. I’d film two or three scenes in the morning and the same again after lunch. That way I had a goal and I knew how much I was achieving each day. Sometimes we'd work on until late, till 3 a.m. one time! I really enjoyed my Sundays off!",
-            "vi": "Thực ra chẳng có ngày nào gọi là điển hình cả. Mỗi ngày tôi dậy lúc 5 giờ để bắt đầu lúc 6 giờ. Tôi quay hai hoặc ba cảnh buổi sáng và chừng đó nữa sau bữa trưa. Nhờ vậy tôi có mục tiêu rõ ràng và biết mỗi ngày mình hoàn thành được bao nhiêu. Đôi khi phải làm muộn tới tận 3 giờ sáng! Tôi thực sự tận hưởng những ngày Chủ nhật được nghỉ!"
+            "speaker": "Staff",
+            "en": "No. Read the class-specific message beneath your booking. The Friday clinic has been moved to the teaching pool and starts fifteen minutes later. Public lane swimming ends when the main pool closes, whereas if the clinic itself were cancelled, your account would show 'cancelled' and issue credit.",
+            "vi": "Không ạ. Anh hãy đọc thông báo riêng dưới mục đặt lớp. Lớp chuyên sâu thứ Sáu đã được chuyển sang bể tập và bắt đầu muộn hơn 15 phút. Bơi làn công cộng tạm ngưng khi bể chính đóng, còn nếu bản thân lớp học bị hủy thì tài khoản sẽ hiển thị 'cancelled' và hoàn tín dụng."
           }
         ],
         "questions": [
           {
             "id": "ls-p2-pr3-q1",
             "num": 1,
-            "question": "What similarity does Elena identify between herself and Susie?",
+            "question": "Why is the earlier, shorter swimming period recommended for the man's interval set?",
             "options": [
               {
                 "letter": "A",
-                "text": "They are both relatively unconcerned about other people's opinions."
+                "text": "It occurs before the lane allocation becomes crowded and unsuitable for repeated fast swimming"
               },
               {
                 "letter": "B",
-                "text": "They are both strongly influenced by how other people behave."
+                "text": "It is the only time when the leisure-centre building has electrical power"
               },
               {
                 "letter": "C",
-                "text": "They are both interested in understanding what others expect of them."
+                "text": "It allows him to join the school squad without satisfying its membership rules"
               },
               {
                 "letter": "D",
-                "text": "They are both reluctant to express personal views about other people."
+                "text": "It guarantees that every public lane remains empty until the centre closes"
               }
             ],
             "answer": "A",
             "evidenceSentenceIds": [
               "ls-p2-pr3-s1"
             ],
-            "explain": "Elena nói rõ: 'I'm a lot like that too. I don't worry too much about other people's opinions of me' (= relatively unconcerned about other people's opinions) → Chọn A."
+            "explain": "Từ 7 giờ đội tuyển trường chiếm 4 làn khiến làn hỗn hợp đông và không an toàn cho bài tập bơi nhanh liên tục ('unsafe when it becomes crowded') → Chọn A."
           },
           {
             "id": "ls-p2-pr3-q2",
             "num": 2,
-            "question": "What broader idea does Elena hope audiences will take from her film?",
+            "question": "Why is the Tuesday improvers class more appropriate than the Friday clinic at present?",
             "options": [
               {
                 "letter": "A",
-                "text": "People should accept their circumstances rather than challenge them."
+                "text": "The Friday coach refuses to teach anyone who can swim breaststroke"
               },
               {
                 "letter": "B",
-                "text": "People should rely on others when pursuing ambitious personal goals."
+                "text": "His distance in one stroke does not demonstrate the sustained crawl technique assumed by the clinic"
               },
               {
                 "letter": "C",
-                "text": "People should overcome outside limitations and believe in their own abilities."
+                "text": "The Tuesday label permanently prevents him from being assessed for a later move"
               },
               {
                 "letter": "D",
-                "text": "People should avoid taking risks until they have enough resources."
-              }
-            ],
-            "answer": "C",
-            "evidenceSentenceIds": [
-              "ls-p2-pr3-s3"
-            ],
-            "explain": "'shouldn't be tied to your background' (= overcome outside limitations) + 'have belief in themselves, that they can make those dreams come real' (= believe in their own abilities) → Chọn C."
-          },
-          {
-            "id": "ls-p2-pr3-q3",
-            "num": 3,
-            "question": "What does Elena suggest about the people involved in making the film?",
-            "options": [
-              {
-                "letter": "A",
-                "text": "They became closer after experiencing similar difficulties together."
-              },
-              {
-                "letter": "B",
-                "text": "They became more independent after experiencing similar difficulties together."
-              },
-              {
-                "letter": "C",
-                "text": "They became less confident after experiencing similar difficulties together."
-              },
-              {
-                "letter": "D",
-                "text": "They became more competitive after experiencing similar difficulties together."
-              }
-            ],
-            "answer": "A",
-            "evidenceSentenceIds": [
-              "ls-p2-pr3-s5"
-            ],
-            "explain": "'because everyone on the film was facing the same challenge we came together... like a family' (= became closer after experiencing similar difficulties) → Chọn A."
-          },
-          {
-            "id": "ls-p2-pr3-q4",
-            "num": 4,
-            "question": "Why did Elena set herself a specific daily target for filming?",
-            "options": [
-              {
-                "letter": "A",
-                "text": "It helped her reduce the amount of time spent filming each day."
-              },
-              {
-                "letter": "B",
-                "text": "It helped her measure her progress against a clear objective."
-              },
-              {
-                "letter": "C",
-                "text": "It helped her ensure that every scene received the same attention."
-              },
-              {
-                "letter": "D",
-                "text": "It helped her prevent the production from continuing into the night."
+                "text": "His recovering shoulder makes all observed swimming unsafe under every circumstance"
               }
             ],
             "answer": "B",
             "evidenceSentenceIds": [
+              "ls-p2-pr3-s2",
+              "ls-p2-pr3-s3"
+            ],
+            "explain": "Anh bơi ếch được 800m nhưng bơi sải chỉ được ~100m, trong khi lớp thứ Sáu đòi hỏi bơi sải liên tục 400m ('sustain four hundred metres of front crawl') → Chọn B."
+          },
+          {
+            "id": "ls-p2-pr3-q3",
+            "num": 3,
+            "question": "What does the nine-pound class payment allow the man to do?",
+            "options": [
+              {
+                "letter": "A",
+                "text": "Use any public lane throughout the day as long as he attends the lesson"
+              },
+              {
+                "letter": "B",
+                "text": "Convert every late absence into credit without supporting evidence"
+              },
+              {
+                "letter": "C",
+                "text": "Attend the scheduled taught session, while separate lane swimming needs separate access"
+              },
+              {
+                "letter": "D",
+                "text": "Enter the school squad's reserved lanes before the lesson begins"
+              }
+            ],
+            "answer": "C",
+            "evidenceSentenceIds": [
+              "ls-p2-pr3-s5"
+            ],
+            "explain": "Phí lớp 9 bảng chỉ dành cho đúng buổi học đã đặt ('scheduled taught session only'), muốn bơi làn riêng trước đó phải mua vé riêng hoặc có thẻ hội viên → Chọn C."
+          },
+          {
+            "id": "ls-p2-pr3-q4",
+            "num": 4,
+            "question": "How should a swimmer with a Friday clinic booking respond to the main-pool closure notice?",
+            "options": [
+              {
+                "letter": "A",
+                "text": "Use the teaching pool for an independent lane session at the original time"
+              },
+              {
+                "letter": "B",
+                "text": "Assume the general banner has cancelled every activity and wait for an automatic refund"
+              },
+              {
+                "letter": "C",
+                "text": "Enter the main pool through the east changing room despite the gala"
+              },
+              {
+                "letter": "D",
+                "text": "Follow the class-specific relocation and revised time unless the booking itself becomes cancelled"
+              }
+            ],
+            "answer": "D",
+            "evidenceSentenceIds": [
               "ls-p2-pr3-s7"
             ],
-            "explain": "Elena giải thích trực tiếp: 'That way I had a goal and I knew how much I was achieving each day' (= measure her progress against a clear objective) → Chọn B."
+            "explain": "Học viên lớp thứ Sáu cần theo dõi thông báo đổi sang bể tập và lùi giờ 15 phút, chỉ coi là hủy nếu tài khoản báo 'cancelled' → Chọn D."
           }
         ]
       },
       {
         "id": "ls-p2-pr4",
         "num": 4,
-        "source": "VSTEP Owl - Đề Listening 03 - Part 2 (Conversation 1)",
-        "title": "Kate bị ho và lời khuyên nghỉ học của George",
+        "source": "Hapioclass VSTEP B1 - Đề vlu1010pmc - Part 2 (Conversation 3)",
+        "title": "Đặt vé xem phim và thiết bị hỗ trợ phụ đề",
         "level": "B1–B2",
         "audioUrl": "./audio/listening/p2-pr4.m4a",
-        "durationLabel": "2:05",
+        "durationLabel": "3:16",
         "transcript": [
           {
             "id": "ls-p2-pr4-s0",
-            "speaker": "Kate",
-            "en": "I don’t remember much of that lecture. The doctor gave me this medicine for my cough, but I don’t like it; it seems to make me awfully sleepy and I can’t follow my lectures.",
-            "vi": "Mình chẳng nhớ nhiều bài giảng vừa rồi. Bác sĩ kê thuốc ho này nhưng mình không thích nó; nó làm mình buồn ngủ kinh khủng và chẳng theo kịp bài giảng."
+            "speaker": "Woman",
+            "en": "I'd like two seats for the comedy. My friend relies on captions, so I first looked at the open-caption performance at seven.",
+            "vi": "Tôi muốn đặt hai ghế xem phim hài. Bạn tôi cần phụ đề, nên ban đầu tôi xem suất có phụ đề công khai lúc 7 giờ."
           },
           {
             "id": "ls-p2-pr4-s1",
-            "speaker": "George",
-            "en": "Well, if you don’t take it, none of us will be able to follow our lectures; all we’ll hear is you coughing!",
-            "vi": "Chà, nếu cậu không uống nó thì cả lớp chẳng ai theo kịp bài giảng được đâu; bọn mình sẽ chỉ nghe toàn tiếng cậu ho thôi!"
+            "speaker": "Staff",
+            "en": "That screening has only two isolated front-row seats left; they aren't beside each other. The nine o'clock performance has pairs of seats in the middle, and we also lend personal caption receivers that show the dialogue in text. Your friend can reserve one and collect it at the accessibility desk, so you can sit together at nine.",
+            "vi": "Suất đó chỉ còn hai ghế lẻ ở hàng đầu, không ngồi cạnh nhau được. Suất 9 giờ có các cặp ghế ở khu giữa, và chúng tôi có cho mượn thiết bị hiển thị phụ đề cá nhân. Bạn chị chỉ cần đặt trước và nhận tại quầy hỗ trợ là hai người vẫn ngồi cạnh nhau ở suất 9 giờ được."
           },
           {
             "id": "ls-p2-pr4-s2",
-            "speaker": "Kate",
-            "en": "Oh dear, do you think I’ll annoy everybody?",
-            "vi": "Trời ơi, cậu nghĩ mình sẽ làm phiền mọi người sao?"
+            "speaker": "Woman",
+            "en": "I have a member voucher saying 'two for one'. We would like the reclining seats, which cost three pounds more per person. Does the voucher make one entire recliner ticket free?",
+            "vi": "Tôi có phiếu ưu đãi thành viên 'mua 2 tính tiền 1'. Chúng tôi muốn chọn ghế ngả có phụ phí thêm 3 bảng mỗi người. Vậy phiếu đó có miễn phí trọn một vé ghế ngả không?"
           },
           {
             "id": "ls-p2-pr4-s3",
-            "speaker": "George",
-            "en": "Yes. You could study at home for a couple of days; you know, have some time off until it gets better.",
-            "vi": "Đúng thế. Cậu có thể tự học ở nhà vài ngày; nghỉ ngơi cho đến khi đỡ hơn đã."
+            "speaker": "Staff",
+            "en": "It removes the lower standard admission price when two eligible tickets are bought together. Seat upgrades are charged for every person using them, so you pay one standard admission plus two recliner supplements.",
+            "vi": "Phiếu sẽ trừ một giá vé tiêu chuẩn khi mua hai vé hợp lệ. Phụ phí nâng cấp ghế vẫn tính cho từng người sử dụng, nên chị trả một vé tiêu chuẩn cộng hai khoản phụ phí ghế ngả."
           },
           {
             "id": "ls-p2-pr4-s4",
-            "speaker": "Kate",
-            "en": "Oh, I couldn’t do that! I’d miss too much and I get really uncomfortable when I have a lot of catching up to do. Last year I missed a whole week when I fell off my bike and had that enormous bandage on my hand. It took me ages to do all the work when I came back.",
-            "vi": "Ôi, mình không làm vậy được đâu! Mình sẽ lỡ nhiều bài lắm mà mình rất khó chịu khi phải chạy bù đống bài vở. Năm ngoái mình nghỉ cả tuần vì ngã xe đạp phải băng bó tay một cục to đùng. Lúc quay lại mất bao lâu mới làm hết bài."
+            "speaker": "Woman",
+            "en": "Our train can be unreliable. If we realise we will miss the nine o'clock start, can we move the booking? Would the caption receiver and the popcorn move with the tickets?",
+            "vi": "Tàu của chúng tôi hay bị trễ. Nếu thấy sắp lỡ suất 9 giờ, chúng tôi có đổi vé được không? Thiết bị phụ đề và bỏng ngô đặt trước có tự động chuyển theo vé không?"
           },
           {
             "id": "ls-p2-pr4-s5",
-            "speaker": "George",
-            "en": "Oh, you worry too much. Just get Mr. Gray to tell you which parts of the course-book we’ll be covering and read it yourself at home.",
-            "vi": "Ôi, cậu lo quá rồi. Cứ nhờ thầy Gray chỉ xem lớp học tới phần nào trong giáo trình rồi tự đọc ở nhà."
+            "speaker": "Staff",
+            "en": "You may exchange the film tickets through your account until thirty minutes before the scheduled start. However, the receiver and food orders do not move automatically—contact the accessibility desk to reassign the receiver, and amend food orders separately in the concessions section.",
+            "vi": "Chị có thể đổi vé xem phim trên tài khoản chậm nhất 30 phút trước giờ chiếu. Tuy nhiên thiết bị phụ đề và đồ ăn không tự chuyển theo—chị cần liên hệ quầy hỗ trợ để sắp xếp lại thiết bị và tự chỉnh đơn đồ ăn ở mục quầy bắp nước."
           },
           {
             "id": "ls-p2-pr4-s6",
-            "speaker": "Kate",
-            "en": "Oh, that’s a bit unfair! I think Mr. Gray’s really nice. He’s always willing to stay behind after class if you don’t understand something.",
-            "vi": "Ồ, nói thế hơi bất công đấy! Mình thấy thầy Gray rất tốt, luôn sẵn lòng ở lại sau giờ nếu sinh viên chưa hiểu bài."
+            "speaker": "Woman",
+            "en": "My friend may arrive separately. Could I send her a screenshot of my booking page?",
+            "vi": "Bạn tôi có thể đến rạp riêng. Tôi gửi cô ấy ảnh chụp màn hình trang đặt vé được không?"
           },
           {
             "id": "ls-p2-pr4-s7",
-            "speaker": "George",
-            "en": "Anyway, I think you should look after your health first and ours! If we sit in that small, hot room with you for the next three days, we’ll all have your cough by the end of it.",
-            "vi": "Dù sao mình nghĩ cậu nên giữ sức khỏe cho mình và cho bọn mình nữa! Ngồi chung căn phòng nhỏ nóng bức ấy ba ngày tới thì cả bọn lây ho hết mất."
-          },
-          {
-            "id": "ls-p2-pr4-s8",
-            "speaker": "Kate",
-            "en": "Mm, perhaps you’re right. I have got a bit of a temperature now, too; so maybe I’ll go and see Mr. Gray after lunch and tell him I won’t be at this afternoon’s lecture.",
-            "vi": "Ừm, có lẽ cậu nói đúng. Giờ mình cũng hơi sốt rồi; nên chắc sau bữa trưa mình sẽ gặp thầy Gray báo rằng mình nghỉ buổi giảng chiều nay."
-          },
-          {
-            "id": "ls-p2-pr4-s9",
-            "speaker": "George",
-            "en": "Or the next two... come on, you’ve got to get better.",
-            "vi": "Hoặc hai buổi tới luôn đi... nào, cậu phải khỏi hẳn chứ."
-          },
-          {
-            "id": "ls-p2-pr4-s10",
-            "speaker": "Kate",
-            "en": "I suppose you’re right. OK then, I don’t want to miss going out at the weekend... and I do feel ill...",
-            "vi": "Chắc cậu nói đúng. Thôi được, mình cũng không muốn lỡ buổi đi chơi cuối tuần... mà mình thấy mệt thật..."
+            "speaker": "Staff",
+            "en": "The page contains two seat codes, and each code permits one entry scan. If both of you present the same seat code by mistake, the second person will be refused. Use the transfer button to send her one specific ticket to her cinema account so each of you clearly has a distinct code.",
+            "vi": "Trang đó có hai mã ghế và mỗi mã chỉ quét vào cửa được một lần. Nếu cả hai vô tình mở cùng một mã thì người quét sau sẽ bị từ chối. Chị hãy dùng nút chuyển vé để gửi riêng một vé sang tài khoản rạp của bạn chị để mỗi người giữ một mã riêng biệt."
           }
         ],
         "questions": [
           {
             "id": "ls-p2-pr4-q1",
             "num": 1,
-            "question": "Why can't Kate simply stop taking her cough medicine, according to George?",
+            "question": "Why can the nine o'clock performance still meet the friend's access needs?",
             "options": [
               {
                 "letter": "A",
-                "text": "Because her constant coughing would stop the whole class from concentrating."
+                "text": "The personal receiver supplies the written dialogue while allowing the pair to use adjacent seats"
               },
               {
                 "letter": "B",
-                "text": "Because the medicine is needed before she can enter the lecture hall."
+                "text": "Every middle-row seat automatically converts the main screen into an open-caption display"
               },
               {
                 "letter": "C",
-                "text": "Because Mr. Gray insists that ill students always take their medicine."
+                "text": "The cinema removes all spoken dialogue from performances scheduled after seven"
               },
               {
                 "letter": "D",
-                "text": "Because missing the medicine would make her notes incomplete."
+                "text": "Identification allows her to enter the sold-out seven o'clock row with another person"
               }
             ],
             "answer": "A",
             "evidenceSentenceIds": [
               "ls-p2-pr4-s1"
             ],
-            "explain": "George đáp ngay: 'if you don't take it, none of us will be able to follow our lectures; all we'll hear is you coughing!' → Chọn A."
+            "explain": "Suất 9 giờ có cặp ghế ngồi cạnh nhau và thiết bị phụ đề cá nhân ('personal caption receivers') vẫn hiển thị lời thoại dạng chữ cho người bạn → Chọn A."
           },
           {
             "id": "ls-p2-pr4-q2",
             "num": 2,
-            "question": "Why does Kate refuse to simply study from home instead of attending lectures?",
+            "question": "Why does the member voucher not make one complete recliner ticket free?",
             "options": [
               {
                 "letter": "A",
-                "text": "Because staying at home alone would make her feel more unwell."
+                "text": "The voucher applies only when both customers choose isolated front-row seats"
               },
               {
                 "letter": "B",
-                "text": "Because she thinks Mr. Gray's lectures cannot be replaced by reading alone."
+                "text": "It reduces the qualifying base admission, whereas each chosen seat still carries its own upgrade"
               },
               {
                 "letter": "C",
-                "text": "Because she dislikes falling behind and having work to catch up on."
+                "text": "The caption receiver replaces the voucher and doubles both standard admissions"
               },
               {
                 "letter": "D",
-                "text": "Because she promised her classmates she would never miss a class."
-              }
-            ],
-            "answer": "C",
-            "evidenceSentenceIds": [
-              "ls-p2-pr4-s4"
-            ],
-            "explain": "Kate phản đối: 'I'd miss too much and I get really uncomfortable when I have a lot of catching up to do' (= dislikes falling behind and having work to catch up on) → Chọn C."
-          },
-          {
-            "id": "ls-p2-pr4-q3",
-            "num": 3,
-            "question": "What happened to Kate last year that caused her to fall behind in her studies?",
-            "options": [
-              {
-                "letter": "A",
-                "text": "She broke her leg while taking part in a sports competition."
-              },
-              {
-                "letter": "B",
-                "text": "She injured her hand in a cycling accident and missed a week of lectures."
-              },
-              {
-                "letter": "C",
-                "text": "She travelled abroad for almost a month and missed her exams."
-              },
-              {
-                "letter": "D",
-                "text": "She suffered from a bad cold that lasted for several weeks."
+                "text": "The student rate must first be added to every food and seat supplement"
               }
             ],
             "answer": "B",
             "evidenceSentenceIds": [
-              "ls-p2-pr4-s4"
+              "ls-p2-pr4-s3"
             ],
-            "explain": "Kate kể lại: 'Last year I missed a whole week when I fell off my bike and had that enormous bandage on my hand' → Chọn B."
+            "explain": "Voucher chỉ trừ một giá vé cơ bản ('standard admission price'), còn phụ phí ghế ngả vẫn tính riêng cho cả hai người → Chọn B."
+          },
+          {
+            "id": "ls-p2-pr4-q3",
+            "num": 3,
+            "question": "What should the woman do if a train delay is likely to make them miss the booked performance?",
+            "options": [
+              {
+                "letter": "A",
+                "text": "Wait until after the film starts because every unused service moves automatically"
+              },
+              {
+                "letter": "B",
+                "text": "Change only the popcorn collection time and assume the seats will follow it"
+              },
+              {
+                "letter": "C",
+                "text": "Exchange the film before its cutoff and separately confirm the equipment and food arrangements"
+              },
+              {
+                "letter": "D",
+                "text": "Present the original seat codes at any later performance without recalculating availability"
+              }
+            ],
+            "answer": "C",
+            "evidenceSentenceIds": [
+              "ls-p2-pr4-s5"
+            ],
+            "explain": "Chị cần đổi vé phim trước hạn chót 30 phút và xác nhận/điều chỉnh riêng cả thiết bị phụ đề lẫn đơn đồ ăn vì chúng không tự chuyển theo vé → Chọn C."
           },
           {
             "id": "ls-p2-pr4-q4",
             "num": 4,
-            "question": "What does Kate finally decide to do about her lectures?",
+            "question": "What problem does transferring one ticket to the friend's account avoid?",
             "options": [
               {
                 "letter": "A",
-                "text": "She decides to attend every lecture despite still feeling unwell."
+                "text": "It prevents two independent arrivals from accidentally attempting to use the same one-entry seat code"
               },
               {
                 "letter": "B",
-                "text": "She asks George to take notes for her while she rests."
+                "text": "It makes the member voucher apply twice to the remaining standard admission"
               },
               {
                 "letter": "C",
-                "text": "She plans to see a doctor before deciding what to do next."
+                "text": "It changes the later performance into an open-caption screening for the whole audience"
               },
               {
                 "letter": "D",
-                "text": "She plans to tell Mr. Gray she will miss the next two lectures."
+                "text": "It removes the need for the friend to identify herself when collecting reserved equipment"
               }
             ],
-            "answer": "D",
+            "answer": "A",
             "evidenceSentenceIds": [
-              "ls-p2-pr4-s8",
-              "ls-p2-pr4-s9",
-              "ls-p2-pr4-s10"
+              "ls-p2-pr4-s7"
             ],
-            "explain": "Ban đầu Kate định báo thầy Gray nghỉ buổi chiều nay, George khuyên 'Or the next two', và Kate chốt đồng ý 'I suppose you're right. OK then...' → Chọn D."
+            "explain": "Chuyển riêng một vé sang tài khoản của người bạn giúp tránh trường hợp hai người đến riêng rẽ lại quét nhầm cùng một mã ghế chỉ dùng một lần → Chọn A."
           }
         ]
       }
@@ -3641,244 +3877,218 @@ window.VSTEP_LISTENING_PARTS = [
     "num": "03",
     "shortName": "Part 3 · Bài nói & Bài giảng",
     "name": "Part 3 — Bài nói chuyện & Bài giảng (Talks / Lectures)",
-    "examMeta": "3 bài nói × 5 câu = 15 câu · Mức B2–C1",
-    "targetLevel": "B2–C1",
-    "meaning": "Part 3 là phần thử thách nhất (chiếm 15/35 câu — hơn 42% tổng điểm Listening), gồm 3 bài thuyết trình hoặc bài giảng dài 2–3,5 phút do một diễn giả trình bày về các chủ đề học thuật, văn hóa, xã hội, khoa học... Mỗi bài có 5 câu hỏi kiểm tra ý chính, chi tiết hỗ trợ, ví dụ minh họa, quan điểm tác giả và suy luận ở mức B2–C1.",
+    "examMeta": "3 bài nói × 5 câu = 15 câu · Mức B1+ – B2",
+    "targetLevel": "B1+ – B2",
+    "meaning": "Part 3 chiếm 15/35 câu (hơn 42% tổng điểm Listening), gồm 3 bài nói chuyện hoặc bài thuyết trình dài khoảng 2–2,8 phút do một diễn giả trình bày về các chủ đề đời sống, giáo dục, văn hóa, sức khỏe hay công sở. Mỗi bài có 5 câu hỏi theo bố cục mở bài → thân bài → kết luận, rèn kỹ năng nghe mạch dài và nắm ý chính – chi tiết – suy luận ở mức B1+ lên B2.",
     "recognition": [
-      "Đoạn nghe là [[độc thoại dài 2 – 3,5 phút]] của một diễn giả hoặc giảng viên, tốc độ tự nhiên và nhiều từ vựng học thuật.",
-      "5 câu hỏi đi theo [[bố cục mở bài → thân bài (ví dụ/nguyên nhân) → kết luận]] của bài nói.",
-      "Thường xuất hiện câu hỏi [[suy luận (What can be inferred / What does ... imply)]], câu hỏi [[mục đích ví dụ (Why does the speaker mention...)]], và câu hỏi [[dự đoán ý tiếp theo]]."
+      "Đoạn nghe là [[độc thoại dài 2 – 2,8 phút]] của một diễn giả, hướng dẫn viên hoặc giảng viên với bố cục từng ý rất mạch lạc.",
+      "5 câu hỏi đi theo [[đúng trình tự bố cục bài nói]]: Câu 1 thường hỏi mục đích/chủ đề chính, Câu 2–4 hỏi chi tiết/nguyên nhân/ngoại lệ, Câu 5 thường hỏi ý kết hoặc suy luận.",
+      "Diễn giả luôn dùng [[từ nối chuyển đoạn rõ ràng]] để dẫn sang phần trả lời cho câu hỏi kế tiếp: [[However..., Tomorrow..., Finally..., Another reason..., So what can you do...?]]."
     ],
     "sampleStems": [
-      "What can be inferred about the speaker’s ...?",
-      "Why is the ... example important to the argument?",
-      "What main argument does the speaker present regarding ...?",
-      "Which theme is the speaker most likely to address next?"
+      "What is the main purpose / focus of the talk?",
+      "Why does the speaker mention ...?",
+      "According to the speaker, which statement is TRUE / NOT a reason ...?",
+      "What can we infer / What does the speaker imply about ...?"
     ],
     "steps": [
       {
-        "title": "Bước 1: Đọc tiêu đề & 5 câu hỏi để dựng 'bản đồ bài giảng'",
-        "desc": "5 câu hỏi chính là dàn ý 5 đoạn của bài nói! Hãy gạch tên riêng, số liệu, ví dụ (ví dụ: 'sea turtle', 'paint-stripper', 'Clavie') để làm mốc định vị khi nghe."
+        "title": "Bước 1: Đọc trước cả 5 câu hỏi để dựng 'bản đồ bài nói'",
+        "desc": "5 câu hỏi chính là dàn ý 5 chặng của bài thuyết trình! Gạch nhanh các mốc khóa như '1972', 'Dress-down Fridays', 'tea room', 'audiobook', 'more juice' để dễ định vị khi nghe."
       },
       {
-        "title": "Bước 2: Bắt từ nối chuyển đoạn (Signposting)",
-        "desc": "Diễn giả luôn báo hiệu sang ý mới bằng các cụm: 'However...', 'Furthermore...', 'Another kind of...', 'Now...', 'Regarding...', 'First of all...'."
+        "title": "Bước 2: Bắt từ chuyển đoạn (Signposting) để không mất dấu",
+        "desc": "Chú ý các cụm mở ý mới như 'Tomorrow...', 'In the library...', 'The garden is...', 'Finally...', 'Another reason...' — ngay sau mỗi cụm này thường là đáp án cho câu kế tiếp."
       },
       {
-        "title": "Bước 3: Nghe hiểu chức năng của ví dụ, không dịch từng chữ",
-        "desc": "Khi bài đưa ví dụ cụ thể (rùa biển Costa Rica, người ông bán nhà, chất tẩy sơn), hãy tự hỏi: 'Ví dụ này đang chứng minh cho luận điểm nào ngay trước/sau nó?'."
+        "title": "Bước 3: Hiểu vai trò của ví dụ & con số thay vì cố dịch từng chữ",
+        "desc": "Ví dụ: nhắc 'thousands of visitors' để giải thích tác động tích lũy gây hư hại đồ cổ; nhắc 'Title IX (1972)' để giải thích nguồn gốc lớp học chung nam nữ."
       },
       {
-        "title": "Bước 4: Chọn phương án khái quát chuẩn & tránh bẫy cực đoan",
-        "desc": "Đáp án đúng ở Part 3 thường dùng từ sắc thái học thuật ('may', 'suggests', 'essential', 'vary by situation') thay vì cực đoan ('always', 'banned completely', 'only')."
+        "title": "Bước 4: Cẩn thận với câu hỏi phủ định (NOT) và đáp án cực đoan",
+        "desc": "Với câu 'Which is NOT...', hãy gạch bỏ 3 ý CÓ nhắc trong bài và chọn ý KHÔNG được đề cập. Tránh các đáp án cực đoan sai sắc thái như 'all', 'only', 'never'."
       }
     ],
     "traps": [
-      "Bẫy mất dấu ở câu 2–3 do bài dài không có lượt đối đáp: Hãy luôn để mắt song song ở câu hiện tại và câu ngay sau nó để kịp bắt nhịp nếu lỡ 1 ý.",
-      "Bẫy chọn chi tiết đúng sự thật nhưng sai trọng tâm câu hỏi (ví dụ: câu hỏi hỏi 'điểm khác biệt' hoặc 'ý nghĩa của ví dụ', không hỏi lại thông tin nền).",
-      "Bẫy suy diễn quá đà so với lời diễn giả: Đáp án đúng luôn bám sát kết luận của diễn giả (ví dụ 'risks vary by species' chứ không phải 'tourism should be banned')."
+      "Bẫy mất tập trung ở giữa bài dài: Nếu lỡ 1 câu, hãy bỏ qua ngay và nhìn vào từ khóa câu kế tiếp để bám kịp mạch diễn giả.",
+      "Bẫy chọn chi tiết có nhắc trong bài nhưng sai câu hỏi (ví dụ: 'cats and dogs sleep 15 hours' là của động vật, còn câu hỏi hỏi trẻ em cần bao nhiêu tiếng → 10 tiếng!).",
+      "Bẫy bỏ sót từ phủ định hoặc điều kiện: Danh sách thành phần trên bánh tự làm CÓ ích nhưng KHÔNG đảm bảo an toàn cho người dị ứng nặng; đăng ký workshop chỉ giữ chỗ nếu đến trước ít nhất 5 phút."
     ],
     "examples": [
       {
         "id": "ls-p3-ex1",
         "num": 1,
-        "source": "VSTEP Owl - Đề Listening 01 - Part 3 (Talk 1)",
-        "title": "Kinh nghiệm tự học ngoại ngữ khi sống ở nước ngoài",
-        "level": "B2",
+        "source": "Hapioclass VSTEP B1 - Đề vlu1010pmc - Part 3 (Talk 1)",
+        "title": "Phiên chợ cuối tuần Riverside gây quỹ cho bệnh viện",
+        "level": "B1+",
         "audioUrl": "./audio/listening/p3-ex1.m4a",
-        "durationLabel": "3:12",
+        "durationLabel": "1:56",
         "transcript": [
           {
             "id": "ls-p3-ex1-s0",
-            "speaker": "Speaker",
-            "en": "I wanna talk about learning languages. I’ve lived in many different countries, both in Western Europe, the Middle East, and now here in Hong Kong. And during all of that time, I’ve learned five or six different languages, to one degree or another.",
-            "vi": "Tôi muốn nói về việc học ngoại ngữ. Tôi đã sống ở nhiều quốc gia khác nhau, từ Tây Âu, Trung Đông và hiện nay là Hồng Kông. Trong suốt thời gian đó, tôi đã học được năm hoặc sáu ngôn ngữ ở các mức độ khác nhau."
+            "speaker": "Organizer",
+            "en": "Good morning, and welcome to the Riverside Weekend Market. I'm part of the team that organises it. Everything we raise this weekend goes to the children's ward at our local hospital. But I'd like to explain how that works, because good fundraising isn't just about how much money comes in.",
+            "vi": "Chào buổi sáng và chào mừng quý vị đến với Phiên chợ Cuối tuần Riverside. Tôi là thành viên ban tổ chức. Toàn bộ số tiền quyên góp được cuối tuần này sẽ dành cho khoa nhi bệnh viện địa phương. Nhưng tôi muốn giải thích cách hoạt động của quỹ, vì gây quỹ tốt không chỉ là thu được bao nhiêu tiền."
           },
           {
             "id": "ls-p3-ex1-s1",
-            "speaker": "Speaker",
-            "en": "Before I came to Hong Kong, I lived in Barcelona, Spain for ten years. I don’t attend classes. I prefer to learn by just talking to people, finding out what I need to say by looking at dictionaries and listening carefully.",
-            "vi": "Trước khi đến Hồng Kông, tôi sống ở Barcelona, Tây Ban Nha suốt 10 năm. Tôi không đến lớp học. Tôi thích học bằng cách trò chuyện với mọi người, tra từ điển xem cần nói gì và lắng nghe thật kỹ."
+            "speaker": "Organizer",
+            "en": "The hospital needs twelve new beds. A large charity has promised to pay for half of them, but only if our community raises the other half by the end of October. Our takings first cover costs like room hire and card charges, and what's left goes into a special fund for the beds. So every pound you spend here also helps unlock the charity's money.",
+            "vi": "Bệnh viện cần 12 chiếc giường mới. Một tổ chức từ thiện lớn đã hứa tài trợ một nửa số giường, nhưng chỉ khi cộng đồng chúng ta quyên đủ nửa còn lại trước cuối tháng 10. Doanh thu trước hết trang trải chi phí thuê phòng và phí thẻ, phần còn lại đưa vào quỹ mua giường. Vì vậy mỗi bảng anh/chị chi ở đây đều góp phần mở khóa khoản tài trợ từ tổ chức kia."
           },
           {
             "id": "ls-p3-ex1-s2",
-            "speaker": "Speaker",
-            "en": "Other things that helped me when I first moved to Spain were watching typical everyday programs like the weather and game shows. They always say the same things, so you can quickly hear the same words repeated again and again. And the pictures helped of course.",
-            "vi": "Những thứ khác giúp tôi lúc mới sang Tây Ban Nha là xem các chương trình quen thuộc hằng ngày như dự báo thời tiết và trò chơi truyền hình. Họ luôn lặp đi lặp lại cùng những câu quen thuộc, và tất nhiên hình ảnh minh họa cũng hỗ trợ rất nhiều."
+            "speaker": "Organizer",
+            "en": "Tomorrow we'll be collecting books and toys for next month's market, but we can't accept everything. Damp books cost money to throw away, and games with missing pieces waste our volunteers' time. Electrical toys with home-repaired wires aren't safe to sell at all. So if we turn something down, please don't take it as criticism. We simply accept things we can sell or reuse safely without extra cost.",
+            "vi": "Ngày mai chúng tôi sẽ nhận quyên góp sách và đồ chơi cho phiên chợ tháng sau, nhưng không thể nhận tất cả. Sách ẩm mốc tốn tiền tiêu hủy, bộ trò chơi thiếu mảnh làm mất thời gian tình nguyện viên, còn đồ chơi điện tự sửa dây thì hoàn toàn không an toàn để bán. Vì vậy nếu chúng tôi từ chối món nào, mong quý vị đừng coi là chê trách; chúng tôi chỉ nhận đồ có thể bán hoặc tái sử dụng an toàn mà không tốn thêm chi phí."
           },
           {
             "id": "ls-p3-ex1-s3",
-            "speaker": "Speaker",
-            "en": "As well as that, I used to pick up Spanish newspapers. First of all, I just accepted that there was no way I was going to understand anything but one or two words. So I’d take a dictionary with me sometimes, or I’d notice a word and ask other people what it meant.",
-            "vi": "Ngoài ra, tôi thường mua báo Tây Ban Nha. Ban đầu tôi chấp nhận rằng mình sẽ chẳng hiểu gì ngoài một hai từ. Nên thỉnh thoảng tôi mang theo từ điển hoặc để ý một từ rồi hỏi người khác nghĩa của nó."
+            "speaker": "Organizer",
+            "en": "The cakes on sale today were baked by local people in their own kitchens. Each tray comes with a list of ingredients, which helps if you're avoiding something in particular. However, those lists can't promise there are no traces of nuts, milk or wheat, because home kitchens often share equipment. If you have a serious allergy, the packaged snacks from the café are a safer choice.",
+            "vi": "Các loại bánh bán hôm nay do người dân địa phương tự nướng tại bếp nhà. Mỗi khay đều có danh sách thành phần giúp bạn tránh một số món nhất định. Tuy nhiên, danh sách đó không thể đảm bảo hoàn toàn không dính vết hạt, sữa hay lúa mì do bếp gia đình dùng chung dụng cụ. Nếu bạn bị dị ứng nặng, đồ ăn đóng gói ở quán cà phê là lựa chọn an toàn hơn."
           },
           {
             "id": "ls-p3-ex1-s4",
-            "speaker": "Speaker",
-            "en": "By far the best practice I ever had was talking to people in the street or in shops where I’d rehearse in my head beforehand. Usually, I’d make a right mess of it first of all, but after you get over the embarrassment, it’s quite funny really. And people are very sympathetic and supportive in most cases.",
-            "vi": "Cách luyện hiệu quả nhất của tôi là nói chuyện với người trên phố hoặc trong cửa hàng sau khi tập nhẩm trước trong đầu. Thường thì ban đầu tôi nói lộn xộn hết cả lên, nhưng khi vượt qua được sự ngại ngùng thì lại thấy khá vui. Và phần lớn mọi người đều rất thông cảm và ủng hộ."
-          },
-          {
-            "id": "ls-p3-ex1-s5",
-            "speaker": "Speaker",
-            "en": "There were always lots of words or expressions that I didn’t pick up. In particular with colloquial expressions, idioms, that kind of thing, that people use in everyday talk, but you don’t necessarily see written down. I didn’t find those very easy to learn at all.",
-            "vi": "Luôn có nhiều từ hoặc cách diễn đạt tôi chưa nắm được, đặc biệt là tiếng lóng thông tục, thành ngữ mà mọi người dùng trong lời nói hằng ngày nhưng không nhất thiết xuất hiện trong văn viết. Tôi thấy mấy cụm đó hoàn toàn không dễ học chút nào."
+            "speaker": "Organizer",
+            "en": "Lastly, our prize draw takes place at noon, but you don't need to stay for it. What really matters is that you write your name and a phone number or email address on your ticket, so we can reach you. Since the prize basket includes wine, the winner must be at least eighteen. Younger buyers are welcome, but they should put an adult's name on the ticket. Thank you for your support, and enjoy the market.",
+            "vi": "Cuối cùng, buổi bốc thăm trúng thưởng diễn ra lúc 12 giờ trưa nhưng bạn không nhất thiết phải ở lại. Điều quan trọng nhất là ghi rõ họ tên kèm số điện thoại hoặc email lên vé để chúng tôi có thể liên hệ. Vì giỏ quà có rượu vang nên người trúng phải từ 18 tuổi trở lên; khách nhỏ tuổi vẫn mua vé được nhưng cần ghi tên người lớn. Cảm ơn sự ủng hộ của quý vị!"
           }
         ],
         "questions": [
           {
             "id": "ls-p3-ex1-q1",
             "num": 1,
-            "question": "What can be inferred about the speaker’s language-learning background?",
+            "question": "What is the main purpose of the talk?",
             "options": [
               {
                 "letter": "A",
-                "text": "He mainly learned languages through formal classes and academic study."
+                "text": "To report how many beds the hospital has bought"
               },
               {
                 "letter": "B",
-                "text": "He learned languages while living in several different parts of the world."
+                "text": "To explain how the fundraising works and its rules"
               },
               {
                 "letter": "C",
-                "text": "He became interested in languages only after moving to Hong Kong."
+                "text": "To ask visitors to bring books and toys tomorrow"
               },
               {
                 "letter": "D",
-                "text": "He mainly studied languages by reading books about local cultures."
+                "text": "To thank a large charity for its generous support"
               }
             ],
             "answer": "B",
             "evidenceSentenceIds": [
               "ls-p3-ex1-s0"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Nghe câu mở bài): 'lived in many different countries, both in Western Europe, Middle East, and now here in Hong Kong ... learned five or six different languages'.",
-              "Bước 2 (Loại trừ): Loại A vì ông nói rõ 'I don't attend classes'; loại C vì đã học ở nhiều nước trước Hồng Kông → Chọn B."
             ]
           },
           {
             "id": "ls-p3-ex1-q2",
             "num": 2,
-            "question": "How did television programs help the speaker learn Spanish?",
+            "question": "Why does the speaker say that spending at the market helps more than it seems?",
             "options": [
               {
                 "letter": "A",
-                "text": "They presented familiar phrases together with helpful visual information."
+                "text": "All of the takings go straight to the hospital's account"
               },
               {
                 "letter": "B",
-                "text": "They introduced difficult conversations that required careful listening skills."
+                "text": "Reaching the local target releases money from another group"
               },
               {
                 "letter": "C",
-                "text": "They encouraged him to memorize expressions used by television presenters."
+                "text": "The charity has agreed to pay for all twelve beds anyway"
               },
               {
                 "letter": "D",
-                "text": "They provided realistic examples of professional communication in Spanish."
+                "text": "The hospital itself pays for room hire and card charges"
               }
             ],
-            "answer": "A",
+            "answer": "B",
             "evidenceSentenceIds": [
-              "ls-p3-ex1-s2"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Bắt 2 yếu tố của chương trình TV): 'same words repeated again and again' (= familiar phrases) + 'the pictures helped of course' (= helpful visual information).",
-              "Bước 2 (Chốt đáp án): Khớp trọn vẹn với A."
+              "ls-p3-ex1-s1"
             ]
           },
           {
             "id": "ls-p3-ex1-q3",
             "num": 3,
-            "question": "Which strategy best describes the speaker’s approach to reading local newspapers?",
+            "question": "Why are some donated items turned down?",
             "options": [
               {
                 "letter": "A",
-                "text": "He expected to understand most of the content from the very beginning."
+                "text": "They would bring costs or risks instead of money"
               },
               {
                 "letter": "B",
-                "text": "He memorized unfamiliar words before attempting to understand each article."
+                "text": "Volunteers have no time to repair electrical toys"
               },
               {
                 "letter": "C",
-                "text": "He accepted limited understanding while using dictionaries and asking others."
+                "text": "The market only takes books and toys that are new"
               },
               {
                 "letter": "D",
-                "text": "He concentrated mainly on international news instead of local developments."
+                "text": "The organisers want to criticise careless donors"
               }
             ],
-            "answer": "C",
+            "answer": "A",
             "evidenceSentenceIds": [
-              "ls-p3-ex1-s3"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Bắt từ khoá 'newspapers'): 'accepted that there was no way I was going to understand anything but one or two words' (= accepted limited understanding).",
-              "Bước 2 (Kết hợp vế sau): 'take a dictionary ... ask other people what it meant' → Chọn C."
+              "ls-p3-ex1-s2"
             ]
           },
           {
             "id": "ls-p3-ex1-q4",
             "num": 4,
-            "question": "What was the speaker’s experience regarding real-life interactions in public spaces?",
+            "question": "What does the speaker suggest about the ingredient lists on the cakes?",
             "options": [
               {
                 "letter": "A",
-                "text": "He felt embarrassed because local people frequently criticized his mistakes."
+                "text": "They are only provided with the café's snacks"
               },
               {
                 "letter": "B",
-                "text": "He avoided making mistakes because he carefully rehearsed everything beforehand."
+                "text": "They are helpful but not enough for serious allergies"
               },
               {
                 "letter": "C",
-                "text": "He overcame initial awkwardness and found people generally supportive afterward."
+                "text": "They prove that the cakes contain no nuts or milk"
               },
               {
                 "letter": "D",
-                "text": "He found shopkeepers unwilling to help when he practiced speaking Spanish."
+                "text": "They mean home-made cakes are as safe as café snacks"
               }
             ],
-            "answer": "C",
+            "answer": "B",
             "evidenceSentenceIds": [
-              "ls-p3-ex1-s4"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Tránh bẫy B): Ông ấy có 'rehearse beforehand' NHƯNG vẫn 'make a right mess of it' (vẫn mắc lỗi → loại B).",
-              "Bước 2 (Nghe vế sau 'but'): 'after you get over the embarrassment ... people are very sympathetic and supportive' → Chọn C."
+              "ls-p3-ex1-s3"
             ]
           },
           {
             "id": "ls-p3-ex1-q5",
             "num": 5,
-            "question": "Why did the speaker find colloquial expressions particularly difficult to learn?",
+            "question": "What is most important for people who enter the prize draw?",
             "options": [
               {
                 "letter": "A",
-                "text": "They were mainly used in formal situations rather than daily conversations."
+                "text": "Being in the hall when the winner is announced"
               },
               {
                 "letter": "B",
-                "text": "They were frequently replaced by simpler expressions when foreigners were present."
+                "text": "Being at least eighteen in order to buy a ticket"
               },
               {
                 "letter": "C",
-                "text": "They were difficult to understand because local people rarely explained their meanings."
+                "text": "Making sure they can be contacted if they win"
               },
               {
                 "letter": "D",
-                "text": "They were common in everyday speech but not always found in written language."
+                "text": "Choosing a prize basket that doesn't include wine"
               }
             ],
-            "answer": "D",
+            "answer": "C",
             "evidenceSentenceIds": [
-              "ls-p3-ex1-s5"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Bắt từ khoá 'colloquial expressions'): 'people use in everyday talk, but you don't necessarily see written down'.",
-              "Bước 2 (Paraphrase): 'everyday talk' = 'everyday speech'; 'don't necessarily see written down' = 'not always found in written language' → Chọn D."
+              "ls-p3-ex1-s4"
             ]
           }
         ]
@@ -3886,205 +4096,178 @@ window.VSTEP_LISTENING_PARTS = [
       {
         "id": "ls-p3-ex2",
         "num": 2,
-        "source": "VSTEP Owl - Đề Listening 01 - Part 3 (Talk 2)",
-        "title": "Bài phát biểu của GS. Howard Miller về người cao tuổi",
-        "level": "B2–C1",
+        "source": "Hapioclass VSTEP B1 - Đề vlu1010pmc - Part 3 (Talk 3)",
+        "title": "Giới thiệu cách trưng bày và bảo tồn nhà cổ Ashford House",
+        "level": "B1–B2",
         "audioUrl": "./audio/listening/p3-ex2.m4a",
-        "durationLabel": "2:54",
+        "durationLabel": "2:11",
         "transcript": [
           {
             "id": "ls-p3-ex2-s0",
-            "speaker": "Host",
-            "en": "Hello Ladies and Gentlemen. It gives me great pleasure to introduce our keynote speaker, Dr. Howard Miller, Professor of Sociology at Washington University, who has written numerous articles and books on the issues facing older Americans in our graying society for the past 15 years.",
-            "vi": "Xin chào quý vị. Tôi rất hân hạnh giới thiệu diễn giả chính, Tiến sĩ Howard Miller, Giáo sư Xã hội học tại Đại học Washington, người suốt 15 năm qua đã viết nhiều bài báo và sách về các vấn đề mà người Mỹ cao tuổi đối mặt trong xã hội đang già hóa."
+            "speaker": "Curator",
+            "en": "Welcome to Ashford House. I'm Clara Reed, and I'm in charge of how the house is presented to visitors. The house was built in 1860, but you'll notice that the rooms don't all show that year. The same family lived here for almost a century, so the entrance hall is from the 1870s, while the blue bedroom is from the 1920s. We want to show how family life kept changing, not just how the house looked when it was new.",
+            "vi": "Chào mừng quý vị đến với ngôi nhà cổ Ashford House. Tôi là Clara Reed, phụ trách công tác trưng bày ngôi nhà đón khách tham quan. Ngôi nhà được xây năm 1860 nhưng các phòng không cùng tái hiện một thời điểm duy nhất. Một gia đình đã sống ở đây gần một thế kỷ, nên tiền sảnh mang phong cách thập niên 1870 còn phòng ngủ xanh thuộc thập niên 1920. Chúng tôi muốn cho thấy đời sống gia đình đã thay đổi theo thời gian ra sao."
           },
           {
             "id": "ls-p3-ex2-s1",
-            "speaker": "Dr. Miller",
-            "en": "Several years ago when my grandparents were well into their eighties, they were faced with the reality of no longer being able to adequately care for themselves. My grandfather spoke proudly of the fact that he had built their home from the ground up. The prospect of having to sell their home and give up their independence, and move into a retirement home was an extremely traumatic experience for them. He was quite emphatic exclaiming that he felt he wasn't important anymore.",
-            "vi": "Vài năm trước khi ông bà tôi đã ngoài 80 tuổi, họ phải đối mặt với thực tế không thể tự chăm sóc bản thân đầy đủ nữa. Ông tôi tự hào kể rằng ông đã tự tay xây dựng ngôi nhà ấy từ đầu. Viễn cảnh phải bán nhà, từ bỏ sự độc lập và chuyển vào viện dưỡng lão là một cú sốc tinh thần dữ dội. Ông nhấn mạnh rằng ông cảm thấy mình không còn quan trọng nữa."
+            "speaker": "Curator",
+            "en": "Please don't touch the furniture or walls, even tables that look strong. One hand may not seem to do any harm, but thousands of visitors touching the same table slowly wear away the polish and loosen the joints. Having one simple rule also means you don't have to guess which pieces are copies and which are priceless. If you'd like to handle things, our handling room has copies that you're welcome to pick up.",
+            "vi": "Xin vui lòng không chạm vào đồ nội thất hay tường, kể cả những chiếc bàn trông rất chắc chắn. Một bàn tay có vẻ chẳng gây hại gì, nhưng hàng nghìn du khách cùng chạm vào một chiếc bàn sẽ dần làm mòn lớp bóng và lỏng các khớp nối. Đặt ra một quy định chung đơn giản cũng giúp quý vị không phải đoán món nào là bản sao, món nào vô giá. Nếu muốn cầm nắm trực tiếp, phòng trải nghiệm của chúng tôi có sẵn các bản sao."
           },
           {
             "id": "ls-p3-ex2-s2",
-            "speaker": "Dr. Miller",
-            "en": "For them and some older Americans, their so-called 'golden years' can mean the decline of not only one's health but the loss of identity and self-worth.",
-            "vi": "Với họ và nhiều người Mỹ lớn tuổi khác, cái gọi là 'những năm tháng vàng son' có thể đồng nghĩa với sự suy giảm không chỉ sức khỏe mà cả bản sắc và giá trị bản thân."
+            "speaker": "Curator",
+            "en": "In the library, the original books stay behind glass. Some contain old letters tucked between the pages, and where each letter sits is part of the house's history. Opening these books again and again could move them. So at the central desk, we have copies of selected pages that you can look at closely. Researchers who really need an original must still apply in advance.",
+            "vi": "Trong thư viện, những cuốn sách gốc được giữ sau tủ kính. Một số cuốn có kẹp những bức thư cổ giữa các trang và vị trí từng bức thư cũng là một phần lịch sử ngôi nhà. Mở sách nhiều lần có thể làm xê dịch chúng. Vì vậy tại bàn trung tâm, chúng tôi đặt bản sao của các trang chọn lọc để quý vị xem kỹ. Các nhà nghiên cứu thực sự cần bản gốc vẫn phải đăng ký trước."
           },
           {
             "id": "ls-p3-ex2-s3",
-            "speaker": "Dr. Miller",
-            "en": "Furthermore, we often live in societies that value that which is 'new' or in vogue, and our usage of lexicon in English often does not bode well for older Americans. Unfortunately, the word 'old' conjures up images of the need to replace or discard.",
-            "vi": "Hơn nữa, chúng ta sống trong xã hội đề cao cái 'mới' hay hợp thời, và cách dùng từ ngữ trong tiếng Anh thường bất lợi cho người lớn tuổi. Đáng tiếc là từ 'cũ/già' (old) gợi lên hình ảnh về thứ cần thay thế hoặc vứt bỏ."
+            "speaker": "Curator",
+            "en": "The garden is described as restored, not untouched. A storm in 1987 destroyed most of the old trees, and no complete plan of the original garden survives. Old paths found by archaeologists and family letters mentioning roses guided our work. But we've also added modern drainage, a gentler slope for wheelchairs and plants that resist disease better than the old ones.",
+            "vi": "Khu vườn được mô tả là đã phục dựng chứ không phải nguyên bản. Một cơn bão năm 1987 đã tàn phá hầu hết cây cổ thụ và không còn bản vẽ hoàn chỉnh nào của khu vườn xưa. Lối đi cũ do các nhà khảo cổ tìm thấy cùng thư gia đình nhắc tới hoa hồng đã định hướng việc phục dựng. Tuy nhiên chúng tôi cũng bổ sung hệ thống thoát nước hiện đại, độ dốc thoai thoải cho xe lăn và các giống cây kháng bệnh tốt hơn."
           },
           {
             "id": "ls-p3-ex2-s4",
-            "speaker": "Dr. Miller",
-            "en": "Now, many lectures at this conference have focused on pension reform, medical care, and public facilities. While these are vital issues, I'd like to focus my comments on an underlying issue that will affect the overall success of the other programs: realigning our perspectives on what it means to be a part of this group, and finding meaningful roles the elderly can play and should play in our societies.",
-            "vi": "Nhiều bài giảng ở hội nghị này đã tập trung vào cải cách lương hưu, y tế và cơ sở công cộng. Dù đó đều là những vấn đề thiết yếu, tôi muốn tập trung vào vấn đề cốt lõi quyết định sự thành công chung của các chương trình kia: điều chỉnh lại góc nhìn xã hội và tìm ra những vai trò ý nghĩa mà người cao tuổi có thể và nên đảm nhận trong xã hội."
-          },
-          {
-            "id": "ls-p3-ex2-s5",
-            "speaker": "Dr. Miller",
-            "en": "First of all, I'd like to talk about...",
-            "vi": "Trước hết, tôi muốn nói về..."
+            "speaker": "Curator",
+            "en": "Finally, our tea room. Once food and staff are paid for, the money it makes helps with small jobs, like repairing a window shutter. Most of our other money comes from grants, and those can usually only go to big building projects. That means your cup of tea really helps us fix small problems before they become expensive ones.",
+            "vi": "Cuối cùng là phòng trà của chúng tôi. Sau khi trả chi phí đồ ăn và nhân viên, lợi nhuận từ phòng trà giúp chi trả cho các việc sửa chữa nhỏ như sửa cánh cửa chớp. Phần lớn nguồn tiền khác đến từ các khoản tài trợ vốn thường chỉ được chi cho các dự án tu bổ lớn. Nhờ vậy, tách trà của quý vị thực sự giúp chúng tôi khắc phục các hư hỏng nhỏ trước khi chúng trở nên tốn kém."
           }
         ],
         "questions": [
           {
             "id": "ls-p3-ex2-q1",
             "num": 1,
-            "question": "What is the primary focus of Dr. Howard Miller’s professional work?",
+            "question": "What is the main purpose of the talk?",
             "options": [
               {
                 "letter": "A",
-                "text": "Providing medical care and treatment for elderly people."
+                "text": "To tell the life story of the family who lived there"
               },
               {
                 "letter": "B",
-                "text": "Studying social issues connected with aging and older Americans."
+                "text": "To explain how staff display and protect the house"
               },
               {
                 "letter": "C",
-                "text": "Designing affordable housing and facilities for retired people."
+                "text": "To explain the rules for researchers in the library"
               },
               {
                 "letter": "D",
-                "text": "Evaluating financial policies concerning pensions for senior citizens."
+                "text": "To encourage visitors to spend money in the tea room"
               }
             ],
             "answer": "B",
             "evidenceSentenceIds": [
-              "ls-p3-ex2-s0"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Nghe ngay phần giới thiệu của người dẫn): 'Professor of Sociology ... written numerous articles and books on the issues facing older Americans in our graying society'.",
-              "Bước 2 (Loại bẫy A/C/D): Y tế, nhà ở, lương hưu là chủ đề của các bài giảng KHÁC trong hội nghị, không phải chuyên môn chính của GS. Miller → Chọn B."
+              "ls-p3-ex2-s0",
+              "ls-p3-ex2-s1"
             ]
           },
           {
             "id": "ls-p3-ex2-q2",
             "num": 2,
-            "question": "What made the prospect of moving into a retirement home so traumatic for Dr. Miller’s grandfather?",
+            "question": "Why does the speaker mention thousands of visitors?",
             "options": [
               {
                 "letter": "A",
-                "text": "The financial strain of selling a property that he had built himself."
+                "text": "To explain why the tables were made so strong"
               },
               {
                 "letter": "B",
-                "text": "The fear of moving somewhere with limited access to medical facilities."
+                "text": "To show how popular the house has become"
               },
               {
                 "letter": "C",
-                "text": "The emotional loss of independence and the identity he had built around it."
+                "text": "To show how small contacts add up to real damage"
               },
               {
                 "letter": "D",
-                "text": "The physical difficulty of continuing to maintain his longtime family home."
+                "text": "To explain why the handling room is often busy"
               }
             ],
             "answer": "C",
             "evidenceSentenceIds": [
-              "ls-p3-ex2-s1",
-              "ls-p3-ex2-s2"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Bắt cụm 'extremely traumatic experience'): 'give up their independence ... felt he wasn't important anymore' + 'loss of identity and self-worth'.",
-              "Bước 2 (Chốt đáp án): C gom trọn cả 2 ý 'loss of independence' và 'identity' → Chọn C."
+              "ls-p3-ex2-s1"
             ]
           },
           {
             "id": "ls-p3-ex2-q3",
             "num": 3,
-            "question": "According to Dr. Miller, how can everyday language affect older people?",
+            "question": "What is the main benefit of the copies at the library desk?",
             "options": [
               {
                 "letter": "A",
-                "text": "It can associate being old with becoming outdated and needing replacement."
+                "text": "Visitors are allowed to take them home for a week"
               },
               {
                 "letter": "B",
-                "text": "It can encourage younger people to appreciate traditional objects and customs."
+                "text": "They show which old books are worth the most"
               },
               {
                 "letter": "C",
-                "text": "It can make older people feel valued because of their historical experience."
+                "text": "Visitors can study pages without disturbing the originals"
               },
               {
                 "letter": "D",
-                "text": "It can emphasize the importance of preserving traditional products and technology."
+                "text": "Researchers no longer need to apply in advance"
               }
             ],
-            "answer": "A",
+            "answer": "C",
             "evidenceSentenceIds": [
-              "ls-p3-ex2-s3"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Nghe từ nối 'Furthermore' + ví dụ chiếc TV cũ): 'the word \"old\" conjures up images of the need to replace or discard'.",
-              "Bước 2 (Khớp Paraphrase): 'replace or discard' ↔ 'becoming outdated and needing replacement' → Chọn A."
+              "ls-p3-ex2-s2"
             ]
           },
           {
             "id": "ls-p3-ex2-q4",
             "num": 4,
-            "question": "What main argument does Dr. Miller present regarding contemporary senior policy debates?",
+            "question": "Why is the garden described as restored rather than untouched?",
             "options": [
               {
                 "letter": "A",
-                "text": "Public spending should focus more heavily on infrastructure than social programs."
+                "text": "It follows old evidence but includes modern changes"
               },
               {
                 "letter": "B",
-                "text": "Policy reforms alone can address the major challenges faced by older people."
+                "text": "It was rebuilt exactly from the original plan"
               },
               {
                 "letter": "C",
-                "text": "Changing social perspectives and restoring meaningful roles are essential to success."
+                "text": "The storm in 1987 caused very little damage"
               },
               {
                 "letter": "D",
-                "text": "Medical services should be privatized to improve their efficiency for older people."
+                "text": "It was redesigned by the family in the nineteen twenties"
               }
             ],
-            "answer": "C",
+            "answer": "A",
             "evidenceSentenceIds": [
-              "ls-p3-ex2-s4"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Nghe cấu trúc nhượng bộ 'While these are vital issues, I'd like to focus...'): 'realigning our perspectives' (= changing social perspectives) + 'finding meaningful roles' (= restoring meaningful roles).",
-              "Bước 2 (Khớp ý 'affect the overall success'): Chọn C."
+              "ls-p3-ex2-s3"
             ]
           },
           {
             "id": "ls-p3-ex2-q5",
             "num": 5,
-            "question": "Which theme is Dr. Miller most likely to address immediately following this excerpt?",
+            "question": "What does the speaker imply about money from the tea room?",
             "options": [
               {
                 "letter": "A",
-                "text": "Practical ways for elderly people to contribute actively to their communities."
+                "text": "Each cup of tea pays for one named repair"
               },
               {
                 "letter": "B",
-                "text": "Statistical evidence concerning future financial problems in pension systems."
+                "text": "All of it goes to paying for food and staff"
               },
               {
                 "letter": "C",
-                "text": "Detailed guidelines for improving the design of public housing for seniors."
+                "text": "It can be used more freely for minor repairs"
               },
               {
                 "letter": "D",
-                "text": "Comparisons of healthcare spending among different developed countries."
+                "text": "It can only be spent on big building projects"
               }
             ],
-            "answer": "A",
+            "answer": "C",
             "evidenceSentenceIds": [
-              "ls-p3-ex2-s4",
-              "ls-p3-ex2-s5"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Suy luận từ câu chốt chuyển ý): Ngay trước 'First of all, I'd like to talk about...', ông giới thiệu trọng tâm bài nói là 'finding meaningful roles the elderly can play and should play in our societies'.",
-              "Bước 2 (Chốt chủ đề nối tiếp): Các cách thiết thực để người cao tuổi đóng góp tích cực cho cộng đồng → Chọn A."
+              "ls-p3-ex2-s4"
             ]
           }
         ]
@@ -4092,198 +4275,178 @@ window.VSTEP_LISTENING_PARTS = [
       {
         "id": "ls-p3-ex3",
         "num": 3,
-        "source": "VSTEP Owl - Đề Listening 01 - Part 3 (Talk 3)",
-        "title": "Những lễ hội và cuộc đua kỳ lạ tại Vương quốc Anh",
-        "level": "B2",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full01 - Part 3 (Talk 1)",
+        "title": "Các bước đầu khi trẻ nhỏ học giao tiếp và tập nói",
+        "level": "B1–B2",
         "audioUrl": "./audio/listening/p3-ex3.m4a",
-        "durationLabel": "3:21",
+        "durationLabel": "2:29",
         "transcript": [
           {
             "id": "ls-p3-ex3-s0",
-            "speaker": "Speaker",
-            "en": "I’m going to talk about British festivals. Actually, a lot of these are not exactly festivals, but strange races or competitions. Some of them are ancient and some are modern.",
-            "vi": "Tôi sẽ nói về các lễ hội ở Anh. Thực ra nhiều sự kiện trong số này không hẳn là lễ hội mà là những cuộc đua hay cuộc thi kỳ lạ. Một số có từ cổ xưa và một số mang tính hiện đại."
+            "speaker": "Lecturer",
+            "en": "Think of a baby watching someone wash a cup. The adult holds it up, says its name, and puts it on a table. Months later, the same child may point to the cup before being able to ask for it in words. The change is easy to miss because the child's request still makes no sound. Yet following an adult's attention, and then directing it, are already useful steps in learning to communicate.",
+            "vi": "Hãy hình dung một em bé nhìn ai đó rửa cốc. Người lớn giơ chiếc cốc lên, gọi tên nó rồi đặt lên bàn. Vài tháng sau, chính đứa trẻ ấy có thể chỉ tay vào chiếc cốc trước khi biết dùng lời để xin. Sự thay đổi này rất dễ bị bỏ qua vì yêu cầu của trẻ vẫn chưa phát ra âm thanh. Nhưng việc dõi theo sự chú ý của người lớn rồi chủ động điều hướng ánh nhìn ấy đã là những bước quan trọng trong quá trình học giao tiếp."
           },
           {
             "id": "ls-p3-ex3-s1",
-            "speaker": "Speaker",
-            "en": "So, let’s start in January in the north of Scotland with the Burning of the Clavie. This is a whisky barrel set alight and carried through the streets as a bonfire. It’s an ancient tradition on 11th of January, the first day of the year according to an older form of the calendar. People used to keep bits of burnt wood as protection against evil spirits.",
-            "vi": "Hãy bắt đầu vào tháng Giêng ở miền bắc Scotland với lễ hội Đốt thùng Clavie. Đây là một thùng rượu whisky được châm lửa rồi rước qua các con phố. Đây là truyền thống cổ xưa diễn ra vào ngày 11 tháng 1, ngày đầu năm theo một hệ lịch cũ. Người ta từng giữ lại những mảnh gỗ cháy để xua đuổi tà ma."
+            "speaker": "Lecturer",
+            "en": "Before they say their first words, many babies repeat sounds like 'baba'. Later, a child might make a particular sound every time she sees a cup, and someone at home might start to recognize what she means. For a while, she may use the same word for a bottle or a small bowl. To her, those objects belong together because someone gives them to her when she wants a drink.",
+            "vi": "Trước khi nói những từ đầu tiên, nhiều em bé lặp lại các âm như 'baba'. Sau đó, trẻ có thể phát ra một âm cụ thể mỗi khi thấy chiếc cốc và người nhà bắt đầu nhận ra ý trẻ muốn nói. Trong một thời gian, trẻ có thể dùng chung từ đó cho bình nước hay chiếc bát nhỏ, vì với trẻ, chúng đều là vật được đưa cho khi muốn uống."
           },
           {
             "id": "ls-p3-ex3-s2",
-            "speaker": "Speaker",
-            "en": "At the end of January, even further north in the Shetland Islands, there’s another fire festival, the Up Helly Aa. This seems like an ancient festival, but has actually only been going for about 130 years. People carry fire-lit torches and a Viking boat through the streets, then set fire to the boat.",
-            "vi": "Cuối tháng Giêng, xa hơn nữa về phía bắc tại quần đảo Shetland, có một lễ hội lửa khác là Up Helly Aa. Trông có vẻ cổ xưa nhưng thực ra lễ hội này mới tồn tại khoảng 130 năm. Người dân rước đuốc cháy và một con thuyền Viking qua phố rồi đốt thuyền."
+            "speaker": "Lecturer",
+            "en": "A single word can do more than name an object. If the child says 'cup' while pushing it away, she may be saying that she's finished. If she says it while reaching towards a shelf, she may be asking for a drink. An adult who looks at what the child is doing has a better chance of hearing the message underneath the word.",
+            "vi": "Một từ đơn lẻ có thể làm được nhiều hơn là chỉ gọi tên đồ vật. Nếu trẻ nói 'cốc' đồng thời đẩy nó ra xa, có thể trẻ muốn báo rằng mình đã uống xong. Nếu trẻ nói từ đó khi với tay về phía kệ, có thể trẻ đang xin nước. Người lớn quan sát hành động đi kèm sẽ dễ hiểu đúng thông điệp ẩn sau lời nói của trẻ hơn."
           },
           {
             "id": "ls-p3-ex3-s3",
-            "speaker": "Speaker",
-            "en": "Now to the north of England on Pancake Day, people skip over long ropes and have pancake races. Another kind of race takes place in spring – cheese rolling. In Gloucestershire, round cheeses in round boxes are sent rolling down a steep hill and people run after them and try to catch them. Nowadays this strange custom attracts visitors from all over the world, but the people from the local village are usually the ones who catch the cheese.",
-            "vi": "Chuyển sang miền bắc nước Anh vào Ngày Bánh Kếp, người dân nhảy dây dài và đua chạy hất bánh kếp. Một cuộc đua khác diễn ra vào mùa xuân là lăn phô mai ở Gloucestershire: những tảng phô mai tròn được thả lăn xuống một ngọn đồi rất dốc và mọi người chạy đuổi theo để bắt. Ngày nay phong tục kỳ lạ này hút khách khắp thế giới, nhưng người dân làng địa phương thường mới là người bắt được phô mai."
+            "speaker": "Lecturer",
+            "en": "When children begin to combine words, they don't always sound like little adults. A child might say 'more juice' before she can ask politely for a second glass. One helpful reply would be, 'Would you like more juice in your cup?' The adult keeps the child's idea and gives it a fuller form, without stopping the conversation to ask for a correction.",
+            "vi": "Khi bắt đầu ghép từ, trẻ không phải lúc nào cũng nói trôi chảy như người lớn thu nhỏ. Trẻ có thể nói 'thêm nước ép' trước khi biết hỏi lịch sự để xin ly thứ hai. Một cách đáp lại hữu ích là: 'Con có muốn thêm nước ép vào cốc không?'. Người lớn giữ nguyên ý của trẻ và diễn đạt lại thành câu đầy đủ hơn mà không ngắt lời bắt trẻ sửa lỗi."
           },
           {
             "id": "ls-p3-ex3-s4",
-            "speaker": "Speaker",
-            "en": "World Championship Snail Racing takes place in a village in Norfolk. The snails have to race from an inner circle to an outer circle and the winner gets a lot of lettuce. This custom began in the 1960s after a local man saw something similar in France.",
-            "vi": "Giải Vô địch Đua ốc sên Thế giới diễn ra tại một ngôi làng ở Norfolk. Những con ốc sên phải bò từ vòng tròn trong ra vòng tròn ngoài và con thắng cuộc được thưởng rất nhiều rau xà lách. Phong tục này bắt đầu vào thập niên 1960 sau khi một người đàn ông địa phương thấy cuộc thi tương tự ở Pháp."
+            "speaker": "Lecturer",
+            "en": "These steps often overlap. A child who can put two words together may still point when she has no word for something new. Another child may use a new word at breakfast and go back to pointing at lunch. If you spend an afternoon with a child, notice what she does when someone understands her and what she changes when they don't. That tells you more than counting the words you hear.",
+            "vi": "Các bước phát triển này thường đan xen nhau. Một em bé đã ghép được hai từ vẫn có thể chỉ tay khi chưa biết tên đồ vật mới; một bé khác sáng nói từ mới nhưng trưa lại quay sang chỉ tay. Nếu dành một buổi chiều bên trẻ, hãy để ý phản ứng của bé khi được hiểu và cách bé thay đổi khi chưa được hiểu—điều đó cho thấy nhiều hơn việc chỉ đếm số từ bé nói."
           }
         ],
         "questions": [
           {
             "id": "ls-p3-ex3-q1",
             "num": 1,
-            "question": "What distinguishes the Burning of the Clavie from Up Helly Aa?",
+            "question": "What is the main focus of the talk?",
             "options": [
               {
                 "letter": "A",
-                "text": "The Clavie takes place in summer, while Up Helly Aa occurs in winter."
+                "text": "How children learn to handle cups"
               },
               {
                 "letter": "B",
-                "text": "The Clavie follows an older calendar, while Up Helly Aa began much more recently."
+                "text": "Why adults should count children's words"
               },
               {
                 "letter": "C",
-                "text": "The Clavie takes place in northern England, while Up Helly Aa occurs in Scotland."
+                "text": "How early communication changes over time"
               },
               {
                 "letter": "D",
-                "text": "The Clavie features a competitive race, while Up Helly Aa involves traditional dancing."
+                "text": "When children should learn polite requests"
               }
             ],
-            "answer": "B",
+            "answer": "C",
             "evidenceSentenceIds": [
-              "ls-p3-ex3-s1",
-              "ls-p3-ex3-s2"
-            ],
-            "analysisSteps": [
-              "Bước 1 (So sánh 2 lễ hội lửa): Clavie là 'ancient tradition ... according to an older form of the calendar'; còn Up Helly Aa 'has actually only been going for about 130 years' (mới hơn nhiều).",
-              "Bước 2 (Loại C): Cả hai đều ở Scotland (north of Scotland & Shetland Islands) → Chọn B."
+              "ls-p3-ex3-s0",
+              "ls-p3-ex3-s4"
             ]
           },
           {
             "id": "ls-p3-ex3-q2",
             "num": 2,
-            "question": "Why did people keep pieces of burnt wood from the Burning of the Clavie?",
+            "question": "What might a child call by the same word?",
             "options": [
               {
                 "letter": "A",
-                "text": "They kept them as evidence of taking part in the traditional celebration."
+                "text": "A small container for drinks"
               },
               {
                 "letter": "B",
-                "text": "They kept them as fuel for lighting the following year’s bonfire."
+                "text": "A low shelf at home"
               },
               {
                 "letter": "C",
-                "text": "They kept them as souvenirs to sell to visitors from other countries."
+                "text": "A table for small objects"
               },
               {
                 "letter": "D",
-                "text": "They kept them as protection against evil spirits and bad fortune."
+                "text": "A second glass of juice"
               }
             ],
-            "answer": "D",
+            "answer": "A",
             "evidenceSentenceIds": [
               "ls-p3-ex3-s1"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Nghe cuối đoạn Clavie): 'keep bits of burnt wood as protection against evil spirits'.",
-              "Bước 2 (Chốt đáp án): Khớp trực tiếp với D."
             ]
           },
           {
             "id": "ls-p3-ex3-q3",
             "num": 3,
-            "question": "What physical challenge do participants face in the Gloucestershire Cheese Rolling event?",
+            "question": "What may pushing the cup away mean?",
             "options": [
               {
                 "letter": "A",
-                "text": "Running down a steep hill while trying to catch a rolling cheese."
+                "text": "The child wants another drink"
               },
               {
                 "letter": "B",
-                "text": "Carrying a heavy cheese box while running quickly down the steep hill."
+                "text": "The child has had enough"
               },
               {
                 "letter": "C",
-                "text": "Keeping their balance while following a cheese along a narrow hillside path."
+                "text": "The child wants the shelf"
               },
               {
                 "letter": "D",
-                "text": "Climbing the steep hill before the rolling cheese reaches the bottom."
+                "text": "The child cannot hold it"
               }
             ],
-            "answer": "A",
+            "answer": "B",
             "evidenceSentenceIds": [
-              "ls-p3-ex3-s3"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Bắt mốc địa danh 'Gloucestershire'): 'sent rolling down a hill and people run after them and try to catch them. The hill is very steep'.",
-              "Bước 2 (Chốt đáp án): Chạy xuống đồi dốc đuổi bắt phô mai lăn → Chọn A."
+              "ls-p3-ex3-s2"
             ]
           },
           {
             "id": "ls-p3-ex3-q4",
             "num": 4,
-            "question": "Who usually succeeds in catching the cheese?",
+            "question": "Why does the adult ask about more juice?",
             "options": [
               {
                 "letter": "A",
-                "text": "Experienced competitors from nearby towns and villages."
+                "text": "To test whether the child remembers the cup"
               },
               {
                 "letter": "B",
-                "text": "Visitors who travel from different countries to watch the event."
+                "text": "To stop the child from asking again"
               },
               {
                 "letter": "C",
-                "text": "People from the local village who take part in the competition."
+                "text": "To make the child correct every word"
               },
               {
                 "letter": "D",
-                "text": "Professional athletes who regularly train on steep hillsides."
+                "text": "To model a fuller way to ask"
               }
             ],
-            "answer": "C",
+            "answer": "D",
             "evidenceSentenceIds": [
               "ls-p3-ex3-s3"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Nghe tín hiệu 'but'): 'attracts visitors from all over the world, but the people from the local village are usually the ones who catch the cheese'.",
-              "Bước 2 (Loại bẫy B): Du khách đến xem nhiều nhưng người làng địa phương mới thường bắt được → Chọn C."
             ]
           },
           {
             "id": "ls-p3-ex3-q5",
             "num": 5,
-            "question": "How did World Championship Snail Racing begin in the UK?",
+            "question": "What can we infer about a child still pointing?",
             "options": [
               {
                 "letter": "A",
-                "text": "A local resident introduced the event after seeing a similar competition in France."
+                "text": "The child probably forgot an earlier word"
               },
               {
                 "letter": "B",
-                "text": "A local community developed the event from an ancient traditional celebration."
+                "text": "The child needs to start speaking again"
               },
               {
                 "letter": "C",
-                "text": "Environmental groups created the event to promote awareness of wildlife conservation."
+                "text": "The child can use several communication strategies"
               },
               {
                 "letter": "D",
-                "text": "Local organizers adapted the event from a traditional competition involving other animals."
+                "text": "The child always prefers gestures to words"
               }
             ],
-            "answer": "A",
+            "answer": "C",
             "evidenceSentenceIds": [
               "ls-p3-ex3-s4"
-            ],
-            "analysisSteps": [
-              "Bước 1 (Nghe câu chốt bài nói): 'began in the 1960s after a local man saw something similar in France'.",
-              "Bước 2 (Paraphrase): 'a local man' = 'a local resident' → Chọn A."
             ]
           }
         ]
@@ -4293,740 +4456,748 @@ window.VSTEP_LISTENING_PARTS = [
       {
         "id": "ls-p3-pr1",
         "num": 1,
-        "source": "VSTEP Owl - Đề Listening 02 - Part 3 (Talk 1)",
-        "title": "Mặt trái của du lịch sinh thái (Ecotourism)",
-        "level": "B2",
+        "source": "Hapioclass VSTEP B1 - Đề vlu1010pmc - Part 3 (Talk 2)",
+        "title": "Chương trình đọc sách mùa hè của Thư viện Thành phố",
+        "level": "B1–B2",
         "audioUrl": "./audio/listening/p3-pr1.m4a",
-        "durationLabel": "2:04",
+        "durationLabel": "2:44",
         "transcript": [
           {
             "id": "ls-p3-pr1-s0",
-            "speaker": "Speaker",
-            "en": "Ecotourism is a booming business that many tour operators cite as being helpful to nature. Every year, millions of people descend on protected and pristine natural areas to observe rare species.",
-            "vi": "Du lịch sinh thái là ngành kinh doanh đang bùng nổ mà nhiều hãng lữ hành cho là có lợi cho thiên nhiên. Mỗi năm hàng triệu người đổ về các khu bảo tồn hoang sơ để ngắm các loài quý hiếm."
+            "speaker": "Children's Librarian",
+            "en": "Hello, and welcome to the City Library's summer reading launch. I am Priya Nair, the children's librarian. 'Paths Through Stories' rewards thoughtful engagement, not whichever child can produce the largest total of titles or pages. A public ranking would compare unequal circumstances: fast readers and children with more free time could choose many short texts, while someone tackling a long novel or using audio might appear less successful.",
+            "vi": "Xin chào và chào mừng đến với buổi ra mắt chương trình đọc sách mùa hè của Thư viện Thành phố. Tôi là Priya Nair, thủ thư mảng thiếu nhi. 'Paths Through Stories' đề cao sự gắn kết sâu sắc với sách, chứ không phải ai đọc nhiều đầu sách hay nhiều trang nhất. Một bảng xếp hạng công khai sẽ tạo ra so sánh thiếu công bằng: trẻ đọc nhanh và rảnh rỗi hơn có thể chọn nhiều sách ngắn, trong khi trẻ đọc tiểu thuyết dài hoặc nghe sách nói lại trông kém thành tích hơn."
           },
           {
             "id": "ls-p3-pr1-s1",
-            "speaker": "Speaker",
-            "en": "However, a new report casts doubt on the value of this form of tourism. In fact, it suggests that ecotourism is more damaging than helpful to nature.",
-            "vi": "Tuy nhiên, một báo cáo mới đặt nghi vấn về giá trị của loại hình du lịch này. Thực tế, báo cáo cho thấy du lịch sinh thái gây hại cho thiên nhiên nhiều hơn là có lợi."
+            "speaker": "Children's Librarian",
+            "en": "Each participant sees private progress instead and earns pathways by showing varied reading habits. Completing any two earns the same book bag; extra badges appear on the certificate rather than producing a more expensive prize.",
+            "vi": "Thay vào đó, mỗi em theo dõi tiến độ riêng của mình và tích lũy các nhánh hành trình qua thói quen đọc đa dạng. Hoàn thành bất kỳ hai nhánh nào đều nhận cùng một chiếc túi đựng sách; các huy hiệu bổ sung sẽ hiển thị trên giấy chứng nhận chứ không đổi lấy phần thưởng đắt tiền hơn."
           },
           {
             "id": "ls-p3-pr1-s2",
-            "speaker": "Speaker",
-            "en": "Researchers believe tourists are disrupting animals in their natural habitat. They pointed to a recent event where sea turtles in Costa Rica had problems laying their eggs because of the hordes of tourists who had congregated to watch the turtles' nesting habits.",
-            "vi": "Các nhà nghiên cứu cho rằng du khách đang quấy nhiễu động vật trong môi trường tự nhiên. Họ dẫn chứng sự việc gần đây khi rùa biển ở Costa Rica gặp khó khăn khi đẻ trứng vì đám đông du khách tụ tập theo dõi tập tính làm tổ của chúng."
+            "speaker": "Children's Librarian",
+            "en": "Print, electronic and library audio editions all qualify. Audio is not reserved only for children with a medical reason. What matters is attention. Leaving a recording in the background is insufficient; the child must offer a personal response, such as a question, surprising idea or reaction to a character, just as with print. A parent cannot write that response on the child's behalf.",
+            "vi": "Sách in, sách điện tử và sách nói của thư viện đều được tính hợp lệ. Sách nói không chỉ dành cho trẻ có lý do y tế. Điều quan trọng là sự tập trung: chỉ bật phát làm nền là chưa đủ; trẻ phải đưa ra cảm nhận cá nhân như một câu hỏi, ý tưởng bất ngờ hay suy nghĩ về nhân vật, và phụ huynh không được viết hộ."
           },
           {
             "id": "ls-p3-pr1-s3",
-            "speaker": "Speaker",
-            "en": "A regular human presence might make animals tamer and less cautious about other animals around them, and this could put them at risk of being attacked by their natural threats. 'Then they will suffer higher mortality when they encounter real predators,' the report says.",
-            "vi": "Sự hiện diện thường xuyên của con người có thể khiến động vật dạn người và bớt cảnh giác hơn với các loài xung quanh, đẩy chúng vào nguy cơ bị kẻ thù tự nhiên tấn công. Báo cáo nêu: 'Khi đó chúng sẽ có tỷ lệ tử vong cao hơn khi chạm trán thú săn mồi thực sự'."
+            "speaker": "Children's Librarian",
+            "en": "Rereading may also count, but a changed cover or format alone does not earn another stamp. The new passport entry should explain what the reader understood differently—for example, a clue noticed on a second visit to a mystery. Dividing one long novel into sections does not transform it into several complete works.",
+            "vi": "Việc đọc lại sách cũ cũng có thể được tính, nhưng chỉ đổi bìa hay định dạng thì không được đóng thêm dấu. Lần ghi nhật ký mới cần giải thích điều trẻ hiểu sâu hoặc khác hơn—chẳng hạn một manh mối nhận ra khi đọc lại truyện trinh thám. Chia một cuốn tiểu thuyết dài thành nhiều phần cũng không được tính thành nhiều tác phẩm riêng."
           },
           {
             "id": "ls-p3-pr1-s4",
-            "speaker": "Speaker",
-            "en": "The report said it was essential 'to develop a more comprehensive understanding of how different species in different situations respond to human visitation and under what precise conditions human exposure might put them at risk.'",
-            "vi": "Báo cáo nhấn mạnh cần xây dựng hiểu biết toàn diện hơn về cách các loài khác nhau trong từng hoàn cảnh khác nhau phản ứng với sự hiện diện của con người và trong điều kiện cụ thể nào việc tiếp xúc với con người gây rủi ro cho chúng."
+            "speaker": "Children's Librarian",
+            "en": "Saturday workshops begin at ten. Online reservations help manage the room's twenty-four places, yet they are held only until five minutes before the session. After that release point, unused places go to families waiting at the door. Adults must remain contactable somewhere in the library building.",
+            "vi": "Các buổi workshop thứ Bảy bắt đầu lúc 10 giờ. Đăng ký trực tuyến giúp quản lý 24 chỗ trong phòng, nhưng chỗ chỉ được giữ đến trước giờ bắt đầu 5 phút. Sau mốc đó, chỗ trống sẽ nhường cho các gia đình chờ sẵn ngoài cửa. Người lớn phải ở trong tòa nhà thư viện để có thể liên hệ khi cần."
+          },
+          {
+            "id": "ls-p3-pr1-s5",
+            "speaker": "Children's Librarian",
+            "en": "Finally, the registration form contains two independent photography choices: one for a private digital passport, and the other for library publicity. Families may refuse both without losing badges, workshops, the book bag or any other programme benefit. At group events, those children receive a different-coloured name label so the photographer can compose publicity shots without them while the children remain fully involved.",
+            "vi": "Cuối cùng, phiếu đăng ký có hai lựa chọn chụp ảnh độc lập: một cho hộ chiếu điện tử riêng tư và một cho ảnh truyền thông thư viện. Gia đình có thể từ chối cả hai mà không mất huy hiệu, workshop, túi sách hay bất kỳ quyền lợi nào. Tại sự kiện nhóm, các bé sẽ đeo thẻ tên màu khác để nhiếp ảnh gia tránh đưa vào ảnh quảng bá trong khi bé vẫn tham gia trọn vẹn."
           }
         ],
         "questions": [
           {
             "id": "ls-p3-pr1-q1",
             "num": 1,
-            "question": "What broader claim does the report challenge about ecotourism?",
+            "question": "Why has the library avoided a public ranking based on books or pages completed?",
             "options": [
               {
                 "letter": "A",
-                "text": "It may harm nature more than expected."
+                "text": "The library cannot check whether children have really read their chosen books"
               },
               {
                 "letter": "B",
-                "text": "It may reduce access to protected areas."
+                "text": "Children would no longer be able to see their own progress"
               },
               {
                 "letter": "C",
-                "text": "It may lose its economic importance."
+                "text": "Totals would favour quick readers and those with more spare time"
               },
               {
                 "letter": "D",
-                "text": "It may depend on rare species."
+                "text": "Children reading long novels would win too many of the prizes"
               }
             ],
-            "answer": "A",
+            "answer": "C",
             "evidenceSentenceIds": [
-              "ls-p3-pr1-s1"
+              "ls-p3-pr1-s0"
             ],
-            "explain": "Ngay sau từ nối 'However', báo cáo bác bỏ niềm tin du lịch sinh thái có lợi và khẳng định 'ecotourism is more damaging than helpful to nature' → Chọn A."
+            "explain": "Thủ thư giải thích bảng xếp hạng công khai sẽ thiên vị trẻ đọc nhanh và có nhiều thời gian rảnh hơn ('fast readers and children with more free time') → Chọn C."
           },
           {
             "id": "ls-p3-pr1-q2",
             "num": 2,
-            "question": "Why is the sea turtle example important to the report's argument?",
+            "question": "Under what condition can an audiobook qualify as a completed programme entry?",
             "options": [
               {
                 "letter": "A",
-                "text": "It shows tourism can change habitats."
+                "text": "It must be played from beginning to end while the child is in the library"
               },
               {
                 "letter": "B",
-                "text": "It shows turtles avoid protected areas."
+                "text": "It must be chosen only when printed reading is medically impossible"
               },
               {
                 "letter": "C",
-                "text": "It shows tourists can disrupt breeding."
+                "text": "The child must engage sufficiently to contribute a personal response to the work"
               },
               {
                 "letter": "D",
-                "text": "It shows wildlife tourism is seasonal."
+                "text": "A parent must write the passport summary immediately after listening"
               }
             ],
             "answer": "C",
             "evidenceSentenceIds": [
               "ls-p3-pr1-s2"
             ],
-            "explain": "Ví dụ rùa biển ở Costa Rica 'had problems laying their eggs because of the hordes of tourists' minh họa du khách làm gián đoạn quá trình sinh sản ('disrupt breeding') → Chọn C."
+            "explain": "Điều kiện để sách nói được công nhận là trẻ phải chú ý và tự đưa ra cảm nhận cá nhân ('the child must offer a personal response'), phụ huynh không được viết thay → Chọn C."
           },
           {
             "id": "ls-p3-pr1-q3",
             "num": 3,
-            "question": "Why may repeated human contact increase risks to wild animals?",
+            "question": "What does a valid reservation for a Saturday workshop guarantee?",
             "options": [
               {
                 "letter": "A",
-                "text": "They become more aggressive toward predators."
+                "text": "A workshop place without an adult remaining in the building"
               },
               {
                 "letter": "B",
-                "text": "They become less alert to danger."
+                "text": "Entry at any time during the hour regardless of standby demand"
               },
               {
                 "letter": "C",
-                "text": "They change their feeding behavior."
+                "text": "A place in every later Saturday workshop without booking again"
               },
               {
                 "letter": "D",
-                "text": "They move into unfamiliar areas."
+                "text": "A place if the family arrives at least five minutes early"
+              }
+            ],
+            "answer": "D",
+            "evidenceSentenceIds": [
+              "ls-p3-pr1-s4"
+            ],
+            "explain": "Chỗ đặt trước chỉ được giữ đến trước giờ học 5 phút ('held only until five minutes before the session'), nên chỉ đảm bảo nếu gia đình đến sớm ít nhất 5 phút → Chọn D."
+          },
+          {
+            "id": "ls-p3-pr1-q4",
+            "num": 4,
+            "question": "How does the programme treat rereading?",
+            "options": [
+              {
+                "letter": "A",
+                "text": "It earns a second stamp whenever the edition or format changes"
+              },
+              {
+                "letter": "B",
+                "text": "It may count when the new entry demonstrates a changed or deepened understanding"
+              },
+              {
+                "letter": "C",
+                "text": "It counts only if the child divides a long work into separate sections"
+              },
+              {
+                "letter": "D",
+                "text": "It is rejected because every passport title must be unique"
               }
             ],
             "answer": "B",
             "evidenceSentenceIds": [
               "ls-p3-pr1-s3"
             ],
-            "explain": "'make animals tamer and less cautious ... let down their guard' (= become less alert to danger) → Chọn B."
-          },
-          {
-            "id": "ls-p3-pr1-q4",
-            "num": 4,
-            "question": "What does the researchers' recommendation imply?",
-            "options": [
-              {
-                "letter": "A",
-                "text": "Risks vary by species and situation."
-              },
-              {
-                "letter": "B",
-                "text": "Tourism should be banned in nature."
-              },
-              {
-                "letter": "C",
-                "text": "Visitor numbers should be compared."
-              },
-              {
-                "letter": "D",
-                "text": "Wildlife should be moved elsewhere."
-              }
-            ],
-            "answer": "A",
-            "evidenceSentenceIds": [
-              "ls-p3-pr1-s4"
-            ],
-            "explain": "Khuyến nghị nêu rõ cần hiểu 'how different species in different situations respond to human visitation' (= rủi ro khác nhau tùy loài và tùy hoàn cảnh). B là bẫy cực đoan ('banned') → Chọn A."
+            "explain": "Đọc lại chỉ được tính khi trẻ chỉ ra được điều mình hiểu mới hoặc sâu sắc hơn ('explain what the reader understood differently'), không phải chỉ đổi bìa hay định dạng → Chọn B."
           },
           {
             "id": "ls-p3-pr1-q5",
             "num": 5,
-            "question": "What may happen when animals become less cautious?",
+            "question": "What is the effect of refusing both photography permissions?",
             "options": [
               {
                 "letter": "A",
-                "text": "They may defend themselves more effectively."
+                "text": "The child still needs a photo in the private digital passport"
               },
               {
                 "letter": "B",
-                "text": "They may stay closer to tourists."
+                "text": "The child takes part fully but is kept out of publicity photos"
               },
               {
                 "letter": "C",
-                "text": "They may become resistant to threats."
+                "text": "The child can attend workshops and earn badges but not the book bag"
               },
               {
                 "letter": "D",
-                "text": "They may face predators more easily."
+                "text": "The child joins group events but must stand at the edge"
               }
             ],
-            "answer": "D",
+            "answer": "B",
             "evidenceSentenceIds": [
-              "ls-p3-pr1-s3"
+              "ls-p3-pr1-s5"
             ],
-            "explain": "Khi mất cảnh giác, động vật dễ gặp nguy hiểm trước kẻ săn mồi ('put them at risk of being attacked ... suffer higher mortality when they encounter real predators') → Chọn D."
+            "explain": "Từ chối cả hai quyền chụp ảnh không làm mất bất kỳ quyền lợi nào; trẻ vẫn tham gia trọn vẹn và chỉ được tránh đưa vào ảnh truyền thông ('remain fully involved' + 'publicity shots without them') → Chọn B."
           }
         ]
       },
       {
         "id": "ls-p3-pr2",
         "num": 2,
-        "source": "VSTEP Owl - Đề Listening 02 - Part 3 (Talk 2)",
-        "title": "Cảnh báo về kem làm trắng da chứa chất cấm tại Anh",
-        "level": "B2",
+        "source": "Đề thi minh họa VSTEP Listening - Đề 02 - Part 3 (Talk 1)",
+        "title": "Trang phục công sở và hình ảnh doanh nghiệp",
+        "level": "B1–B2",
         "audioUrl": "./audio/listening/p3-pr2.m4a",
-        "durationLabel": "2:04",
+        "durationLabel": "2:26",
         "transcript": [
           {
             "id": "ls-p3-pr2-s0",
-            "speaker": "Speaker",
-            "en": "An association of local governments in the UK, called the LGA, has warned consumers about the use of some skin-lightening creams. The LGA discovered that some of the whitening cosmetics they tested contained banned ingredients and were thus illegal. However, they were available for purchase in UK stores.",
-            "vi": "Hiệp hội Chính quyền Địa phương Anh (LGA) vừa cảnh báo người tiêu dùng về một số loại kem làm trắng da. LGA phát hiện nhiều mỹ phẩm làm trắng họ kiểm nghiệm có chứa chất cấm nên là bất hợp pháp, nhưng vẫn đang được bày bán tại các cửa hàng ở Anh."
+            "speaker": "Presenter",
+            "en": "Welcome everybody to this presentation about creating a corporate image for your company. I wonder if, when you came in today, you thought, 'Hey, this guy hasn't got a suit on. This could be an interesting day!'",
+            "vi": "Chào mừng mọi người đến với buổi thuyết trình về xây dựng hình ảnh doanh nghiệp cho công ty. Tôi tự hỏi lúc bước vào hôm nay các bạn có nghĩ: 'Ồ, anh chàng này không mặc vest. Hôm nay có vẻ thú vị đây!' không?"
           },
           {
             "id": "ls-p3-pr2-s1",
-            "speaker": "Speaker",
-            "en": "An LGA spokesperson said there has been an increase in users experiencing health problems after using the creams. These include seizures, rashes and scarring. The creams could also increase the risk of skin cancer, and liver and kidney damage.",
-            "vi": "Người phát ngôn LGA cho biết số người gặp vấn đề sức khỏe sau khi dùng kem đang tăng lên, bao gồm co giật, phát ban và để lại sẹo. Các loại kem này còn có thể làm tăng nguy cơ ung thư da cùng tổn thương gan và thận."
+            "speaker": "Presenter",
+            "en": "You see, I believe that the way you dress is very important. I decided to come here rather casually dressed not because I wanted to make a fashion statement, but because I wanted to let you know that this is not going to be a formal presentation. On the other hand, I want you to work hard and get something out of the day. I'm not wearing shorts and a T-shirt, for instance. Smart but casual.",
+            "vi": "Tôi tin rằng cách ăn mặc rất quan trọng. Tôi chọn mặc tương đối thoải mái hôm nay không phải để tạo tuyên ngôn thời trang, mà để cho các bạn biết đây không phải buổi thuyết trình quá trang trọng. Mặt khác, tôi vẫn muốn mọi người làm việc nghiêm túc—tôi không mặc quần đùi áo phông mà mặc theo kiểu lịch sự nhưng thoải mái."
           },
           {
             "id": "ls-p3-pr2-s2",
-            "speaker": "Speaker",
-            "en": "The global skin-lightening industry is booming. In 2017, it was valued at an estimated $4.8 billion and is forecast to nearly double to around $8.9 billion in the next decade.",
-            "vi": "Ngành công nghiệp làm trắng da toàn cầu đang bùng nổ. Năm 2017 thị trường ước tính đạt 4,8 tỷ USD và dự báo tăng gần gấp đôi lên khoảng 8,9 tỷ USD trong thập kỷ tới."
+            "speaker": "Presenter",
+            "en": "Exactly. But I also believe there are particular occasions when you need to wear a suit, such as meeting a client—especially if you expect the client to be wearing one.",
+            "vi": "Chính xác. Nhưng tôi cũng tin có những dịp cụ thể bạn cần mặc vest, chẳng hạn khi gặp khách hàng—nhất là khi bạn dự đoán khách hàng cũng sẽ mặc vest."
           },
           {
             "id": "ls-p3-pr2-s3",
-            "speaker": "Speaker",
-            "en": "The LGA warned that 'rogue retailers' were selling illegal skin-lightening lotions on which the label incorrectly listed the ingredients and omitted the illegal substances.",
-            "vi": "LGA cảnh báo các 'nhà bán lẻ gian lận' đang bán kem làm trắng trái phép với nhãn mác ghi sai thành phần và cố tình bỏ sót các chất cấm."
+            "speaker": "Presenter",
+            "en": "Which brings me to a recent trend which we've picked up from the Americans: Dress-down Friday! How many of you are dressing more informally on a Friday? Quite a lot of you. How many of you go as far as wearing jeans? Not so many. Probably many of that small group work in the IT sector? I thought so.",
+            "vi": "Điều đó dẫn tôi đến một xu hướng gần đây học theo người Mỹ: 'Thứ Sáu mặc thoải mái' (Dress-down Friday)! Có bao nhiêu bạn ăn mặc thoải mái hơn vào thứ Sáu? Khá nhiều đấy. Bao nhiêu người mặc hẳn quần jeans? Không nhiều lắm. Chắc phần lớn nhóm nhỏ đó làm trong ngành công nghệ thông tin phải không? Tôi đoán ngay mà."
           },
           {
             "id": "ls-p3-pr2-s4",
-            "speaker": "Speaker",
-            "en": "The LGA said some illegal ingredients acted like paint stripper and could burn off the top layer of skin, seriously damaging your health and scarring you for life.",
-            "vi": "LGA cho biết một số thành phần cấm có tác dụng giống như chất tẩy sơn, có thể làm bỏng rộp lớp da trên cùng, gây hại nghiêm trọng sức khỏe và để lại sẹo suốt đời."
+            "speaker": "Presenter",
+            "en": "So you see, it's not just the day of the week or what clients may expect of you, it's the business you're in. If, for example, you work in a bank, you're probably going to be in a dark suit every day of the week.",
+            "vi": "Các bạn thấy đấy, không chỉ phụ thuộc vào ngày trong tuần hay kỳ vọng của khách hàng, mà còn tùy ngành nghề bạn đang làm. Ví dụ nếu làm ngân hàng, có lẽ bạn sẽ mặc vest tối màu tất cả các ngày trong tuần."
+          },
+          {
+            "id": "ls-p3-pr2-s5",
+            "speaker": "Presenter",
+            "en": "And then there are those of us who are expected to wear a uniform. Uniforms project reliability, expertise and efficiency. Customers and the general public feel reassured about someone in a recognisable uniform. Dress-down Friday is a long way off for this group of employees.",
+            "vi": "Và còn có những ngành nghề yêu cầu mặc đồng phục. Đồng phục thể hiện sự tin cậy, chuyên môn và hiệu quả. Khách hàng và công chúng cảm thấy yên tâm khi gặp một người mặc đồng phục dễ nhận diện. 'Thứ Sáu mặc thoải mái' còn rất xa vời với nhóm nhân viên này."
           }
         ],
         "questions": [
           {
             "id": "ls-p3-pr2-q1",
             "num": 1,
-            "question": "What contradiction does the LGA highlight about some products?",
+            "question": "The presenter doesn't wear a suit because ...",
             "options": [
               {
                 "letter": "A",
-                "text": "Safe products may be sold outside stores."
+                "text": "he is not an important person."
               },
               {
                 "letter": "B",
-                "text": "Medical products may be sold as cosmetics."
+                "text": "he wants to talk about different fashion trends."
               },
               {
                 "letter": "C",
-                "text": "Legal sales may involve banned ingredients."
+                "text": "the presentation is not formal."
               },
               {
                 "letter": "D",
-                "text": "Imported products may lack consumer demand."
+                "text": "he works for a fashion company."
               }
             ],
             "answer": "C",
             "evidenceSentenceIds": [
-              "ls-p3-pr2-s0"
+              "ls-p3-pr2-s1"
             ],
-            "explain": "Sự nghịch lý nằm sau từ nối 'However': sản phẩm chứa chất cấm ('banned ingredients ... illegal') nhưng vẫn được bán công khai trong các cửa hàng tại Anh ('available for purchase in UK stores') → Chọn C."
+            "explain": "Diễn giả giải thích trực tiếp: 'because I wanted to let you know that this is not going to be a formal presentation' → Chọn C."
           },
           {
             "id": "ls-p3-pr2-q2",
             "num": 2,
-            "question": "How do rogue retailers mislead consumers?",
+            "question": "According to the speaker, which statement is TRUE?",
             "options": [
               {
                 "letter": "A",
-                "text": "They replace medical warnings."
+                "text": "It's important to look casually dressed in public."
               },
               {
                 "letter": "B",
-                "text": "They hide prohibited ingredients."
+                "text": "A suit is necessary when meeting clients."
               },
               {
                 "letter": "C",
-                "text": "They use unfamiliar product names."
+                "text": "Wearing shorts is OK sometimes."
               },
               {
                 "letter": "D",
-                "text": "They change their retail locations."
+                "text": "Nobody can describe the way he's dressed."
               }
             ],
             "answer": "B",
             "evidenceSentenceIds": [
-              "ls-p3-pr2-s3"
+              "ls-p3-pr2-s2"
             ],
-            "explain": "'the label incorrectly listed the ingredients and omitted the illegal substances' (= giấu / bỏ sót các chất bị cấm trên nhãn) → Chọn B."
+            "explain": "Ông nhấn mạnh: 'there are particular occasions when you need to wear a suit, such as meeting a client' → Chọn B."
           },
           {
             "id": "ls-p3-pr2-q3",
             "num": 3,
-            "question": "What does the range of health effects suggest?",
+            "question": "What does the phrase 'Dress-down Fridays' mean?",
             "options": [
               {
                 "letter": "A",
-                "text": "The damage can affect skin and organs."
+                "text": "Employees must wear fashionable clothes on Fridays."
               },
               {
                 "letter": "B",
-                "text": "The effects are mostly temporary."
+                "text": "Employees can wear anything they want on Fridays."
               },
               {
                 "letter": "C",
-                "text": "The risks mainly concern appearance."
+                "text": "Employees are allowed to dress informally on Fridays."
               },
               {
                 "letter": "D",
-                "text": "The damage mainly affects the nervous system."
+                "text": "Employees are required to wear special clothes on Fridays."
               }
             ],
-            "answer": "A",
+            "answer": "C",
             "evidenceSentenceIds": [
-              "ls-p3-pr2-s1"
+              "ls-p3-pr2-s3"
             ],
-            "explain": "Tác hại gồm cả ngoài da ('rashes, scarring, skin cancer') lẫn cơ quan nội tạng ('liver and kidney damage') → Chọn A."
+            "explain": "Diễn giả giải thích ngay sau cụm từ này: 'How many of you are dressing more informally on a Friday?' → Chọn C."
           },
           {
             "id": "ls-p3-pr2-q4",
             "num": 4,
-            "question": "What does the projected market growth suggest?",
+            "question": "According to the speaker, who may be the most informal dressers?",
             "options": [
               {
                 "letter": "A",
-                "text": "Health risks may affect more consumers."
+                "text": "People working in IT"
               },
               {
                 "letter": "B",
-                "text": "Consumers may become less interested."
+                "text": "People working in banks"
               },
               {
                 "letter": "C",
-                "text": "Traditional products may disappear."
+                "text": "People working in customer services"
               },
               {
                 "letter": "D",
-                "text": "The market may remain relatively small."
+                "text": "People working with clients"
               }
             ],
             "answer": "A",
             "evidenceSentenceIds": [
-              "ls-p3-pr2-s2"
+              "ls-p3-pr2-s3"
             ],
-            "explain": "Thị trường dự báo tăng gần gấp đôi từ 4,8 tỷ lên 8,9 tỷ USD → đồng nghĩa ngày càng nhiều người tiêu dùng đối mặt với rủi ro sức khỏe này → Chọn A."
+            "explain": "Khi hỏi ai mặc thoải mái đến mức mặc cả quần jeans, diễn giả chỉ thẳng: 'Probably many of that small group work in the IT sector?' → Chọn A."
           },
           {
             "id": "ls-p3-pr2-q5",
             "num": 5,
-            "question": "What does the paint-stripper comparison emphasize?",
+            "question": "What does a customer feel about a man in uniform?",
             "options": [
               {
                 "letter": "A",
-                "text": "The ingredients can block skin moisture."
+                "text": "reliable"
               },
               {
                 "letter": "B",
-                "text": "The ingredients can change skin color."
+                "text": "recognized"
               },
               {
                 "letter": "C",
-                "text": "The ingredients can increase skin growth."
+                "text": "expert"
               },
               {
                 "letter": "D",
-                "text": "The ingredients can damage the skin."
+                "text": "reassured"
               }
             ],
             "answer": "D",
             "evidenceSentenceIds": [
-              "ls-p3-pr2-s4"
+              "ls-p3-pr2-s5"
             ],
-            "explain": "Phép so sánh 'acted like paint stripper and could burn off the top layer of skin' nhấn mạnh mức độ phá hủy da nghiêm trọng → Chọn D."
+            "explain": "Băng nêu rõ cảm giác của khách hàng: 'Customers and the general public feel reassured about someone in a recognisable uniform' → Chọn D."
           }
         ]
       },
       {
         "id": "ls-p3-pr3",
         "num": 3,
-        "source": "VSTEP Owl - Đề Listening 02 - Part 3 (Talk 3)",
-        "title": "Nghiên cứu về hạnh phúc của cha mẹ khi con trưởng thành",
-        "level": "B2",
+        "source": "Đề thi minh họa VSTEP Listening - Đề 02 - Part 3 (Talk 2)",
+        "title": "Thói quen ngủ nghỉ và ảnh hưởng đến việc học",
+        "level": "B1",
         "audioUrl": "./audio/listening/p3-pr3.m4a",
-        "durationLabel": "2:02",
+        "durationLabel": "2:17",
         "transcript": [
           {
             "id": "ls-p3-pr3-s0",
             "speaker": "Speaker",
-            "en": "Many of us believe that having children is the key to happiness and a perfect family life. Naturally, this idealistic image is true for some, but researchers say that in reality, children make us happiest when they fly the nest – when they have grown up and left home.",
-            "vi": "Nhiều người tin rằng sinh con là chìa khóa cho hạnh phúc và gia đình hoàn hảo. Tất nhiên hình ảnh lý tưởng này đúng với một số người, nhưng các nhà nghiên cứu cho biết trên thực tế con cái mang lại hạnh phúc lớn nhất cho cha mẹ khi chúng trưởng thành và ra ở riêng."
+            "en": "Do you get enough sleep at night? Do you ever feel tired during school? According to the National Sleep Foundation, kids aren't getting enough sleep, and it's affecting how they do in school. Experts say that kids need about ten hours of sleep each night. Cats and dogs sleep for about fifteen hours each day!",
+            "vi": "Bạn có ngủ đủ giấc vào ban đêm không? Bạn có bao giờ thấy mệt mỏi ở trường không? Theo Tổ chức Giấc ngủ Quốc gia, trẻ em đang không ngủ đủ giấc và điều này ảnh hưởng tới kết quả học tập. Các chuyên gia cho rằng trẻ em cần ngủ khoảng 10 tiếng mỗi đêm, trong khi chó mèo ngủ khoảng 15 tiếng mỗi ngày."
           },
           {
             "id": "ls-p3-pr3-s1",
             "speaker": "Speaker",
-            "en": "Researchers in Germany looked at data from a survey of 55,000 over 50-year-olds living in Europe. They discovered that most parents were happier with life after their offspring had left home. Researchers say this could be because raising children creates financial worry, stress, fatigue and anxiety.",
-            "vi": "Các nhà nghiên cứu ở Đức phân tích dữ liệu khảo sát 55.000 người trên 50 tuổi tại châu Âu và phát hiện đa số cha mẹ hạnh phúc hơn sau khi con ra ở riêng. Lý do có thể là việc nuôi con tạo ra nỗi lo tài chính, căng thẳng, mệt mỏi và âu lo."
+            "en": "Sleep is also important for your brain. Just like your body, your brain needs a little vacation every night. Without enough sleep, students can't learn as well. They cannot pay attention, follow directions, or solve problems as well. Also, tired kids can easily get angry with their friends or get in trouble in class.",
+            "vi": "Giấc ngủ cũng rất quan trọng với não bộ. Giống như cơ thể, não cần một kỳ nghỉ ngắn mỗi đêm để nghỉ ngơi. Nếu thiếu ngủ, học sinh không thể học tốt: khó tập trung chú ý, khó làm theo hướng dẫn hay giải quyết vấn đề, đồng thời dễ nổi nóng với bạn bè hoặc gặp rắc rối trên lớp."
           },
           {
             "id": "ls-p3-pr3-s2",
             "speaker": "Speaker",
-            "en": "The research was led by Christoph Becker at Heidelberg University. He concluded that a big reason for parents being happiest when their children leave home is that the tables are turned and the children provide more support to their parents.",
-            "vi": "Nghiên cứu do Christoph Becker tại Đại học Heidelberg dẫn đầu kết luận rằng một lý do lớn khiến cha mẹ hạnh phúc nhất khi con ra riêng là vai trò được đảo ngược và con cái quay lại hỗ trợ cha mẹ nhiều hơn."
+            "en": "Scientists at the National Sleep Foundation talked to 1,400 kids and found that about 70 percent of kids were not getting enough sleep. The scientists think that soda and television are part of the reason. Drinks like cola, coffee, and tea have caffeine in them, which makes people stay awake.",
+            "vi": "Các nhà khoa học thuộc Tổ chức Giấc ngủ Quốc gia đã khảo sát 1.400 trẻ em và phát hiện khoảng 70% không ngủ đủ giấc. Họ cho rằng nước ngọt có ga và tivi là một phần nguyên nhân. Đồ uống như cola, cà phê và trà chứa caffeine khiến con người tỉnh táo khó ngủ."
           },
           {
             "id": "ls-p3-pr3-s3",
             "speaker": "Speaker",
-            "en": "He said parents whose children no longer live with them suffer from fewer symptoms of depression and have a more positive outlook on life.",
-            "vi": "Ông cho biết những bậc cha mẹ có con không còn sống chung ít gặp các triệu chứng trầm cảm hơn và có cái nhìn lạc quan hơn về cuộc sống."
+            "en": "Television is also a problem. When kids watch too much TV, they have to stay up later to finish their homework. Many kids also had a TV in their room and often stayed up late to watch a show.",
+            "vi": "Tivi cũng là một vấn đề. Khi xem tivi quá nhiều, trẻ phải thức khuya hơn để làm xong bài tập về nhà. Nhiều em có tivi ngay trong phòng nên thường xuyên thức khuya xem chương trình."
           },
           {
             "id": "ls-p3-pr3-s4",
             "speaker": "Speaker",
-            "en": "Regarding the role reversal in providing support, Mr Becker said: 'Children's roles as caregivers, providers of financial support or simply as a means of social contact might outweigh the negative aspects of parenthood.' He added that maintaining family relationships may stave off loneliness in ageing parents.",
-            "vi": "Về sự đảo ngược vai trò hỗ trợ, ông Becker nói: 'Vai trò người chăm sóc, hỗ trợ tài chính hay đơn giản là cầu nối giao tiếp của con cái có thể bù đắp những mặt căng thẳng của việc làm cha mẹ'. Ông bổ sung rằng duy trì gắn kết gia đình có thể ngăn ngừa nỗi cô đơn ở cha mẹ lớn tuổi."
+            "en": "So what can you do to make sure that you get enough sleep? Try not to drink anything with caffeine, especially at night. Sleep experts suggest that you try to go to bed at the same time every night. Don't do anything exciting before you go to bed—for instance, don't watch a scary movie or exercise. Try to do something relaxing, like reading a book or listening to quiet music.",
+            "vi": "Vậy bạn nên làm gì để đảm bảo ngủ đủ giấc? Hãy tránh đồ uống chứa caffeine, đặc biệt vào buổi tối. Các chuyên gia khuyên nên đi ngủ vào cùng một khung giờ mỗi đêm. Đừng làm gì quá kích thích trước khi ngủ—ví dụ đừng xem phim kinh dị hay tập thể dục. Hãy thư giãn bằng cách đọc sách hoặc nghe nhạc êm dịu."
           }
         ],
         "questions": [
           {
             "id": "ls-p3-pr3-q1",
             "num": 1,
-            "question": "What finding challenges the common view of parenthood?",
+            "question": "How many hours of sleep do experts suggest for kids?",
             "options": [
               {
                 "letter": "A",
-                "text": "Parents may be happier during early childhood."
+                "text": "Ten"
               },
               {
                 "letter": "B",
-                "text": "Parents may be happier after children leave."
+                "text": "About fifteen"
               },
               {
                 "letter": "C",
-                "text": "Parents may be happier when children stay home."
+                "text": "1,400"
               },
               {
                 "letter": "D",
-                "text": "Parents may be happier before having children."
+                "text": "70"
               }
             ],
-            "answer": "B",
+            "answer": "A",
             "evidenceSentenceIds": [
               "ls-p3-pr3-s0"
             ],
-            "explain": "Ngay sau 'but researchers say that in reality': 'children make us happiest when they fly the nest – when they have grown up and left home' → Chọn B."
+            "explain": "Chuyên gia khuyên trẻ em cần ngủ khoảng 10 tiếng ('kids need about ten hours of sleep each night'). 15 tiếng (B) là của chó mèo → Chọn A."
           },
           {
             "id": "ls-p3-pr3-q2",
             "num": 2,
-            "question": "Why can raising children reduce parents' wellbeing?",
+            "question": "According to the speaker, why is sleep important for the brain?",
             "options": [
               {
                 "letter": "A",
-                "text": "It can create financial and emotional pressure."
+                "text": "Sleep generates dreams so the brain can relax."
               },
               {
                 "letter": "B",
-                "text": "It can reduce opportunities for friendships."
+                "text": "The brain can rest during sleep."
               },
               {
                 "letter": "C",
-                "text": "It can increase dependence on children."
+                "text": "Sleep can save energy for the brain."
               },
               {
                 "letter": "D",
-                "text": "It can limit independent social activities."
-              }
-            ],
-            "answer": "A",
-            "evidenceSentenceIds": [
-              "ls-p3-pr3-s1"
-            ],
-            "explain": "'raising children creates financial worry, stress, fatigue and anxiety' ↔ 'financial and emotional pressure' → Chọn A."
-          },
-          {
-            "id": "ls-p3-pr3-q3",
-            "num": 3,
-            "question": "What does the idea of role reversal refer to?",
-            "options": [
-              {
-                "letter": "A",
-                "text": "Children may control more family decisions."
-              },
-              {
-                "letter": "B",
-                "text": "Children may reduce contact with their parents."
-              },
-              {
-                "letter": "C",
-                "text": "Children may begin supporting their parents."
-              },
-              {
-                "letter": "D",
-                "text": "Children may replace family with friends."
-              }
-            ],
-            "answer": "C",
-            "evidenceSentenceIds": [
-              "ls-p3-pr3-s2",
-              "ls-p3-pr3-s4"
-            ],
-            "explain": "'the tables are turned and the children provide more support to their parents' (= con cái bắt đầu quay lại hỗ trợ cha mẹ) → Chọn C."
-          },
-          {
-            "id": "ls-p3-pr3-q4",
-            "num": 4,
-            "question": "What is reported about parents whose children live elsewhere?",
-            "options": [
-              {
-                "letter": "A",
-                "text": "They report fewer depressive symptoms."
-              },
-              {
-                "letter": "B",
-                "text": "They report fewer financial concerns."
-              },
-              {
-                "letter": "C",
-                "text": "They report greater family anxiety."
-              },
-              {
-                "letter": "D",
-                "text": "They report less satisfaction with life."
-              }
-            ],
-            "answer": "A",
-            "evidenceSentenceIds": [
-              "ls-p3-pr3-s3"
-            ],
-            "explain": "Băng nêu trực tiếp: 'suffer from fewer symptoms of depression and have a more positive outlook on life' → Chọn A."
-          },
-          {
-            "id": "ls-p3-pr3-q5",
-            "num": 5,
-            "question": "What may help protect older parents from loneliness?",
-            "options": [
-              {
-                "letter": "A",
-                "text": "Receiving regular financial support."
-              },
-              {
-                "letter": "B",
-                "text": "Maintaining family connections."
-              },
-              {
-                "letter": "C",
-                "text": "Living more independently."
-              },
-              {
-                "letter": "D",
-                "text": "Receiving practical care."
+                "text": "Sleep improves the size of the brain."
               }
             ],
             "answer": "B",
             "evidenceSentenceIds": [
+              "ls-p3-pr3-s1"
+            ],
+            "explain": "Diễn giả so sánh: 'Just like your body, your brain needs a little vacation every night' (= não cần nghỉ ngơi trong lúc ngủ) → Chọn B."
+          },
+          {
+            "id": "ls-p3-pr3-q3",
+            "num": 3,
+            "question": "Why don't students learn well when they are tired?",
+            "options": [
+              {
+                "letter": "A",
+                "text": "They can't finish their homework."
+              },
+              {
+                "letter": "B",
+                "text": "They can't deal with troubles in class."
+              },
+              {
+                "letter": "C",
+                "text": "They get very excited."
+              },
+              {
+                "letter": "D",
+                "text": "They can't pay attention very well."
+              }
+            ],
+            "answer": "D",
+            "evidenceSentenceIds": [
+              "ls-p3-pr3-s1"
+            ],
+            "explain": "Băng nêu rõ: 'Without enough sleep, students can't learn as well. They cannot pay attention, follow directions, or solve problems as well' → Chọn D."
+          },
+          {
+            "id": "ls-p3-pr3-q4",
+            "num": 4,
+            "question": "Which is NOT mentioned as a reason for poor sleep?",
+            "options": [
+              {
+                "letter": "A",
+                "text": "drinking soda"
+              },
+              {
+                "letter": "B",
+                "text": "playing computer games"
+              },
+              {
+                "letter": "C",
+                "text": "staying up late"
+              },
+              {
+                "letter": "D",
+                "text": "exercising before sleep"
+              }
+            ],
+            "answer": "B",
+            "evidenceSentenceIds": [
+              "ls-p3-pr3-s2",
+              "ls-p3-pr3-s3",
               "ls-p3-pr3-s4"
             ],
-            "explain": "Câu kết bài nói khẳng định: 'maintaining family relationships may stave off loneliness in ageing parents' ('stave off' = ngăn ngừa/bảo vệ khỏi) → Chọn B."
+            "explain": "Bài có nhắc nước ngọt có ga/caffeine (A), thức khuya xem tivi/làm bài (C), và tập thể dục sát giờ ngủ (D: 'don't watch a scary movie or exercise'), hoàn toàn KHÔNG nhắc chơi game máy tính (B) → Chọn B."
+          },
+          {
+            "id": "ls-p3-pr3-q5",
+            "num": 5,
+            "question": "What should students try to do each night?",
+            "options": [
+              {
+                "letter": "A",
+                "text": "Watch a scary movie"
+              },
+              {
+                "letter": "B",
+                "text": "Drink some hot tea"
+              },
+              {
+                "letter": "C",
+                "text": "Go to bed at a regular time"
+              },
+              {
+                "letter": "D",
+                "text": "Relax with a TV show"
+              }
+            ],
+            "answer": "C",
+            "evidenceSentenceIds": [
+              "ls-p3-pr3-s4"
+            ],
+            "explain": "Chuyên gia khuyên đi ngủ đúng một giờ cố định hằng đêm: 'try to go to bed at the same time every night' (= Go to bed at a regular time) → Chọn C."
           }
         ]
       },
       {
         "id": "ls-p3-pr4",
         "num": 4,
-        "source": "VSTEP Owl - Đề Listening 03 - Part 3 (Talk 1)",
-        "title": "Gia đình nhập cư Việt Nam và khoảng cách thế hệ tại New York",
-        "level": "B2–C1",
+        "source": "Đề thi minh họa VSTEP Listening - Đề 01 - Part 3 (Talk 2)",
+        "title": "Lớp học chung hay tách riêng nam nữ tại trường học Mỹ",
+        "level": "B1–B2",
         "audioUrl": "./audio/listening/p3-pr4.m4a",
-        "durationLabel": "2:07",
+        "durationLabel": "2:15",
         "transcript": [
           {
             "id": "ls-p3-pr4-s0",
             "speaker": "Speaker",
-            "en": "I was a small child when I left Vietnam and moved with my family to live in America. For me and my little brother, it didn't take long before we felt American, but for my parents and two older sisters, it was a different story.",
-            "vi": "Tôi còn rất nhỏ khi rời Việt Nam sang Mỹ sống cùng gia đình. Với tôi và em trai, chẳng mất bao lâu chúng tôi đã cảm thấy mình như người Mỹ, nhưng với bố mẹ và hai chị gái thì lại là câu chuyện hoàn toàn khác."
+            "en": "In American schools, almost every classroom is a mix of boys and girls. However, it was not always this way. In the past, schools did not teach girls subjects like science and math. In 1972, a law called Title IX was made in America. It gave girls an equal chance at education. Since then, boys and girls have been taught together.",
+            "vi": "Tại các trường học ở Mỹ, hầu như mọi lớp học đều có cả nam và nữ. Tuy nhiên trước đây không phải lúc nào cũng vậy. Trong quá khứ, trường học không dạy nữ sinh các môn như khoa học và toán. Năm 1972, đạo luật Title IX ra đời tại Mỹ, trao cho nữ sinh cơ hội học tập bình đẳng, và từ đó nam nữ được học chung với nhau."
           },
           {
             "id": "ls-p3-pr4-s1",
             "speaker": "Speaker",
-            "en": "The biggest problem for my mother was the language. We were living in New York and although there were quite a lot of Vietnamese families near us, they didn't work in the stores. This meant my mother had to take me with her when she went shopping and I was usually at school.",
-            "vi": "Vấn đề lớn nhất của mẹ tôi là ngôn ngữ. Chúng tôi sống ở New York và dù có khá nhiều gia đình Việt Nam gần đó, họ lại không làm việc trong các cửa hàng. Điều này có nghĩa mẹ tôi phải dẫn tôi đi cùng mỗi khi đi mua sắm, mà tôi thì thường đang ở trường."
+            "en": "Recently, though, some schools are reconsidering separating classes. This is different than in the past, however. Girls still learn the same subjects as boys; they just study without boys in the classroom. Why? Well, scientists know that boys and girls learn differently.",
+            "vi": "Tuy nhiên gần đây một số trường đang cân nhắc tách riêng lớp học. Điều này khác với quá khứ vì nữ sinh vẫn học cùng các môn như nam sinh, chỉ là học tách phòng. Tại sao vậy? Các nhà khoa học biết rằng nam và nữ có cách học khác nhau."
           },
           {
             "id": "ls-p3-pr4-s2",
             "speaker": "Speaker",
-            "en": "For my father the most important thing when we arrived was to find a job. Luckily he had friends who knew us in Vietnam and they helped him get a job in a factory. It was hard for him to do that sort of work. In Saigon he had been a doctor.",
-            "vi": "Với bố tôi, điều quan trọng nhất khi mới sang là tìm việc. May mắn là ông có bạn bè quen từ Việt Nam giúp xin việc trong một nhà máy. Ông thấy rất khó khăn khi làm công việc kiểu đó. Ở Sài Gòn trước đây ông từng là bác sĩ."
+            "en": "They also behave differently in the classroom. Boys are louder and more confident; they like to talk and show what they know. In general, girls are quieter and prefer to listen and think carefully before they give their answers. When boys and girls are together, the boys can be too dominant. Also, boys and girls can bother each other—instead of thinking about the lesson, they think about each other.",
+            "vi": "Các em cũng cư xử khác nhau trong lớp. Nam sinh thường ồn ào và tự tin hơn, thích phát biểu và thể hiện kiến thức. Nữ sinh nhìn chung trầm hơn, thích lắng nghe và suy nghĩ kỹ trước khi trả lời. Khi học chung, nam sinh có thể lấn át quá mức, hơn nữa hai giới dễ làm phiền và khiến nhau mất tập trung vào bài học."
           },
           {
             "id": "ls-p3-pr4-s3",
             "speaker": "Speaker",
-            "en": "My two older sisters went to high school. They worked hard and did well and the school gave them extra English lessons. Even now, though, they speak with Vietnamese accents. My brother and I are lucky. We may look Vietnamese but we speak with American accents!",
-            "vi": "Hai chị gái tôi học trung học, học rất chăm và giỏi, lại được trường dạy thêm tiếng Anh. Tuy vậy đến tận bây giờ các chị vẫn nói giọng Việt. Em trai tôi và tôi may mắn hơn: trông có vẻ người Việt nhưng chúng tôi nói chuẩn giọng Mỹ!"
+            "en": "Another reason for separated classes is that boys and girls often like different things. For instance, boys prefer stories with action and adventure. In an all-boys English class, the teacher can choose books that will be interesting to boys.",
+            "vi": "Một lý do khác để tách lớp là nam và nữ thường có sở thích khác nhau. Ví dụ nam sinh thích truyện hành động và phiêu lưu. Trong lớp tiếng Anh toàn nam, giáo viên có thể chọn sách phù hợp với sở thích của các em."
           },
           {
             "id": "ls-p3-pr4-s4",
             "speaker": "Speaker",
-            "en": "My family found the way of life very different. In Vietnam my mother used to spend a lot of time visiting relatives. She feels quite lonely now. She says that in America you live inside your house, but in Vietnam you take your house outside onto the street and share your life with everybody. I don't remember that, but I do find the winters are quite hard to put up with in New York.",
-            "vi": "Gia đình tôi thấy lối sống quá khác biệt. Ở Việt Nam mẹ tôi từng dành nhiều thời gian thăm họ hàng, giờ bà thấy khá cô đơn. Bà bảo ở Mỹ ai ở trong nhà nấy, còn ở Việt Nam cuộc sống mở ra ngoài phố và chia sẻ với mọi người. Tôi không nhớ điều đó, nhưng tôi thấy mùa đông ở New York khá khó chịu."
-          },
-          {
-            "id": "ls-p3-pr4-s5",
-            "speaker": "Speaker",
-            "en": "My mother still wears traditional Vietnamese clothes at home and always cooks us rice and noodles. I must admit I prefer burgers and chips! Although my friends like to visit us, I often feel a bit embarrassed by my parents' way of life. They do not understand Americans and I think I am more American than Vietnamese now. I suppose it is sad for them to have such a strange daughter.",
-            "vi": "Mẹ tôi vẫn mặc đồ truyền thống Việt Nam ở nhà và luôn nấu cơm, phở bún cho chúng tôi. Tôi phải thừa nhận mình thích burger và khoai tây chiên hơn! Dù bạn bè thích đến nhà chơi, tôi thường cảm thấy hơi ngại trước lối sống của bố mẹ. Họ không hiểu người Mỹ và tôi nghĩ giờ mình giống người Mỹ hơn người Việt. Chắc họ cũng buồn khi có một cô con gái khác biệt như vậy."
+            "en": "Not all the classes are separated—just the main subjects like English, math, science, and social studies. Still, some teachers think that separate education is not good because boys and girls will not learn how to work well together. Right now, less than 600 schools are trying separate classrooms.",
+            "vi": "Không phải tất cả các môn đều tách lớp—chỉ các môn chính như tiếng Anh, toán, khoa học và xã hội học. Dù vậy, một số giáo viên cho rằng giáo dục tách biệt không tốt vì học sinh sẽ không học được cách hợp tác cùng nhau. Hiện tại có chưa đầy 600 trường đang thử nghiệm mô hình này."
           }
         ],
         "questions": [
           {
             "id": "ls-p3-pr4-q1",
             "num": 1,
-            "question": "What can be inferred about why the speaker had to go shopping with her mother?",
+            "question": "What happened in American schools before 1972?",
             "options": [
               {
                 "letter": "A",
-                "text": "No Vietnamese families lived in the area."
+                "text": "Girls didn't go to school."
               },
               {
                 "letter": "B",
-                "text": "No Vietnamese worked in the local stores."
+                "text": "Every classroom was a mix of boys and girls."
               },
               {
                 "letter": "C",
-                "text": "She was usually busy with school."
+                "text": "Boys could learn what they wanted."
               },
               {
                 "letter": "D",
-                "text": "Her mother had never learned English."
-              }
-            ],
-            "answer": "B",
-            "evidenceSentenceIds": [
-              "ls-p3-pr4-s1"
-            ],
-            "explain": "Người nói giải thích trực tiếp nguyên nhân: 'although there were quite a lot of Vietnamese families near us, they didn't work in the stores. This meant my mother had to take me with her' → Chọn B."
-          },
-          {
-            "id": "ls-p3-pr4-q2",
-            "num": 2,
-            "question": "What was the deeper difficulty in the father's factory job?",
-            "options": [
-              {
-                "letter": "A",
-                "text": "He had few friends to help him settle in."
-              },
-              {
-                "letter": "B",
-                "text": "He struggled to communicate in English at work."
-              },
-              {
-                "letter": "C",
-                "text": "He found the physical labor unfamiliar and tiring."
-              },
-              {
-                "letter": "D",
-                "text": "It was a step down from his medical career."
+                "text": "They didn't teach girls some subjects."
               }
             ],
             "answer": "D",
             "evidenceSentenceIds": [
-              "ls-p3-pr4-s2"
+              "ls-p3-pr4-s0"
             ],
-            "explain": "Hai câu ghép liền nhau tạo hàm ý rất rõ: 'It was hard for him to do that sort of work. In Saigon he had been a doctor' (công việc nhà máy là bước lùi so với nghề bác sĩ trước đây) → Chọn D."
+            "explain": "Trước năm 1972: 'In the past, schools did not teach girls subjects like science and math' (= không dạy nữ sinh một số môn học) → Chọn D."
           },
           {
-            "id": "ls-p3-pr4-q3",
-            "num": 3,
-            "question": "What does the difference between the sisters' and siblings' accents suggest?",
+            "id": "ls-p3-pr4-q2",
+            "num": 2,
+            "question": "What is the reason that most American schools have mixed classes?",
             "options": [
               {
                 "letter": "A",
-                "text": "Age at arrival may affect how easily people acquire a new accent."
+                "text": "Scientists said that it was the best thing."
               },
               {
                 "letter": "B",
-                "text": "Extra English lessons are ineffective for most immigrant students."
+                "text": "Teachers did not want to teach single-gender classes."
               },
               {
                 "letter": "C",
-                "text": "Older students usually prefer to keep their original accents."
+                "text": "A law gave girls an equal chance to learn."
               },
               {
                 "letter": "D",
-                "text": "Younger students receive more language support at school."
-              }
-            ],
-            "answer": "A",
-            "evidenceSentenceIds": [
-              "ls-p3-pr4-s0",
-              "ls-p3-pr4-s3"
-            ],
-            "explain": "Hai chị sang Mỹ lúc đã học cấp 3 (dù học giỏi và được dạy thêm tiếng Anh vẫn giữ giọng Việt), trong khi người kể và em trai sang từ lúc còn rất nhỏ nên nói chuẩn giọng Mỹ → tuổi lúc sang định cư ảnh hưởng lớn đến việc tiếp thu phát âm → Chọn A."
-          },
-          {
-            "id": "ls-p3-pr4-q4",
-            "num": 4,
-            "question": "What does the contrast between the mother's nostalgia and the speaker's comment on winter mainly reveal?",
-            "options": [
-              {
-                "letter": "A",
-                "text": "Both mother and daughter miss the same things."
-              },
-              {
-                "letter": "B",
-                "text": "The mother exaggerates her homesickness on purpose."
-              },
-              {
-                "letter": "C",
-                "text": "The two generations struggle with change differently."
-              },
-              {
-                "letter": "D",
-                "text": "The daughter secretly agrees with her mother."
+                "text": "Boys and girls behave better in such classes."
               }
             ],
             "answer": "C",
             "evidenceSentenceIds": [
-              "ls-p3-pr4-s4"
+              "ls-p3-pr4-s0"
             ],
-            "explain": "Người mẹ nhớ sâu sắc lối sống cộng đồng và thấy cô đơn, còn cô con gái không nhớ ký ức đó mà chỉ thấy khó chịu với mùa đông lạnh → hai thế hệ cảm nhận và đối mặt với sự thay đổi rất khác nhau → Chọn C."
+            "explain": "Đạo luật Title IX năm 1972 mang lại cơ hội giáo dục bình đẳng cho nữ sinh ('A law called Title IX ... gave girls an equal chance at education'), từ đó nam nữ học chung → Chọn C."
           },
           {
-            "id": "ls-p3-pr4-q5",
-            "num": 5,
-            "question": "What does the speaker's final comment suggest about her relationship with her parents?",
+            "id": "ls-p3-pr4-q3",
+            "num": 3,
+            "question": "Why might girls not get a chance to talk much in a class with boys?",
             "options": [
               {
                 "letter": "A",
-                "text": "She feels completely comfortable with their differences."
+                "text": "Because the teacher doesn't ask them questions."
               },
               {
                 "letter": "B",
-                "text": "She feels somewhat distant from her parents' way of life."
+                "text": "Because boys are louder and often talk first."
               },
               {
                 "letter": "C",
-                "text": "She feels proud that her family has kept its traditions."
+                "text": "Because boys know the correct answers."
               },
               {
                 "letter": "D",
-                "text": "She feels responsible for helping her parents fit in."
+                "text": "Because girls are often too shy."
               }
             ],
             "answer": "B",
             "evidenceSentenceIds": [
-              "ls-p3-pr4-s5"
+              "ls-p3-pr4-s2"
             ],
-            "explain": "'often feel a bit embarrassed by my parents' way of life ... more American than Vietnamese now ... sad for them to have such a strange daughter' cho thấy cô cảm thấy có khoảng cách với lối sống của bố mẹ → Chọn B."
+            "explain": "Băng giải thích nam sinh ồn ào, tự tin, thích nói trước và có thể lấn át trong lớp học chung ('Boys are louder and more confident... too dominant') → Chọn B."
+          },
+          {
+            "id": "ls-p3-pr4-q4",
+            "num": 4,
+            "question": "What is NOT the reason that some schools are reconsidering separating classes?",
+            "options": [
+              {
+                "letter": "A",
+                "text": "They prefer the old teaching styles."
+              },
+              {
+                "letter": "B",
+                "text": "Boys and girls can bother each other."
+              },
+              {
+                "letter": "C",
+                "text": "Boys learn differently than girls."
+              },
+              {
+                "letter": "D",
+                "text": "Boys and girls like different things."
+              }
+            ],
+            "answer": "A",
+            "evidenceSentenceIds": [
+              "ls-p3-pr4-s1",
+              "ls-p3-pr4-s2",
+              "ls-p3-pr4-s3"
+            ],
+            "explain": "Bài nêu 3 lý do tách lớp: học khác nhau (C), dễ làm phiền nhau (B), thích những thứ khác nhau (D), và khẳng định điều này KHÁC với quá khứ (không phải vì thích kiểu dạy cũ → A) → Chọn A."
+          },
+          {
+            "id": "ls-p3-pr4-q5",
+            "num": 5,
+            "question": "Which is one class that is NOT mentioned as being separated?",
+            "options": [
+              {
+                "letter": "A",
+                "text": "Math"
+              },
+              {
+                "letter": "B",
+                "text": "Social Studies"
+              },
+              {
+                "letter": "C",
+                "text": "Science"
+              },
+              {
+                "letter": "D",
+                "text": "Physical Education"
+              }
+            ],
+            "answer": "D",
+            "evidenceSentenceIds": [
+              "ls-p3-pr4-s4"
+            ],
+            "explain": "Các môn chính được liệt kê tách lớp là: 'English, math, science, and social studies' — KHÔNG nhắc đến môn Thể dục ('Physical Education') → Chọn D."
           }
         ]
       }

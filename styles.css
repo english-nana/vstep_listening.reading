@@ -2623,12 +2623,25 @@ button, input, select, textarea {
   line-height: 1.5;
   text-align: left;
   cursor: pointer;
+  user-select: text;
+  -webkit-user-select: text;
   transition: all 0.12s ease;
 }
 
-.mcq-option-btn:hover:not(:disabled) {
+.mcq-option-btn:hover:not(:disabled):not(.is-disabled) {
   border-color: #18181B;
   background: #FFFBEB;
+}
+
+.mcq-option-btn.is-disabled {
+  cursor: default;
+}
+
+.mcq-opt-text {
+  flex: 1;
+  user-select: text;
+  -webkit-user-select: text;
+  cursor: text;
 }
 
 .mcq-option-btn.selected {
@@ -2636,6 +2649,10 @@ button, input, select, textarea {
   background: #FEF3C7;
   box-shadow: 2px 2px 0px #18181B;
   font-weight: 600;
+}
+
+.mcq-option-btn.selected .user-hl-mark.hl-yellow {
+  background: #FDE047;
 }
 
 .mcq-option-btn.is-correct-opt {
@@ -2665,6 +2682,8 @@ button, input, select, textarea {
   align-items: center;
   justify-content: center;
   margin-top: 1px;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .mcq-option-btn.selected .mcq-opt-letter {
