@@ -1,8 +1,9 @@
 // ============================================================================
-// VSTEP LISTENING STUDIO — COMPLETE LESSONS DATA (100% AUTHENTIC VSTEP OWL)
+// VSTEP LISTENING STUDIO — COMPLETE LESSONS DATA (100% AUTHENTIC VSTEP)
 // 1) VSTEP_LISTENING_QTYPES: 5 Core Question Types (10 Examples + 15 Exercises)
+//    Source: Authentic Hapioclass VSTEP B1 Listening Part 1 exams
 // 2) VSTEP_LISTENING_PARTS:  Part 1 (1-speaker announcements), Part 2, Part 3
-//    (9 Examples + 12 Exercises)
+//    (9 Examples + 12 Exercises · VSTEP Owl)
 // Total: 46 unique non-overlapping local .m4a audio clips, verbatim transcripts,
 // sentence-level Vietnamese translations, evidence highlights, and analysis.
 // ============================================================================
@@ -14,102 +15,103 @@ window.VSTEP_LISTENING_QTYPES = [
     "shortName": "Mục đích & Ý chính",
     "name": "Dạng 01 — Mục đích & Ý chính (Purpose & Main Idea)",
     "frequency": "Rất cao · Xuất hiện ở cả Part 1, Part 2 & Part 3",
-    "targetLevel": "B1 – B2",
-    "meaning": "Dạng câu hỏi yêu cầu xác định mục đích chính của lời nhắn thoại, cuộc gọi hoặc thông báo (xác nhận lịch hẹn, đặt lịch phỏng vấn, dời lịch, xác nhận đơn hàng, mời đồng nghiệp...). Đáp án thường nằm gọn trong 1–2 câu mở đầu ngay sau lời chào.",
+    "targetLevel": "B1",
+    "meaning": "Dạng câu hỏi yêu cầu xác định nội dung chính của thông báo, mục đích gọi điện hoặc lý do nhắc đến một sự kiện/nhân vật (nhận đồ thất lạc, nhờ lên kế hoạch du lịch, kỷ niệm khai trương, giới thiệu liên hoan phim...). Đáp án thường nằm gọn ở 1–2 câu mở đầu hoặc câu chuyển ý rõ ràng.",
     "recognition": [
-      "Câu hỏi thường mở đầu bằng [[What is the purpose of the message / call?]] hoặc [[What is the main purpose of...]]",
-      "4 đáp án thường bắt đầu bằng động từ nguyên mẫu chỉ mục đích: [[To confirm..., To schedule..., To reschedule..., To invite..., To cancel...]]",
-      "Trong băng luôn có cụm báo hiệu mục đích rất rõ: [[I'm calling to..., I just wanted to..., I want to..., I'm trying to reach you concerning...]]"
+      "Câu hỏi thường mở đầu bằng [[What is the announcement mainly about?]], [[Why does ... contact ...?]], [[Why is ... offering / mentioned ...?]] hoặc [[What does the opening announcement reveal ...?]]",
+      "4 đáp án thường tóm tắt mục đích/ý chính bằng [[cụm danh từ hoặc động từ nguyên mẫu]] đã được paraphrase gọn hơn lời thoại gốc.",
+      "Trong băng thường có cụm báo hiệu ý chính ngay đầu đoạn: [[I'd like some assistance with...]], [[To celebrate, we're offering...]], [[Our station desk has collected...]], [[Although this is our first year...]]."
     ],
     "sampleStems": [
-      "What is the purpose of the message?",
-      "What is the main purpose of the call?",
-      "What is this announcement mainly about?",
-      "Why is the speaker calling?"
+      "What is the announcement mainly about?",
+      "Why does Vanessa contact the travel agency?",
+      "Why is the market offering discounts this weekend?",
+      "What does the opening announcement reveal about the festival?"
     ],
     "steps": [
       {
-        "title": "Bước 1: Gạch chân động từ chính ở 4 đáp án A, B, C, D",
-        "desc": "Phân biệt thật rõ sắc thái từng động từ trước khi nghe: 'confirm' (xác nhận lịch có sẵn) ≠ 'schedule/make' (đặt lịch mới) ≠ 'reschedule' (dời sang ngày khác) ≠ 'cancel' (hủy luôn)."
+        "title": "Bước 1: Gạch chân động từ & cụm từ khóa chính ở 4 đáp án",
+        "desc": "Đọc lướt A, B, C, D để phân biệt ngay 4 hướng ý chính (ví dụ: tìm chỗ ngồi, mua quần áo, nhận lại đồ thất lạc, hay chuẩn bị chuyến tàu cuối)."
       },
       {
-        "title": "Bước 2: Tập trung 100% vào 2 câu đầu sau lời chào",
-        "desc": "Người nói hầu như luôn nêu mục đích ngay sau khi xưng tên ('This is X from Y. I just wanted to...')."
+        "title": "Bước 2: Tập trung cao độ vào 1–2 câu mở đầu sau lời chào",
+        "desc": "Người nói trong Part 1 gần như luôn nêu thẳng mục đích ngay sau lời chào ('Good afternoon. Our station desk has collected several items...', 'I'd like some assistance with planning my fall vacation abroad.')."
       },
       {
-        "title": "Bước 3: Nghe hết đoạn để kiểm tra xem có đổi ý ở cuối không",
-        "desc": "Đôi khi ở đầu người nói bảo 'I have to cancel today's meeting' nhưng câu sau lại hẹn 'meet me tomorrow' → mục đích tổng thể là RESCHEDULE (dời lịch), không phải hủy hẳn!"
+        "title": "Bước 3: Bắt các cụm từ đồng nghĩa ngắn gọn (Paraphrase B1)",
+        "desc": "Chú ý chuyển đổi nhanh: 'collected several items' ↔ 'lost personal belongings'; 'assistance with planning a vacation abroad' ↔ 'get help arranging an overseas vacation'; '20th anniversary' ↔ 'two decades'; 'first year' ↔ 'making its debut'."
       },
       {
-        "title": "Bước 4: Loại các chi tiết phụ xuất hiện ở giữa đoạn",
-        "desc": "Các chi tiết như đi nhờ xe, đến sớm 20 phút, nộp hồ sơ tuần trước chỉ là ý phụ bổ trợ, không phải mục đích chính của cuộc gọi."
+        "title": "Bước 4: Loại ngay các đáp án chỉ lặp lại một chi tiết phụ",
+        "desc": "Các chi tiết nghe rất rõ như 'a blue coat', 'next to the exit', 'last train' hay 'colleague' chỉ làm nền bổ trợ, không phải ý chính của cả đoạn."
       }
     ],
     "traps": [
-      "Bẫy nhầm giữa 'cancel' (hủy) và 'reschedule' (dời lịch): Nếu người nói hủy buổi hôm nay nhưng hẹn gặp lại vào ngày mai → phải chọn 'reschedule'!",
-      "Bẫy chọn chi tiết phụ nghe rõ ở cuối băng (ví dụ: 'you are welcome to ride with us' → bẫy 'To offer a ride home', trong khi mục đích chính là mời ăn tối).",
-      "Bẫy nhầm 'confirm receipt of application' (xác nhận đã nhận hồ sơ) với 'make an appointment' (hẹn lịch phỏng vấn)."
+      "Bẫy lặp từ bề mặt (Word-matching trap): Băng nhắc 'blue coat' → đáp án bẫy 'Buying clothing'; nhắc 'exit' → bẫy 'Finding a seat near the exit'. Đừng chọn chỉ vì nghe trùng 1 từ!",
+      "Bẫy bỏ sót từ ngoại lệ ('except for'): Khi câu hỏi hỏi lý do nhắc tên một nhân vật (như Lola Hay), hãy nghe kỹ cụm 'All ... have arrived, except for...'.",
+      "Bẫy paraphrase thời gian/con số: '20th anniversary' ↔ 'two decades'; 'our first year' ↔ 'making its debut' — cần nhận ra nghĩa tương đương thay vì chờ đúng từ gốc."
     ],
     "examples": [
       {
         "id": "lqt-purpose-ex1",
         "num": 1,
-        "source": "VSTEP Owl - Đề Listening 12 - Part 1 (Câu 1)",
-        "title": "Phòng khám bác sĩ Kim gọi xác nhận lịch hẹn",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full01 - Part 1 (Câu 1)",
+        "title": "Thông báo nhận lại đồ thất lạc tại nhà ga",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-purpose-ex1.m4a",
-        "durationLabel": "0:30",
+        "durationLabel": "0:28",
         "transcript": [
           {
             "id": "lqt-purpose-ex1-s0",
-            "speaker": "Voicemail",
-            "en": "Good afternoon. I'm calling for Julie Gibbs. This is Donald Carson from Doctor Kim's office.",
-            "vi": "Chào buổi chiều. Tôi gọi cho cô Julie Gibbs. Tôi là Donald Carson từ phòng khám của Bác sĩ Kim."
+            "speaker": "Station Announcement",
+            "en": "Good afternoon. Our station desk has collected several items since this morning, including a blue coat and a pair of glasses.",
+            "vi": "Xin chào buổi chiều. Quầy dịch vụ nhà ga đã thu giữ một số món đồ từ sáng nay, bao gồm một chiếc áo khoác màu xanh và một cặp kính."
           },
           {
             "id": "lqt-purpose-ex1-s1",
-            "speaker": "Voicemail",
-            "en": "I just wanted to confirm your appointment for your annual physical checkup on Friday, June 27 at 3 o'clock. The checkup shouldn't last longer than an hour and a half.",
-            "vi": "Tôi chỉ muốn xác nhận lịch hẹn khám sức khỏe tổng quát hằng năm của cô vào thứ Sáu ngày 27 tháng 6 lúc 3 giờ. Buổi khám sẽ không kéo dài quá một tiếng rưỡi."
+            "speaker": "Station Announcement",
+            "en": "If you think one of them is yours, tell a member of staff where you were sitting and describe the item.",
+            "vi": "Nếu quý khách cho rằng một trong số đó là của mình, hãy báo cho nhân viên biết vị trí ngồi trước đó và mô tả món đồ."
           },
           {
             "id": "lqt-purpose-ex1-s2",
-            "speaker": "Voicemail",
-            "en": "Since this is your first visit with Doctor Kim, we'd like you to come to the clinic about 20 minutes early so that we can create a file for you. If you cannot make the appointment, please contact the office at least a day in advance. Thanks.",
-            "vi": "Vì đây là lần đầu cô đến khám bác sĩ Kim, vui lòng đến phòng khám sớm khoảng 20 phút để chúng tôi lập hồ sơ. Nếu không thể đến được, vui lòng báo trước ít nhất một ngày. Cảm ơn."
+            "speaker": "Station Announcement",
+            "en": "The desk next to the exit will stay open until the last train leaves.",
+            "vi": "Quầy bên cạnh lối ra sẽ mở cửa cho đến khi chuyến tàu cuối cùng khởi hành."
           }
         ],
         "questions": [
           {
             "id": "lqt-purpose-ex1-q1",
             "num": 1,
-            "question": "What is the purpose of the message?",
+            "question": "What is the announcement mainly about?",
             "options": [
               {
                 "letter": "A",
-                "text": "To schedule a checkup"
+                "text": "Finding a seat near the exit"
               },
               {
                 "letter": "B",
-                "text": "To delay a meeting"
+                "text": "Buying clothing at the station"
               },
               {
                 "letter": "C",
-                "text": "To confirm an appointment"
+                "text": "Getting back lost personal belongings"
               },
               {
                 "letter": "D",
-                "text": "To request some files"
+                "text": "Preparing for the final departure"
               }
             ],
             "answer": "C",
             "evidenceSentenceIds": [
+              "lqt-purpose-ex1-s0",
               "lqt-purpose-ex1-s1"
             ],
             "analysisSteps": [
-              "Bước 1 (Soi động từ): A (schedule = đặt lịch mới), B (delay = hoãn), C (confirm = xác nhận lịch đã có), D (request files = yêu cầu hồ sơ).",
-              "Bước 2 (Nghe câu thứ 2): Cụm tín hiệu 'I just wanted to confirm your appointment' khớp trực tiếp với C.",
-              "Bước 3 (Loại bẫy D): Từ 'file' xuất hiện ở cuối đoạn ('create a file for you') chỉ là lý do khuyên đến sớm 20 phút → Chọn C."
+              "Bước 1 (Bắt ý chính ngay 2 câu đầu): Quầy nhà ga thu giữ nhiều đồ thất lạc ('collected several items... a blue coat and a pair of glasses') và hướng dẫn hành khách đến nhận lại ('If you think one of them is yours... describe the item').",
+              "Bước 2 (Đối chiếu Paraphrase): 'collected several items ... if one of them is yours' ↔ 'Getting back lost personal belongings' (C).",
+              "Bước 3 (Loại 3 bẫy lặp từ): 'exit' & 'sitting' (A), 'blue coat' (B), 'last train leaves' (D) chỉ là chi tiết phụ → Chọn C."
             ]
           }
         ]
@@ -117,61 +119,62 @@ window.VSTEP_LISTENING_QTYPES = [
       {
         "id": "lqt-purpose-ex2",
         "num": 2,
-        "source": "VSTEP Owl - Đề Listening 12 - Part 1 (Câu 5)",
-        "title": "Dorothy gọi rủ đồng nghiệp đi ăn tối",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full04 - Part 1 (Câu 8)",
+        "title": "Vanessa gọi công ty du lịch nhờ lên kế hoạch nghỉ thu",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-purpose-ex2.m4a",
-        "durationLabel": "0:33",
+        "durationLabel": "0:30",
         "transcript": [
           {
             "id": "lqt-purpose-ex2-s0",
             "speaker": "Voicemail",
-            "en": "Hi, Rose. This is Dorothy calling from the personnel department. I just wanted to know if you are free to join us for dinner tonight.",
-            "vi": "Chào Rose. Mình là Dorothy ở phòng nhân sự đây. Mình chỉ muốn hỏi xem tối nay cậu có rảnh đi ăn tối cùng bọn mình không."
+            "en": "Hi, this is Vanessa Jenkins. I'd like some assistance with planning my fall vacation abroad.",
+            "vi": "Xin chào, tôi là Vanessa Jenkins. Tôi muốn nhờ hỗ trợ lên kế hoạch cho kỳ nghỉ mùa thu ở nước ngoài."
           },
           {
             "id": "lqt-purpose-ex2-s1",
             "speaker": "Voicemail",
-            "en": "A few of us will be leaving the office around 5:30 and going to the Thai restaurant. Our new colleague Sophia is coming as well.",
-            "vi": "Vài người bọn mình sẽ rời văn phòng khoảng 5 giờ 30 để đến nhà hàng Thái. Đồng nghiệp mới Sophia cũng sẽ đi cùng."
+            "en": "A colleague of mine, Betty, recommended your travel agency after her own trip last year. I found an unlimited Eurail pass online, but the price in September is quite high.",
+            "vi": "Một đồng nghiệp của tôi tên Betty đã giới thiệu công ty du lịch của anh/chị sau chuyến đi năm ngoái. Tôi tìm thấy vé tàu Eurail không giới hạn trên mạng nhưng giá tháng 9 khá cao."
           },
           {
             "id": "lqt-purpose-ex2-s2",
             "speaker": "Voicemail",
-            "en": "Anyway, if you'd like to join us, just meet us downstairs in front of the building at about 5. Sophia and I will be taking my car, and you are more than welcome to ride with us. Bye.",
-            "vi": "Nếu cậu muốn đi thì gặp bọn mình dưới tầng trệt trước tòa nhà lúc 5 giờ nhé. Sophia và mình sẽ đi xe của mình, cậu cứ thoải mái đi nhờ cùng. Tạm biệt."
+            "en": "Still, I've heard that the scenery in Europe is especially beautiful during that season. Please return my call at 445-6928 when convenient.",
+            "vi": "Dù vậy, tôi nghe nói phong cảnh châu Âu đặc biệt đẹp vào mùa đó. Vui lòng gọi lại cho tôi theo số 445-6928 khi tiện nhé."
           }
         ],
         "questions": [
           {
             "id": "lqt-purpose-ex2-q1",
             "num": 1,
-            "question": "What is the purpose of the message?",
+            "question": "Why does Vanessa contact the travel agency?",
             "options": [
               {
                 "letter": "A",
-                "text": "To make a reservation at a restaurant"
+                "text": "Organize a reunion with relatives abroad"
               },
               {
                 "letter": "B",
-                "text": "To ask about a new employee"
+                "text": "Get help arranging an overseas vacation"
               },
               {
                 "letter": "C",
-                "text": "To invite a co-worker for dinner"
+                "text": "Book travel for a work conference"
               },
               {
                 "letter": "D",
-                "text": "To offer a ride home"
+                "text": "Negotiate an international business agreement"
               }
             ],
-            "answer": "C",
+            "answer": "B",
             "evidenceSentenceIds": [
               "lqt-purpose-ex2-s0"
             ],
             "analysisSteps": [
-              "Bước 1 (Bắt câu mở đầu): 'I just wanted to know if you are free to join us for dinner tonight' → mục đích chính là mời đồng nghiệp đi ăn tối ('invite a co-worker for dinner').",
-              "Bước 2 (Loại 3 bẫy chi tiết phụ): Băng có nhắc 'Thai restaurant' (A), 'new colleague Sophia' (B), và 'ride with us' (D — đi nhờ tới quán, không phải đưa về nhà) → Chọn C."
+              "Bước 1 (Nghe câu ngay sau lời xưng tên): 'I'd like some assistance with planning my fall vacation abroad.'",
+              "Bước 2 (Khớp Paraphrase B1): 'assistance with planning' = 'get help arranging'; 'vacation abroad' = 'overseas vacation' → Khớp chính xác phương án B.",
+              "Bước 3 (Loại bẫy): Cô ấy nhắc 'colleague' (Betty) chỉ là người giới thiệu, không phải đi hội nghị hay công tác (loại C, D) và không nhắc họ hàng (loại A) → Chọn B."
             ]
           }
         ]
@@ -181,166 +184,178 @@ window.VSTEP_LISTENING_QTYPES = [
       {
         "id": "lqt-purpose-pr1",
         "num": 1,
-        "source": "VSTEP Owl - Đề Listening 12 - Part 1 (Câu 6)",
-        "title": "Trưởng phòng nhân sự gọi hẹn phỏng vấn",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full04 - Part 1 (Câu 6)",
+        "title": "Siêu thị Franklin Fresh Market khuyến mãi cuối tuần",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-purpose-pr1.m4a",
-        "durationLabel": "0:30",
+        "durationLabel": "0:29",
         "transcript": [
           {
             "id": "lqt-purpose-pr1-s0",
-            "speaker": "Voicemail",
-            "en": "Hello, Mr. Nakamura. This is Eric Parkman, manager of the personnel department for Linderman Enterprises. We received your resume last week for the accounting position in our shipping department.",
-            "vi": "Xin chào anh Nakamura. Tôi là Eric Parkman, trưởng phòng nhân sự công ty Linderman Enterprises. Tuần trước chúng tôi đã nhận được hồ sơ ứng tuyển vị trí kế toán phòng vận chuyển của anh."
+            "speaker": "Store Announcement",
+            "en": "Attention shoppers, and welcome to Franklin Fresh Market. This weekend marks a very special event, our 20th anniversary of serving this community.",
+            "vi": "Xin lưu ý quý khách hàng và chào mừng đến với siêu thị Franklin Fresh Market. Cuối tuần này đánh dấu một sự kiện rất đặc biệt: kỷ niệm 20 năm phục vụ cộng đồng."
           },
           {
             "id": "lqt-purpose-pr1-s1",
-            "speaker": "Voicemail",
-            "en": "I was very impressed with your experience and education. I would like to schedule an interview at our office on Friday, April 29 at 10 o'clock. Please give me a call and let me know if that time is good for you. Thank you.",
-            "vi": "Tôi rất ấn tượng với kinh nghiệm và học vấn của anh. Tôi muốn sắp xếp một buổi phỏng vấn tại văn phòng lúc 10 giờ sáng thứ Sáu ngày 29 tháng 4. Vui lòng gọi lại cho tôi biết giờ đó có tiện không nhé. Cảm ơn."
+            "speaker": "Store Announcement",
+            "en": "To celebrate, we're offering a wide range of discounts at all four store locations. Here at this branch, you'll get 30% off juices, soft drinks, and other beverages.",
+            "vi": "Để chào mừng dịp này, chúng tôi triển khai nhiều chương trình giảm giá tại cả bốn chi nhánh. Riêng tại chi nhánh này, quý khách được giảm 30% các loại nước ép, nước ngọt và đồ uống khác."
+          },
+          {
+            "id": "lqt-purpose-pr1-s2",
+            "speaker": "Store Announcement",
+            "en": "For details about other promotions, please visit our website and sign up for our loyalty program.",
+            "vi": "Để biết thêm chi tiết về các ưu đãi khác, vui lòng truy cập website và đăng ký chương trình khách hàng thân thiết."
           }
         ],
         "questions": [
           {
             "id": "lqt-purpose-pr1-q1",
             "num": 1,
-            "question": "What is the purpose of the message?",
+            "question": "Why is the market offering discounts this weekend?",
             "options": [
               {
                 "letter": "A",
-                "text": "To make an appointment"
+                "text": "Introduce recently opened store branches"
               },
               {
                 "letter": "B",
-                "text": "To offer a position"
+                "text": "Mark two decades serving local shoppers"
               },
               {
                 "letter": "C",
-                "text": "To cancel an interview"
+                "text": "Encourage customers to return faulty drinks"
               },
               {
                 "letter": "D",
-                "text": "To confirm receipt of an application"
+                "text": "Test a revised loyalty policy"
               }
             ],
-            "answer": "A",
+            "answer": "B",
             "evidenceSentenceIds": [
+              "lqt-purpose-pr1-s0",
               "lqt-purpose-pr1-s1"
             ],
-            "explain": "Dù câu đầu có nhắc 'received your resume' (bẫy D), mục đích chính nằm ở câu 'I would like to schedule an interview at our office on Friday, April 29 at 10 o'clock' (= To make an appointment) → Chọn A."
+            "explain": "Thông báo nêu rõ lý do giảm giá: 'our 20th anniversary of serving this community. To celebrate, we're offering a wide range of discounts...' ('20th anniversary' = 'two decades' — hai thập kỷ) → Chọn B."
           }
         ]
       },
       {
         "id": "lqt-purpose-pr2",
         "num": 2,
-        "source": "VSTEP Owl - Đề Listening 50 - Part 1 (Câu 4)",
-        "title": "Công ty nội thất Dilbert gọi xác nhận đơn hàng",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full03 - Part 1 (Câu 4)",
+        "title": "Thông báo triển lãm kỷ niệm 20 năm phòng tranh",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-purpose-pr2.m4a",
-        "durationLabel": "0:15",
+        "durationLabel": "0:28",
         "transcript": [
           {
             "id": "lqt-purpose-pr2-s0",
-            "speaker": "Voicemail",
-            "en": "Good morning, this is Maria Gray calling from Dilbert Furniture. This message is for Rebecca Rhodes.",
-            "vi": "Chào buổi sáng, tôi là Maria Gray gọi từ công ty Nội thất Dilbert. Lời nhắn này gửi cho cô Rebecca Rhodes."
+            "speaker": "Gallery Announcement",
+            "en": "Next Sunday marks the 20th anniversary of our art gallery. To celebrate, we'll host a temporary exhibit featuring works from the first artists who displayed here.",
+            "vi": "Chủ nhật tới đánh dấu kỷ niệm 20 năm thành lập phòng tranh của chúng tôi. Để chúc mừng, chúng tôi sẽ tổ chức một triển lãm tạm thời trưng bày tác phẩm của những nghệ sĩ đầu tiên từng triển lãm tại đây."
           },
           {
             "id": "lqt-purpose-pr2-s1",
-            "speaker": "Voicemail",
-            "en": "I need to speak with her about the number of desks she requested, and want to confirm her order before we ship her purchases.",
-            "vi": "Tôi cần trao đổi với cô ấy về số lượng bàn cô đã đặt và muốn xác nhận đơn hàng trước khi chúng tôi giao hàng."
+            "speaker": "Gallery Announcement",
+            "en": "All of their pieces have arrived, except for Lola Hay's contribution. Paintings and sculptures by Mark Rubin and others are ready.",
+            "vi": "Tất cả tác phẩm của họ đều đã được chuyển tới, ngoại trừ tác phẩm đóng góp của Lola Hay. Tranh và tượng điêu khắc của Mark Rubin cùng các nghệ sĩ khác đã sẵn sàng."
+          },
+          {
+            "id": "lqt-purpose-pr2-s2",
+            "speaker": "Gallery Announcement",
+            "en": "This afternoon I'll post an announcement about the event on our website. We're hoping for a great turnout.",
+            "vi": "Chiều nay tôi sẽ đăng thông báo về sự kiện trên trang web. Chúng tôi hy vọng sẽ đón lượng khách tham quan đông đảo."
           }
         ],
         "questions": [
           {
             "id": "lqt-purpose-pr2-q1",
             "num": 1,
-            "question": "What is the purpose of this message?",
+            "question": "Why is Lola Hay mentioned in the announcement?",
             "options": [
               {
                 "letter": "A",
-                "text": "To confirm an order"
+                "text": "She designed the gallery website announcement"
               },
               {
                 "letter": "B",
-                "text": "To order some furniture"
+                "text": "Her artwork has not arrived"
               },
               {
                 "letter": "C",
-                "text": "To ask for order information"
+                "text": "She created Mark Rubin's sculptures"
               },
               {
                 "letter": "D",
-                "text": "To inform a change"
+                "text": "Her collection opens next Sunday"
               }
             ],
-            "answer": "A",
+            "answer": "B",
             "evidenceSentenceIds": [
               "lqt-purpose-pr2-s1"
             ],
-            "explain": "Người gọi nói trực tiếp mục đích: 'want to confirm her order before we ship her purchases' → Chọn A."
+            "explain": "Câu chứa tên Lola Hay có từ khóa ngoại lệ 'except for': 'All of their pieces have arrived, except for Lola Hay's contribution' (= tác phẩm của cô ấy vẫn chưa được gửi tới) → Chọn B."
           }
         ]
       },
       {
         "id": "lqt-purpose-pr3",
         "num": 3,
-        "source": "VSTEP Owl - Đề Listening 50 - Part 1 (Câu 5)",
-        "title": "Stylista Hair Salon gọi dời lịch phỏng vấn",
-        "level": "B1–B2",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full03 - Part 1 (Câu 7)",
+        "title": "Khai mạc Liên hoan Phim Corbin lần đầu tiên",
+        "level": "B1",
         "audioUrl": "./audio/listening/lqt-purpose-pr3.m4a",
         "durationLabel": "0:30",
         "transcript": [
           {
             "id": "lqt-purpose-pr3-s0",
-            "speaker": "Voicemail",
-            "en": "This is Julie calling from the Stylista Hair Salon. I'm trying to reach Mr. Andrews concerning the interview we scheduled for this afternoon.",
-            "vi": "Tôi là Julie gọi từ Stylista Hair Salon. Tôi đang liên hệ anh Andrews về buổi phỏng vấn chúng ta đã hẹn chiều nay."
+            "speaker": "Festival Host",
+            "en": "Good afternoon. Thank you for attending the opening of the Corbin Film Festival. Although this is our first year, we hope to continue annually.",
+            "vi": "Chào buổi chiều. Cảm ơn quý vị đã tham dự lễ khai mạc Liên hoan Phim Corbin. Dù đây mới là năm đầu tiên tổ chức, chúng tôi hy vọng sẽ duy trì sự kiện hằng năm."
           },
           {
             "id": "lqt-purpose-pr3-s1",
-            "speaker": "Voicemail",
-            "en": "I'm not feeling well today, so I'm afraid I have to cancel our meeting. However, we are very interested in your application for our hairstylist position.",
-            "vi": "Hôm nay tôi không được khỏe nên rất tiếc phải hủy cuộc hẹn. Tuy nhiên, chúng tôi rất quan tâm đến hồ sơ ứng tuyển vị trí nhà tạo mẫu tóc của anh."
+            "speaker": "Festival Host",
+            "en": "Over the next three days, 20 films from different countries will be shown, including some award-winning productions.",
+            "vi": "Trong ba ngày tới, 20 bộ phim từ nhiều quốc gia sẽ được công chiếu, bao gồm một số tác phẩm từng đoạt giải thưởng."
           },
           {
             "id": "lqt-purpose-pr3-s2",
-            "speaker": "Voicemail",
-            "en": "I hope to be back in the office tomorrow, so please call my secretary and let her know if you are available to meet me tomorrow.",
-            "vi": "Tôi hy vọng ngày mai sẽ đi làm lại, nên anh hãy gọi cho thư ký của tôi để báo xem ngày mai anh có rảnh gặp tôi không nhé."
+            "speaker": "Festival Host",
+            "en": "We are also delighted to welcome the famous director Luke Norris, who will share his thoughts with the audience later today. Please enjoy the screenings and visit our lobby for refreshments anytime.",
+            "vi": "Chúng tôi cũng rất vui mừng chào đón đạo diễn nổi tiếng Luke Norris đến giao lưu cùng khán giả vào cuối ngày hôm nay. Chúc quý vị xem phim vui vẻ và có thể ghé sảnh dùng đồ ăn nhẹ bất cứ lúc nào."
           }
         ],
         "questions": [
           {
             "id": "lqt-purpose-pr3-q1",
             "num": 1,
-            "question": "What is the main purpose of the call?",
+            "question": "What does the opening announcement reveal about the festival?",
             "options": [
               {
                 "letter": "A",
-                "text": "To reschedule an interview"
+                "text": "It is making its debut"
               },
               {
                 "letter": "B",
-                "text": "To arrange a class"
+                "text": "It has run every summer before"
               },
               {
                 "letter": "C",
-                "text": "To postpone an exhibition"
+                "text": "It runs for a single day"
               },
               {
                 "letter": "D",
-                "text": "To request an application"
+                "text": "It mainly features domestic productions"
               }
             ],
             "answer": "A",
             "evidenceSentenceIds": [
-              "lqt-purpose-pr3-s1",
-              "lqt-purpose-pr3-s2"
+              "lqt-purpose-pr3-s0"
             ],
-            "explain": "Julie hủy lịch chiều nay nhưng ngay sau 'However' khẳng định vẫn rất quan tâm hồ sơ và hẹn gặp lại vào ngày mai ('meet me tomorrow') → mục đích là dời lịch phỏng vấn ('To reschedule an interview'). Chọn A."
+            "explain": "Người dẫn chương trình nói rõ 'Although this is our first year...' ('first year' = lần đầu ra mắt / 'making its debut'). Loại B (chưa tổ chức trước đây), C (kéo dài 3 ngày, không phải 1 ngày), D (phim từ nhiều quốc gia) → Chọn A."
           }
         ]
       }
@@ -353,94 +368,100 @@ window.VSTEP_LISTENING_QTYPES = [
     "name": "Dạng 02 — Hướng dẫn & Hành động yêu cầu (Instructions & Actions)",
     "frequency": "Rất cao · Trọng tâm Part 1 & thông báo công cộng",
     "targetLevel": "B1",
-    "meaning": "Dạng câu hỏi kiểm tra xem người nghe được yêu cầu / khuyên nên làm gì (đi đường nào, bấm phím nào, mang theo giấy tờ gì, gọi lại số nào...). Cực kỳ phổ biến trong các bản tin giao thông, tổng đài tự động và tin nhắn thoại dịch vụ.",
+    "meaning": "Dạng câu hỏi kiểm tra xem người nghe được yêu cầu hoặc gợi ý nên làm gì (kiểm tra lại mã QR mới, tải bản sách điện tử, đến lớp như bình thường, cài lại trình điều khiển máy in, gọi phòng vé đặt chỗ...). Đây là dạng rất dễ ăn điểm ở mức B1 nếu bắt đúng câu mệnh lệnh/đề nghị.",
     "recognition": [
-      "Thường hỏi: [[What should ... do?]], [[What does the caller ask ... to do?]], [[What is the listener asked to do?]]",
-      "Trong băng xuất hiện rõ các mẫu câu mệnh lệnh / đề nghị: [[Please remember to..., You're advised to..., If you want to..., please call me back..., Can you please...]]",
-      "Ở tổng đài tự động hoặc bản tin giao thông, băng thường liệt kê [[3–4 tình huống điều kiện 'If...']] nên cần nghe đúng điều kiện câu hỏi nhắc tới."
+      "Thường hỏi trực tiếp: [[What should ... do?]], [[What solution / alternative does ... recommend?]]",
+      "Trong băng luôn xuất hiện cụm chỉ dẫn hoặc gợi ý rất rõ: [[Please check..., Please come to..., You need to..., However, we have..., For tickets and reservations, please call...]]",
+      "Rất hay đi kèm [[tình huống sự cố ban đầu]] (mã QR cũ, hết sách giấy, hủy đi thực tế, lỗi máy in) rồi mới đưa ra [[giải pháp / hành động thay thế]] ở nửa sau đoạn nghe."
     ],
     "sampleStems": [
-      "What should drivers to ... do?",
-      "What should you do if you want to speak to ...?",
-      "What does the caller ask Ms. X to do?",
-      "What is the listener asked to do?"
+      "What should the customer do before paying?",
+      "What alternative does the librarian recommend?",
+      "What should the students do tomorrow?",
+      "What should listeners do if they want to attend?"
     ],
     "steps": [
       {
-        "title": "Bước 1: Xác định ĐÚNG đối tượng & điều kiện trong câu hỏi",
-        "desc": "Ví dụ: hỏi 'drivers to Bridgend' hay 'M4'? Hỏi 'speak to a member of staff' hay 'opening times'? Khoanh đúng điều kiện trước khi nghe."
+        "title": "Bước 1: Nắm rõ đối tượng & thời điểm hành động trong câu hỏi",
+        "desc": "Xác định ai là người phải làm (customer, students, listeners) và làm vào lúc nào ('before paying', 'tomorrow', 'if they want to attend')."
       },
       {
-        "title": "Bước 2: Bắt động từ yêu cầu (Please / You're advised / Remember to)",
-        "desc": "Hành động cần làm thường nằm ở phần nửa sau hoặc câu cuối của tin nhắn thoại ('Please call me back...', 'Please remember to bring...')."
+        "title": "Bước 2: Bắt các câu mệnh lệnh / gợi ý giải pháp ở nửa sau băng",
+        "desc": "Sau khi nêu sự cố (mã QR sai, sách đã mượn hết, nước sông dâng cao), người nói sẽ dùng 'Please...', 'However...', 'You need to...' để nêu hành động cần làm."
       },
       {
-        "title": "Bước 3: Đối chiếu từ đồng nghĩa hành động",
-        "desc": "'take Lodge Lane' = 'drive down Lodge Lane'; 'bring your card' = 'take along her card'; 'call me back' / 'call and let me know' = 'return a phone call'."
+        "title": "Bước 3: Đối chiếu từ đồng nghĩa hành động mức B1",
+        "desc": "'check the amount' ↔ 'check the total'; 'electronic version ... download it' ↔ 'download the electronic edition'; 'come to Room 12 at the usual time' ↔ 'go to class as normal'; 'box office' ↔ 'ticket office'."
       },
       {
-        "title": "Bước 4: Loại các hành động thuộc điều kiện khác",
-        "desc": "Nếu băng nói 'press 2 for opening times, press 3 to wait, dial extension to speak to staff' → chỉ chốt đúng nhánh khớp với câu hỏi."
+        "title": "Bước 4: Loại các hành động bị phủ định ('don't...') hoặc thuộc phương án cũ",
+        "desc": "Ví dụ: 'don't pay that one' (loại phương án quét mã cũ trên màn hình); 'trip to the river is cancelled' (loại phương án ra sông)."
       }
     ],
     "traps": [
-      "Bẫy ghép sai điều kiện (nhất là ở tổng đài bấm phím hoặc chỉ dẫn 2 tuyến đường khác nhau).",
-      "Bẫy nhầm hành động của NGƯỜI GỌI với hành động yêu cầu NGƯỜI NGHE làm (ví dụ: cửa hàng sẽ 'order a new speaker' nhưng yêu cầu khách hàng 'call me back'!).",
-      "Bẫy từ đồng nghĩa cực gọn: 'call back' ↔ 'return a phone call'; 'bring' ↔ 'take along'."
+      "Bẫy chọn hành động bị CẤM/HỦY: Nghe thấy 'QR code on the screen' hay 'trip to the river' nhưng quên từ phủ định 'don't pay that one' / 'is cancelled'!",
+      "Bẫy nhầm giải pháp kỹ thuật sang hành động tốn kém không được nhắc tới (ví dụ: cài lại 'printer driver' ↔ 'refresh connection software', KHÔNG phải mua máy in mới hay đổi tầng).",
+      "Bẫy nhầm tên gọi quen thuộc: 'box office' chính là phòng bán vé ('ticket office')."
     ],
     "examples": [
       {
         "id": "lqt-action-ex1",
         "num": 1,
-        "source": "VSTEP Owl - Đề Listening 35 - Part 1 (Câu 1)",
-        "title": "Bản tin giao thông hướng dẫn tuyến đường đi Bridgend",
+        "source": "Hapioclass VSTEP B1 - Đề vlu1010pmc - Part 1 (Câu 2)",
+        "title": "Kiểm tra lại mã QR trước khi thanh toán hóa đơn",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-action-ex1.m4a",
-        "durationLabel": "0:31",
+        "durationLabel": "0:27",
         "transcript": [
           {
             "id": "lqt-action-ex1-s0",
-            "speaker": "Traffic Report",
-            "en": "There’s a lorry on fire in Smith Street in Bridgend town centre. A lot of people have stopped to watch and delays are building up. You’re advised to take Lodge Lane instead.",
-            "vi": "Hiện có một xe tải đang bốc cháy trên phố Smith ở trung tâm Bridgend. Nhiều người dừng lại xem khiến ùn tắc kéo dài. Tài xế được khuyên nên đi theo đường Lodge Lane thay thế."
+            "speaker": "Cashier",
+            "en": "I've taken the dessert off your bill, so the new total is 420,000 dong.",
+            "vi": "Em đã bỏ món tráng miệng ra khỏi hóa đơn của anh rồi ạ, nên tổng tiền mới là 420.000 đồng."
           },
           {
             "id": "lqt-action-ex1-s1",
-            "speaker": "Traffic Report",
-            "en": "On the westbound carriageway of the M4, an overturned car is blocking two lanes of traffic before junction 32, that’s the turning for Bridgend. Police advise drivers to turn off at junction 31 for an alternative route to avoid delays...",
-            "vi": "Trên chiều đi về phía tây của cao tốc M4, một xe bị lật đang chắn hai làn trước nút giao 32 (lối rẽ vào Bridgend). Cảnh sát khuyên tài xế rẽ ra ở nút giao 31 để tránh ùn tắc..."
+            "speaker": "Customer",
+            "en": "But the QR code on the screen still says 480,000.",
+            "vi": "Nhưng mã QR trên màn hình vẫn hiện 480.000 đồng."
+          },
+          {
+            "id": "lqt-action-ex1-s2",
+            "speaker": "Cashier",
+            "en": "Oh, don't pay that one. It's the old bill. I'll make a new code for you. Please check the amount before you confirm.",
+            "vi": "Ồ, anh đừng thanh toán mã đó nhé. Đó là hóa đơn cũ. Em sẽ tạo mã mới cho anh. Anh vui lòng kiểm tra số tiền trước khi xác nhận ạ."
           }
         ],
         "questions": [
           {
             "id": "lqt-action-ex1-q1",
             "num": 1,
-            "question": "What should drivers to Bridgend do?",
+            "question": "What should the customer do before paying?",
             "options": [
               {
                 "letter": "A",
-                "text": "drive down Lodge Lane"
+                "text": "Pay the higher amount first"
               },
               {
                 "letter": "B",
-                "text": "turn off at junction 32"
+                "text": "Check the total on a new code"
               },
               {
                 "letter": "C",
-                "text": "drive down Smith Street"
+                "text": "Ask for the dessert to be added back"
               },
               {
                 "letter": "D",
-                "text": "cancel the drive"
+                "text": "Pay using the code on the screen"
               }
             ],
-            "answer": "A",
+            "answer": "B",
             "evidenceSentenceIds": [
-              "lqt-action-ex1-s0"
+              "lqt-action-ex1-s2"
             ],
             "analysisSteps": [
-              "Bước 1 (Bắt lời khuyên ngay câu 3): 'You're advised to take Lodge Lane instead' ↔ 'drive down Lodge Lane' (A).",
-              "Bước 2 (Loại bẫy B & C): Phố Smith (C) đang có xe tải cháy bị tắc; còn cao tốc M4 cảnh sát khuyên rẽ ở junction 31 (KHÔNG phải 32 — loại B) → Chọn A."
+              "Bước 1 (Loại hành động bị phủ định): Thu ngân nói rõ 'don't pay that one. It's the old bill' → loại ngay A (trả số tiền cao hơn) và D (dùng mã cũ trên màn hình).",
+              "Bước 2 (Bắt câu đề nghị ở cuối): 'I'll make a new code for you. Please check the amount before you confirm.' ('amount' = 'total') → Chọn B."
             ]
           }
         ]
@@ -448,61 +469,62 @@ window.VSTEP_LISTENING_QTYPES = [
       {
         "id": "lqt-action-ex2",
         "num": 2,
-        "source": "VSTEP Owl - Đề Listening 35 - Part 1 (Câu 7)",
-        "title": "Hướng dẫn bấm phím tổng đài tự động Bảo tàng Putney",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full01 - Part 1 (Câu 7)",
+        "title": "Thủ thư gợi ý cách mượn giáo trình bản điện tử",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-action-ex2.m4a",
-        "durationLabel": "0:30",
+        "durationLabel": "0:24",
         "transcript": [
           {
             "id": "lqt-action-ex2-s0",
-            "speaker": "Automated Menu",
-            "en": "Thank you for calling the Putney Museum. I’m afraid all our telephonists are busy at the moment.",
-            "vi": "Cảm ơn quý khách đã gọi tới Bảo tàng Putney. Rất tiếc toàn bộ tổng đài viên hiện đang bận."
+            "speaker": "Librarian",
+            "en": "I'm sorry, but all the printed copies of that textbook are currently checked out.",
+            "vi": "Tôi rất tiếc, nhưng tất cả bản in giấy của cuốn giáo trình đó hiện đã được mượn hết."
           },
           {
             "id": "lqt-action-ex2-s1",
-            "speaker": "Automated Menu",
-            "en": "If you want to wait you should press 3 after the short tone and your call will be stacked. If you have an enquiry about opening times, you can hear a recorded message by pressing 2 after the short tone.",
-            "vi": "Nếu muốn chờ, hãy bấm phím 3 sau tiếng bíp ngắn. Nếu muốn hỏi giờ mở cửa, hãy bấm phím 2 để nghe bản ghi âm."
+            "speaker": "Librarian",
+            "en": "However, we have an electronic version available on our online system. You can access it with your student account.",
+            "vi": "Tuy nhiên, chúng tôi có bản điện tử sẵn trên hệ thống trực tuyến. Bạn có thể truy cập bằng tài khoản sinh viên của mình."
           },
           {
             "id": "lqt-action-ex2-s2",
-            "speaker": "Automated Menu",
-            "en": "If you want to speak to a member of staff and you know their extension, you can dial their number after the short tone. If you want to leave a message, please speak after the long tone.",
-            "vi": "Nếu muốn nói chuyện với một nhân viên và đã biết số máy lẻ, hãy bấm số máy lẻ sau tiếng bíp ngắn. Nếu muốn để lại lời nhắn, hãy nói sau tiếng bíp dài."
+            "speaker": "Librarian",
+            "en": "Just log in to the library website, search for the title, and download it. The e-book is free for all registered students.",
+            "vi": "Chỉ cần đăng nhập vào trang web thư viện, tìm tên sách và tải xuống. Sách điện tử miễn phí cho tất cả sinh viên đã đăng ký."
           }
         ],
         "questions": [
           {
             "id": "lqt-action-ex2-q1",
             "num": 1,
-            "question": "What should you do if you want to speak to a member of staff?",
+            "question": "What alternative does the librarian recommend?",
             "options": [
               {
                 "letter": "A",
-                "text": "press 3"
+                "text": "Wait for printed stock next week."
               },
               {
                 "letter": "B",
-                "text": "press 2"
+                "text": "Purchase it from the campus shop."
               },
               {
                 "letter": "C",
-                "text": "speak after the tone"
+                "text": "Borrow another student's physical copy."
               },
               {
                 "letter": "D",
-                "text": "dial his extension"
+                "text": "Download the library's electronic edition."
               }
             ],
             "answer": "D",
             "evidenceSentenceIds": [
+              "lqt-action-ex2-s1",
               "lqt-action-ex2-s2"
             ],
             "analysisSteps": [
-              "Bước 1 (Chờ đúng điều kiện 'speak to a member of staff'): Bỏ qua 'press 3' (chờ máy — A) và 'press 2' (giờ mở cửa — B).",
-              "Bước 2 (Khớp vế điều kiện số 3): 'If you want to speak to a member of staff and you know their extension, you can dial their number' → Chọn D."
+              "Bước 1 (Bắt từ chuyển ý 'However'): Sách giấy đã mượn hết ('checked out'), ngay sau 'However' là phương án thay thế: 'an electronic version available on our online system'.",
+              "Bước 2 (Khớp hành động hướng dẫn): 'search for the title, and download it' ↔ 'Download the library's electronic edition' → Chọn D."
             ]
           }
         ]
@@ -512,159 +534,177 @@ window.VSTEP_LISTENING_QTYPES = [
       {
         "id": "lqt-action-pr1",
         "num": 1,
-        "source": "VSTEP Owl - Đề Listening 50 - Part 1 (Câu 1)",
-        "title": "Phòng khám Village Clinic nhắc lịch hẹn cô Cook",
+        "source": "Hapioclass VSTEP B1 - Đề vlu1010pmc - Part 1 (Câu 7)",
+        "title": "Thông báo hủy chuyến đi thực tế ở sông do nước dâng",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-action-pr1.m4a",
-        "durationLabel": "0:17",
+        "durationLabel": "0:26",
         "transcript": [
           {
             "id": "lqt-action-pr1-s0",
-            "speaker": "Voicemail",
-            "en": "Hi, Ms. Cook. This is the Village Clinic calling to remind you about your appointment on Thursday at 4 o'clock.",
-            "vi": "Chào cô Cook. Đây là Phòng khám Village gọi để nhắc cô về lịch hẹn vào 4 giờ chiều thứ Năm."
+            "speaker": "Lecturer",
+            "en": "Tomorrow's trip to the river is cancelled because the water is still too high.",
+            "vi": "Chuyến đi thực tế ra sông ngày mai bị hủy vì mực nước vẫn còn quá cao."
           },
           {
             "id": "lqt-action-pr1-s1",
-            "speaker": "Voicemail",
-            "en": "Please remember to bring your medical insurance card when you come for your appointment.",
-            "vi": "Vui lòng nhớ mang theo thẻ bảo hiểm y tế khi cô đến khám nhé."
+            "speaker": "Student",
+            "en": "Oh no. So will we go to the river on Friday instead?",
+            "vi": "Ôi không. Vậy chúng ta sẽ chuyển sang đi ra sông vào thứ Sáu ạ?"
+          },
+          {
+            "id": "lqt-action-pr1-s2",
+            "speaker": "Lecturer",
+            "en": "Maybe, if the water goes down by then. But tomorrow, please come to Room 12 at the usual time. We'll practice with last year's data.",
+            "vi": "Có thể, nếu đến lúc đó nước rút. Nhưng ngày mai, các em vui lòng đến Phòng 12 đúng giờ như thường lệ. Chúng ta sẽ thực hành với dữ liệu năm ngoái."
           }
         ],
         "questions": [
           {
             "id": "lqt-action-pr1-q1",
             "num": 1,
-            "question": "What does the caller ask Ms. Cook to do?",
+            "question": "What should the students do tomorrow?",
             "options": [
               {
                 "letter": "A",
-                "text": "Take along her medical insurance card"
+                "text": "Meet at the river in the morning"
               },
               {
                 "letter": "B",
-                "text": "Make an appointment"
+                "text": "Go to class as normal"
               },
               {
                 "letter": "C",
-                "text": "Call the receptionist"
+                "text": "Stay at home and wait for news"
               },
               {
                 "letter": "D",
-                "text": "Drive his car to the clinic"
+                "text": "Collect new data from the river"
               }
             ],
-            "answer": "A",
+            "answer": "B",
             "evidenceSentenceIds": [
-              "lqt-action-pr1-s1"
+              "lqt-action-pr1-s2"
             ],
-            "explain": "Câu yêu cầu ở cuối đoạn: 'Please remember to bring your medical insurance card' ('bring' = 'take along') → Chọn A."
+            "explain": "Chuyến ra sông bị hủy (loại A, D); giảng viên dặn rõ cho ngày mai: 'please come to Room 12 at the usual time' (= đến lớp học như bình thường / Go to class as normal) → Chọn B."
           }
         ]
       },
       {
         "id": "lqt-action-pr2",
         "num": 2,
-        "source": "VSTEP Owl - Đề Listening 50 - Part 1 (Câu 3)",
-        "title": "Tiệm sửa điện thoại Jones Mobile cập nhật tình trạng máy",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full01 - Part 1 (Câu 3)",
+        "title": "Nhân viên IT hướng dẫn khắc phục lỗi kết nối máy in",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-action-pr2.m4a",
-        "durationLabel": "0:24",
+        "durationLabel": "0:23",
         "transcript": [
           {
             "id": "lqt-action-pr2-s0",
-            "speaker": "Voicemail",
-            "en": "Hello, this is Jenny Jones from Jones Mobile Repairs. I'm calling to give you an update on the repair of your mobile phone. Unfortunately, we will have to replace the speaker in your phone.",
-            "vi": "Xin chào, tôi là Jenny Jones từ tiệm sửa điện thoại Jones Mobile. Tôi gọi để cập nhật tình trạng sửa máy của anh/chị. Rất tiếc chúng tôi sẽ phải thay loa điện thoại."
+            "speaker": "IT Support",
+            "en": "Okay, I understand the problem. Your computer cannot connect to the printer on the second floor. Don't worry, this is a common issue.",
+            "vi": "Được rồi, tôi hiểu vấn đề rồi. Máy tính của bạn không thể kết nối với máy in ở tầng hai. Đừng lo, đây là lỗi thường gặp thôi."
           },
           {
             "id": "lqt-action-pr2-s1",
-            "speaker": "Voicemail",
-            "en": "Please call me back at 555-1947 to let me know if you want me to order a new speaker.",
-            "vi": "Vui lòng gọi lại cho tôi theo số 555-1947 để báo xem anh/chị có muốn tôi đặt loa mới không nhé."
+            "speaker": "IT Support",
+            "en": "You need to remove the old printer driver first. Then go to our company website, download the new driver, and install it.",
+            "vi": "Trước tiên bạn cần gỡ trình điều khiển máy in cũ ra. Sau đó vào trang web công ty, tải trình điều khiển mới về và cài đặt."
+          },
+          {
+            "id": "lqt-action-pr2-s2",
+            "speaker": "IT Support",
+            "en": "After that, restart your computer. It should work.",
+            "vi": "Sau đó hãy khởi động lại máy tính. Máy in sẽ hoạt động lại bình thường."
           }
         ],
         "questions": [
           {
             "id": "lqt-action-pr2-q1",
             "num": 1,
-            "question": "What is the listener asked to do?",
+            "question": "What solution does the IT worker recommend?",
             "options": [
               {
                 "letter": "A",
-                "text": "Order a new phone"
+                "text": "Purchase a newer printing machine"
               },
               {
                 "letter": "B",
-                "text": "Call back"
+                "text": "Relocate the computer beside the printer"
               },
               {
                 "letter": "C",
-                "text": "Go to the office"
+                "text": "Use another floor’s printing equipment"
               },
               {
                 "letter": "D",
-                "text": "Replace the speaker"
+                "text": "Refresh the printer’s connection software"
               }
             ],
-            "answer": "B",
+            "answer": "D",
             "evidenceSentenceIds": [
               "lqt-action-pr2-s1"
             ],
-            "explain": "Câu mệnh lệnh trực tiếp cho người nghe: 'Please call me back at 555-1947'. Việc 'replace the speaker' hay 'order a new speaker' là việc của cửa hàng → Chọn B."
+            "explain": "Nhân viên IT hướng dẫn gỡ 'old printer driver', tải và cài 'new driver' — đây chính là cập nhật/làm mới phần mềm kết nối máy in ('Refresh the printer's connection software') → Chọn D."
           }
         ]
       },
       {
         "id": "lqt-action-pr3",
         "num": 3,
-        "source": "VSTEP Owl - Đề Listening 50 - Part 1 (Câu 6)",
-        "title": "Romy Office Rentals báo lỗi giao máy photocopy cho cô Kim",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full04 - Part 1 (Câu 1)",
+        "title": "Hướng dẫn đặt vé buổi hòa nhạc nghệ sĩ vĩ cầm Wan-Chul Shin",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-action-pr3.m4a",
-        "durationLabel": "0:23",
+        "durationLabel": "0:33",
         "transcript": [
           {
             "id": "lqt-action-pr3-s0",
-            "speaker": "Voicemail",
-            "en": "Hello, Ms. Kim. This is Joe Wang from Romy Office Rentals. I'm calling because we won't be able to meet the delivery date. Our salesperson made a mistake and ordered a different photocopier from what you requested.",
-            "vi": "Chào cô Kim. Tôi là Joe Wang từ công ty Romy Office Rentals. Tôi gọi vì chúng tôi không thể giao đúng hẹn. Nhân viên bán hàng đã đặt nhầm mẫu máy photocopy khác với yêu cầu của cô."
+            "speaker": "Radio Ad",
+            "en": "Join us at the Suarez Performing Arts Center for a special concert by violinist Wan-Chul Shin. He will play both classical masterpieces and contemporary works with the San Bernardo Symphony Orchestra.",
+            "vi": "Hãy đến với Trung tâm Nghệ thuật Biểu diễn Suarez để thưởng thức buổi hòa nhạc đặc biệt của nghệ sĩ vĩ cầm Wan-Chul Shin. Ông sẽ biểu diễn cả các kiệt tác cổ điển lẫn tác phẩm đương đại cùng Dàn nhạc Giao hưởng San Bernardo."
           },
           {
             "id": "lqt-action-pr3-s1",
-            "speaker": "Voicemail",
-            "en": "If we rush, we could deliver it to you by Friday night. Can you please call and let me know if someone will be there in your office? Thanks.",
-            "vi": "Nếu đẩy nhanh tiến độ, chúng tôi có thể giao vào tối thứ Sáu. Cô vui lòng gọi lại cho tôi biết liệu có ai ở văn phòng lúc đó không nhé? Cảm ơn."
+            "speaker": "Radio Ad",
+            "en": "Doors open at 7:20 p.m. tomorrow, April 9th, and recordings of his performances will be sold afterward.",
+            "vi": "Cửa mở lúc 7 giờ 20 tối mai, ngày 9 tháng 4, và các bản thu âm buổi diễn sẽ được bày bán sau chương trình."
+          },
+          {
+            "id": "lqt-action-pr3-s2",
+            "speaker": "Radio Ad",
+            "en": "For tickets and reservations, please call the box office at 555-7219. Don't miss this one-night-only event.",
+            "vi": "Để mua vé và đặt chỗ, vui lòng gọi phòng vé theo số 555-7219. Đừng bỏ lỡ sự kiện chỉ diễn ra một đêm duy nhất này."
           }
         ],
         "questions": [
           {
             "id": "lqt-action-pr3-q1",
             "num": 1,
-            "question": "What is Ms. Kim asked to do?",
+            "question": "What should listeners do if they want to attend?",
             "options": [
               {
                 "letter": "A",
-                "text": "Return a phone call"
+                "text": "Purchase recordings before the performance"
               },
               {
                 "letter": "B",
-                "text": "Deliver a printer"
+                "text": "Reserve seats through the ticket office"
               },
               {
                 "letter": "C",
-                "text": "Meet him on Friday"
+                "text": "Apply to join the accompanying orchestra"
               },
               {
                 "letter": "D",
-                "text": "Change the order"
+                "text": "Request directions to the arts center"
               }
             ],
-            "answer": "A",
+            "answer": "B",
             "evidenceSentenceIds": [
-              "lqt-action-pr3-s1"
+              "lqt-action-pr3-s2"
             ],
-            "explain": "Câu đề nghị ở cuối: 'Can you please call and let me know...' (= gọi điện lại / Return a phone call) → Chọn A."
+            "explain": "Câu hướng dẫn đặt vé nằm ở cuối đoạn: 'For tickets and reservations, please call the box office' ('box office' = 'ticket office'). Lưu ý bản thu âm bán SAU buổi diễn ('afterward' → loại A) → Chọn B."
           }
         ]
       }
@@ -676,102 +716,101 @@ window.VSTEP_LISTENING_QTYPES = [
     "shortName": "Chi tiết & Bẫy đổi ý",
     "name": "Dạng 03 — Thông tin chi tiết & Bẫy đổi ý (Details & Distractors)",
     "frequency": "Cao nhất · Chiếm ~35% toàn bài thi Listening",
-    "targetLevel": "B1 – B2",
-    "meaning": "Dạng câu hỏi kiểm tra khả năng bắt chính xác một chi tiết cụ thể (thời tiết vào đúng mốc giờ hỏi, nguyên liệu bắt buộc, tình trạng thực tế của món hàng, con số phần trăm...) giữa rất nhiều yếu tố gây nhiễu được nhắc cùng lúc.",
+    "targetLevel": "B1",
+    "meaning": "Dạng câu hỏi kiểm tra khả năng bắt đúng một thông tin cụ thể (mức giá hiện tại, hoạt động buổi chiều, khoản phụ phí trả phòng muộn, chủ đề nghiên cứu, điều kiện thời tiết...) giữa 2–3 thông tin gây nhiễu cùng loại được nhắc tới trong đoạn nghe.",
     "recognition": [
-      "Câu hỏi luôn gắn kèm [[từ giới hạn phạm vi]] rất chặt: [[when the festival starts]], [[in ALL today's recipes]], [[for the race]], [[decreasing percentage]].",
-      "Trong băng thường nhắc đủ [[3–4 đáp án]] (nắng – mây – mưa, cà chua – khoai tây – bắp cải – hành tây) nhưng chỉ 1 đáp án khớp điều kiện giới hạn.",
-      "Chú ý các cặp số dễ nghe nhầm: [[17% (seventeen) vs 70% (seventy)]], [[15 vs 50]], [[13 vs 30]]."
+      "Câu hỏi luôn gắn kèm [[từ giới hạn phạm vi]] rất rõ: [[current price of red apples per kilo]], [[afternoon activity]], [[late checkout]], [[Professor Donner investigate]], [[better choice than the umbrella]].",
+      "Trong băng thường nhắc [[nhiều mức giá / nhiều khung giờ / nhiều chi tiết]] cùng lúc (ví dụ: 3 bảng táo xanh, 2.50 bảng táo đỏ, 4 bảng túi đóng sẵn; hoặc lịch buổi sáng vs buổi chiều).",
+      "Đáp án đúng thường được diễn đạt lại bằng [[cụm danh từ ngắn gọn]]: [[100,000 dong for each extra hour ↔ time-based surcharge]], [[how stars are created ↔ birth of stars]], [[work on action plans ↔ develop practical plans]]."
     ],
     "sampleStems": [
-      "What will the weather be like when the festival starts?",
-      "Which vegetable is used in all today's recipes?",
-      "What has the man sent back to the company?",
-      "What is the decreasing percentage of ...?"
+      "What is the current price of red apples per kilo?",
+      "What afternoon activity is planned for seminar participants?",
+      "What consequence follows a late checkout?",
+      "Which topic did Professor Donner investigate?"
     ],
     "steps": [
       {
         "title": "Bước 1: Gạch chân TỪ GIỚI HẠN trong câu hỏi",
-        "desc": "Ví dụ: 'when the festival STARTS' (thứ Bảy, không phải Chủ nhật!), 'in ALL recipes' (nguyên liệu thiết yếu trong mọi món), 'for the RACE tomorrow morning' (sáng mai, không phải cuối tuần!)."
+        "desc": "Xác định chính xác thứ câu hỏi cần: 'RED apples per kilo' (không phải táo xanh hay túi đóng sẵn), 'AFTERNOON activity' (không phải buổi sáng!), 'late checkout' (phí tính theo giờ)."
       },
       {
-        "title": "Bước 2: Soi kỹ trọng âm ở câu số liệu (-teen vs -ty)",
-        "desc": "'sevenTEEN' nhấn mạnh âm cuối và kéo dài âm /iːn/; 'SEventy' nhấn âm đầu và kết thúc ngắn gọn /ti/."
+        "title": "Bước 2: Ghi chú nhanh khi băng liệt kê nhiều con số / khung giờ",
+        "desc": "Khi nghe nhiều số liệu hoặc lịch trình liên tiếp, tách nhanh cặp [Đối tượng — Thông tin]: '£3 → green', '£2.50 → red', '£4 → bag'; 'morning → presentations + panel', 'afternoon → small groups / action plans'."
       },
       {
-        "title": "Bước 3: Bắt câu đảo chiều ('although...', 'but when I switched it on...')",
-        "desc": "Món đồ nhìn bên ngoài không hỏng ('didn't look damaged') NHƯNG bật lên không nóng ('didn't heat up') → thực chất là BỊ HỎNG!"
+        "title": "Bước 3: Bắt các tín hiệu đổi ý & đính chính",
+        "desc": "Các cụm như 'That's for the green ones...', 'In the afternoon...', 'It'll get very windy after three o'clock...' chính là nơi đáp án thật xuất hiện."
       },
       {
-        "title": "Bước 4: Chốt đáp án đúng điều kiện thay vì từ nghe thấy cuối cùng",
-        "desc": "Không phải lúc nào thông tin cuối băng cũng là đáp án (như bản tin thời tiết nói thứ Bảy nắng, Chủ nhật mưa — nếu hỏi lúc khai mạc thứ Bảy thì phải chọn NẮNG!)."
+        "title": "Bước 4: Chuyển nhanh từ lời nói đời thường sang từ khóa đáp án",
+        "desc": "'for each extra hour' = 'time-based surcharge'; 'how stars are created' = 'processes behind the birth of stars'; 'very windy after three o'clock' = 'afternoon wind'."
       }
     ],
     "traps": [
-      "Bẫy sai mốc thời gian trong dự báo thời tiết (hỏi lúc bắt đầu thứ Bảy nhưng học sinh lại nhớ trời mưa ở Chủ nhật).",
-      "Bẫy nghĩa ẩn của lỗi hỏng hóc: 'didn't look damaged' (trông không xước vỡ) nhưng 'didn't heat up' (không làm nóng được) → vẫn là 'a damaged iron'!",
-      "Bẫy đồng âm số đếm: 7% / 17% / 70%."
+      "Bẫy ghép sai đối tượng — giá tiền: Nghe thấy '3 pounds' ngay đầu nhưng đó là giá táo XANH ('green ones'), còn táo ĐỎ đã giảm xuống '2.50'!",
+      "Bẫy sai khung giờ (Morning vs Afternoon): Hội thảo có 'presentations' và 'panel discussions' vào BUỔI SÁNG, còn câu hỏi hỏi hoạt động BUỔI CHIỀU!",
+      "Bẫy suy diễn quá đà: Trả phòng muộn bị tính '100,000 dong for each extra hour' (tính theo giờ), KHÔNG phải tính thêm cả 1 đêm hay mất tiền cọc."
     ],
     "examples": [
       {
         "id": "lqt-detail-ex1",
         "num": 1,
-        "source": "VSTEP Owl - Đề Listening 20 - Part 1 (Câu 2)",
-        "title": "Dự báo thời tiết lễ hội âm nhạc cuối tuần",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full01 - Part 1 (Câu 2)",
+        "title": "Hỏi giá táo đỏ theo cân tại cửa hàng trái cây",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-detail-ex1.m4a",
-        "durationLabel": "0:33",
+        "durationLabel": "0:26",
         "transcript": [
           {
             "id": "lqt-detail-ex1-s0",
-            "speaker": "Weather Forecast",
-            "en": "And now for the weather forecast for this Saturday and Sunday. People heading to the music festival starting on Saturday on the South coast should be prepared for different conditions over the next two days.",
-            "vi": "Và sau đây là dự báo thời tiết cho thứ Bảy và Chủ nhật tuần này. Khán giả đến lễ hội âm nhạc khai mạc vào thứ Bảy tại bờ biển phía Nam nên chuẩn bị cho thời tiết thay đổi trong hai ngày tới."
+            "speaker": "Customer",
+            "en": "How much are the red apples today? The sign still says three pounds a kilo.",
+            "vi": "Hôm nay táo đỏ bao nhiêu tiền vậy? Biển giá vẫn ghi 3 bảng một cân."
           },
           {
             "id": "lqt-detail-ex1-s1",
-            "speaker": "Weather Forecast",
-            "en": "Saturday will bring bright sunshine but cool temperatures for this time of year.",
-            "vi": "Thứ Bảy trời sẽ nắng rực rỡ nhưng nhiệt độ mát mẻ so với thời điểm này trong năm."
+            "speaker": "Seller",
+            "en": "That's for the green ones. The red apples went down to two fifty this morning. There's also a four-pound bag by the door if you'd rather take it home ready-packed.",
+            "vi": "Đó là giá của táo xanh ạ. Táo đỏ sáng nay đã giảm xuống còn 2 bảng 50 rồi. Ngoài ra còn có túi 4 bảng ngay cạnh cửa nếu anh muốn mua loại đóng sẵn."
           },
           {
             "id": "lqt-detail-ex1-s2",
-            "speaker": "Weather Forecast",
-            "en": "Overnight, however, clouds are expected to move in and Sunday will see dull skies bringing a further drop in temperatures, and there will be a good chance of rain later on.",
-            "vi": "Tuy nhiên qua đêm mây sẽ kéo đến và Chủ nhật bầu trời u ám, nhiệt độ giảm thêm cùng khả năng cao có mưa về sau."
+            "speaker": "Customer",
+            "en": "I'll pick a kilo of red ones myself, thanks.",
+            "vi": "Tôi sẽ tự chọn một cân táo đỏ, cảm ơn nhé."
           }
         ],
         "questions": [
           {
             "id": "lqt-detail-ex1-q1",
             "num": 1,
-            "question": "What will the weather be like when the festival starts?",
+            "question": "What is the current price of red apples per kilo?",
             "options": [
               {
                 "letter": "A",
-                "text": "sunny"
+                "text": "Two pounds fifty"
               },
               {
                 "letter": "B",
-                "text": "cloudy"
+                "text": "Three pounds"
               },
               {
                 "letter": "C",
-                "text": "rainy"
+                "text": "Four pounds"
               },
               {
                 "letter": "D",
-                "text": "rainy and cloudy"
+                "text": "Three pounds fifty"
               }
             ],
             "answer": "A",
             "evidenceSentenceIds": [
-              "lqt-detail-ex1-s0",
               "lqt-detail-ex1-s1"
             ],
             "analysisSteps": [
-              "Bước 1 (Khoanh mốc thời gian): 'festival starting on Saturday' → chỉ xét thời tiết ngày THỨ BẢY.",
-              "Bước 2 (Khớp câu 2): 'Saturday will bring bright sunshine' (= sunny). Mây (cloudy) và mưa (rainy) là vào đêm và ngày Chủ nhật → Chọn A."
+              "Bước 1 (Tách 3 mức giá nhắc trong băng): £3 là của táo xanh ('green ones' → loại B); £4 là của túi đóng sẵn ('ready-packed bag' → loại C).",
+              "Bước 2 (Khớp đúng táo đỏ): 'The red apples went down to two fifty this morning' = Two pounds fifty → Chọn A."
             ]
           }
         ]
@@ -779,61 +818,61 @@ window.VSTEP_LISTENING_QTYPES = [
       {
         "id": "lqt-detail-ex2",
         "num": 2,
-        "source": "VSTEP Owl - Đề Listening 20 - Part 1 (Câu 5)",
-        "title": "Chương trình nấu ăn sinh viên ngon – bổ – rẻ",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full03 - Part 1 (Câu 5)",
+        "title": "Lịch trình buổi chiều của hội thảo Quản lý Dự án",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-detail-ex2.m4a",
-        "durationLabel": "0:34",
+        "durationLabel": "0:31",
         "transcript": [
           {
             "id": "lqt-detail-ex2-s0",
-            "speaker": "Chef",
-            "en": "On today’s student cookery programme, I’m going to show you how to make some really cheap and healthy meals. Forget about opening tins and think fresh!",
-            "vi": "Trong chương trình nấu ăn sinh viên hôm nay, tôi sẽ hướng dẫn các bạn làm vài món vừa rẻ vừa lành mạnh. Hãy quên đồ hộp đi và dùng nguyên liệu tươi nhé!"
+            "speaker": "Organizer",
+            "en": "Hello, and welcome to our annual two-day seminar on project management. This year we'll focus on planning and implementation on the first day and evaluation on the second.",
+            "vi": "Xin chào và chào mừng quý vị đến với hội thảo thường niên kéo dài hai ngày về quản lý dự án. Năm nay chúng ta sẽ tập trung vào lập kế hoạch và triển khai trong ngày đầu, và đánh giá trong ngày thứ hai."
           },
           {
             "id": "lqt-detail-ex2-s1",
-            "speaker": "Chef",
-            "en": "You can do wonderful things with tomatoes, potatoes – and I don’t mean chips or fries – even cabbage, yes cabbage rolls filled with tasty rice and herbs.",
-            "vi": "Các bạn có thể làm nhiều món tuyệt vời từ cà chua, khoai tây – không phải khoai tây chiên đâu nhé – thậm chí cả bắp cải cuộn cơm và thảo mộc thơm ngon."
+            "speaker": "Organizer",
+            "en": "Each morning begins with presentations by skilled project managers, followed by panel discussions.",
+            "vi": "Mỗi buổi sáng sẽ bắt đầu bằng phần trình bày của các quản lý dự án giàu kinh nghiệm, tiếp theo là các phiên thảo luận tọa đàm."
           },
           {
             "id": "lqt-detail-ex2-s2",
-            "speaker": "Chef",
-            "en": "And the essential vegetable in all my recipes is the ordinary onion, red or white or brown colour doesn’t matter. First of all, you need a sharp knife. So watch carefully and off we go.",
-            "vi": "Và loại rau củ thiết yếu có mặt trong TẤT CẢ các công thức của tôi là hành tây thông thường, màu đỏ, trắng hay vàng đều được. Trước tiên bạn cần một con dao sắc. Hãy xem kỹ và bắt đầu thôi."
+            "speaker": "Organizer",
+            "en": "In the afternoon, participants will join small groups to work on action plans. Now, my assistant is handing out information packets with the full details.",
+            "vi": "Vào buổi chiều, người tham dự sẽ chia thành các nhóm nhỏ để xây dựng kế hoạch hành động. Bây giờ trợ lý của tôi đang phát tài liệu thông tin chi tiết đầy đủ."
           }
         ],
         "questions": [
           {
             "id": "lqt-detail-ex2-q1",
             "num": 1,
-            "question": "Which vegetable is used in all today's recipes?",
+            "question": "What afternoon activity is planned for seminar participants?",
             "options": [
               {
                 "letter": "A",
-                "text": "tomatoes"
+                "text": "Repeat the earlier speaker sessions"
               },
               {
                 "letter": "B",
-                "text": "potatoes"
+                "text": "Develop practical plans in small teams"
               },
               {
                 "letter": "C",
-                "text": "cabbage"
+                "text": "Attend another expert panel discussion"
               },
               {
                 "letter": "D",
-                "text": "onion"
+                "text": "Complete an individual written assessment"
               }
             ],
-            "answer": "D",
+            "answer": "B",
             "evidenceSentenceIds": [
               "lqt-detail-ex2-s2"
             ],
             "analysisSteps": [
-              "Bước 1 (Bỏ qua danh sách gợi ý chung): Đầu bếp nhắc lần lượt tomatoes (A), potatoes (B), cabbage (C) chỉ như các ví dụ có thể chế biến.",
-              "Bước 2 (Bắt từ khóa 'essential ... in all my recipes'): 'the essential vegetable in all my recipes is the ordinary onion' → Chọn D."
+              "Bước 1 (Loại lịch buổi sáng): 'presentations' (A) và 'panel discussions' (C) diễn ra vào BUỔI SÁNG ('Each morning...').",
+              "Bước 2 (Chờ mốc 'In the afternoon'): 'participants will join small groups to work on action plans' ↔ 'Develop practical plans in small teams' → Chọn B."
             ]
           }
         ]
@@ -843,171 +882,183 @@ window.VSTEP_LISTENING_QTYPES = [
       {
         "id": "lqt-detail-pr1",
         "num": 1,
-        "source": "VSTEP Owl - Đề Listening 20 - Part 1 (Câu 3)",
-        "title": "Khách hàng gửi trả chiếc bàn là bị hỏng",
-        "level": "B1–B2",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full01 - Part 1 (Câu 5)",
+        "title": "Thông báo quy định trả phòng muộn của khách sạn",
+        "level": "B1",
         "audioUrl": "./audio/listening/lqt-detail-pr1.m4a",
-        "durationLabel": "0:33",
+        "durationLabel": "0:24",
         "transcript": [
           {
             "id": "lqt-detail-pr1-s0",
-            "speaker": "Voicemail",
-            "en": "Hello. My name’s John Masters. This is a message for the person I spoke to yesterday in Customer Services. You asked me to return the iron I bought from you in its box.",
-            "vi": "Xin chào, tôi là John Masters. Lời nhắn này gửi tới nhân viên Chăm sóc Khách hàng tôi đã nói chuyện hôm qua. Bạn yêu cầu tôi gửi trả chiếc bàn là tôi mua kèm hộp của nó."
+            "speaker": "Hotel Reception",
+            "en": "Dear guests, a friendly reminder about our checkout policy. Please leave your room before 12 noon.",
+            "vi": "Kính thưa quý khách, xin trân trọng nhắc lại quy định trả phòng của khách sạn. Quý khách vui lòng trả phòng trước 12 giờ trưa."
           },
           {
             "id": "lqt-detail-pr1-s1",
-            "speaker": "Voicemail",
-            "en": "I’ve done this, although as I mentioned to you the box was badly damaged when it arrived. Anyway, that’s not the problem and the iron didn’t look damaged at all. But when I switched it on, it didn’t heat up.",
-            "vi": "Tôi đã gửi rồi, dù như tôi đã nói chiếc hộp bị hư hỏng nặng lúc giao tới. Dù sao đó không phải vấn đề chính và chiếc bàn là trông hoàn toàn không bị móp méo. Nhưng khi tôi bật lên, nó không hề nóng."
+            "speaker": "Hotel Reception",
+            "en": "If you wish to stay longer, there is an additional charge of 100,000 dong for each extra hour. The latest checkout time is 3 p.m.",
+            "vi": "Nếu quý khách muốn ở thêm, khách sạn sẽ tính phụ phí 100.000 đồng cho mỗi giờ phát sinh. Thời gian trả phòng muộn nhất là 3 giờ chiều."
           },
           {
             "id": "lqt-detail-pr1-s2",
-            "speaker": "Voicemail",
-            "en": "My order reference is 01376XB. I hope you’ll replace the iron as soon as possible. Thank you.",
-            "vi": "Mã đơn hàng của tôi là 01376XB. Tôi hy vọng công ty sẽ đổi chiếc bàn là mới sớm nhất có thể. Cảm ơn."
+            "speaker": "Hotel Reception",
+            "en": "Please return your room key at the reception when you leave.",
+            "vi": "Vui lòng gửi lại chìa khóa phòng tại quầy lễ tân khi quý khách rời đi."
           }
         ],
         "questions": [
           {
             "id": "lqt-detail-pr1-q1",
             "num": 1,
-            "question": "What has the man sent back to the company?",
+            "question": "What consequence follows a late checkout?",
             "options": [
               {
                 "letter": "A",
-                "text": "an iron in a damaged box"
+                "text": "Leaving later triggers another night's charge"
               },
               {
                 "letter": "B",
-                "text": "a damaged iron in a good condition box"
+                "text": "Leaving later produces a time-based surcharge"
               },
               {
                 "letter": "C",
-                "text": "a damaged iron in a damaged box"
+                "text": "Leaving later forfeits their security deposit"
               },
               {
                 "letter": "D",
-                "text": "an iron in a good condition box"
+                "text": "Leaving later disables the room key"
               }
             ],
-            "answer": "C",
+            "answer": "B",
             "evidenceSentenceIds": [
               "lqt-detail-pr1-s1"
             ],
-            "explain": "Cả 2 bộ phận đều hỏng: hộp bị hư nặng ('the box was badly damaged') VÀ bàn là dù bề ngoài không trầy xước nhưng bật lên không nóng ('when I switched it on, it didn't heat up' → hỏng bên trong) → Chọn C."
+            "explain": "Băng nêu rõ: 'an additional charge of 100,000 dong for each extra hour' (= khoản phụ phí tính theo thời gian / 'a time-based surcharge'), không phải tính nguyên một đêm (A) hay mất cọc (C) → Chọn B."
           }
         ]
       },
       {
         "id": "lqt-detail-pr2",
         "num": 2,
-        "source": "VSTEP Owl - Đề Listening 20 - Part 1 (Câu 8)",
-        "title": "Dự báo thời tiết cho cuộc đua sáng mai",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full04 - Part 1 (Câu 2)",
+        "title": "Giới thiệu bài thuyết trình nghiên cứu của Giáo sư Donner",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-detail-pr2.m4a",
-        "durationLabel": "0:23",
+        "durationLabel": "0:30",
         "transcript": [
           {
             "id": "lqt-detail-pr2-s0",
-            "speaker": "Weather Forecast",
-            "en": "And now for the weather. What’s it going to be like for the big race tomorrow morning, Mike?",
-            "vi": "Và giờ là tin thời tiết. Thời tiết cho cuộc đua lớn sáng mai sẽ ra sao hả Mike?"
+            "speaker": "Museum Announcer",
+            "en": "Ladies and gentlemen, as part of today's program, Professor Shane Donner will be speaking shortly. His presentation will focus on his latest study, which examined how stars are created.",
+            "vi": "Thưa quý vị, trong khuôn khổ chương trình hôm nay, Giáo sư Shane Donner sẽ sớm có bài phát biểu. Bài thuyết trình của ông tập trung vào nghiên cứu mới nhất về cách các ngôi sao được hình thành."
           },
           {
             "id": "lqt-detail-pr2-s1",
-            "speaker": "Weather Forecast",
-            "en": "Well, it’s been clear and sunny all week, but it looks as if it’s going to turn really cold tonight, and with ice on the track, conditions for racing could be difficult.",
-            "vi": "Chà, cả tuần qua trời quang đãng và có nắng, nhưng đêm nay trời có vẻ sẽ trở lạnh dữ dội, và với lớp băng trên đường đua, điều kiện thi đấu có thể sẽ rất khó khăn."
+            "speaker": "Museum Announcer",
+            "en": "The talk was scheduled to start earlier, but he needs a few more minutes to prepare his materials.",
+            "vi": "Buổi nói chuyện dự kiến bắt đầu sớm hơn, nhưng ông cần thêm vài phút để chuẩn bị tài liệu."
           },
           {
             "id": "lqt-detail-pr2-s2",
-            "speaker": "Weather Forecast",
-            "en": "It doesn’t look like there’ll be any rain until the weekend though, and later in the afternoon there’ll be a bit of sun coming out from behind the clouds.",
-            "vi": "Tuy nhiên có vẻ sẽ chưa có mưa cho đến cuối tuần, và sang buổi chiều muộn sẽ có chút nắng ló ra sau đám mây."
+            "speaker": "Museum Announcer",
+            "en": "In the meantime, feel free to explore the interactive displays in the main exhibit hall.",
+            "vi": "Trong lúc chờ đợi, quý vị hãy thoải mái khám phá các màn hình trưng bày tương tác tại sảnh triển lãm chính."
           }
         ],
         "questions": [
           {
             "id": "lqt-detail-pr2-q1",
             "num": 1,
-            "question": "What will the weather be like for the race?",
+            "question": "Which topic did Professor Donner investigate?",
             "options": [
               {
                 "letter": "A",
-                "text": "sunny"
+                "text": "Movement patterns among nearby planets"
               },
               {
                 "letter": "B",
-                "text": "snowy"
+                "text": "Processes behind the birth of stars"
               },
               {
                 "letter": "C",
-                "text": "rainy"
+                "text": "Operation of modern touchscreen equipment"
               },
               {
                 "letter": "D",
-                "text": "cloudy"
+                "text": "Historical development of astronomical science"
               }
             ],
             "answer": "B",
             "evidenceSentenceIds": [
-              "lqt-detail-pr2-s1"
+              "lqt-detail-pr2-s0"
             ],
-            "explain": "Trời nắng ('sunny') là cả tuần trước và chiều muộn sau cuộc đua; mưa ('rain') tận cuối tuần mới có. Riêng sáng mai lúc đua trời cực lạnh và có băng tuyết trên đường đua ('turn really cold ... ice on the track') → Chọn B (snowy)."
+            "explain": "Câu giới thiệu nêu rõ chủ đề nghiên cứu: 'his latest study, which examined how stars are created' ('how stars are created' = 'processes behind the birth of stars'). Cụm 'interactive displays' ở cuối chỉ là khu trưng bày lúc chờ đợi (bẫy C) → Chọn B."
           }
         ]
       },
       {
         "id": "lqt-detail-pr3",
         "num": 3,
-        "source": "VSTEP Owl - Đề Listening 50 - Part 1 (Câu 7)",
-        "title": "Báo cáo doanh số bán lẻ nội địa sụt giảm",
+        "source": "Hapioclass VSTEP B1 - Đề vlu1010pmc - Part 1 (Câu 4)",
+        "title": "Chọn mang áo mưa hay ô khi trời sắp nổi gió",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-detail-pr3.m4a",
-        "durationLabel": "0:16",
+        "durationLabel": "0:30",
         "transcript": [
           {
             "id": "lqt-detail-pr3-s0",
-            "speaker": "Report",
-            "en": "Unfortunately, I must report that domestic sales have dropped by 17 percent over the last two quarters.",
-            "vi": "Rất tiếc tôi phải báo cáo rằng doanh số nội địa đã giảm 17 phần trăm trong hai quý vừa qua."
+            "speaker": "Friend A",
+            "en": "It's only raining lightly this morning. Should I take an umbrella today?",
+            "vi": "Sáng nay trời chỉ mưa nhẹ thôi. Hôm nay mình có nên mang ô không nhỉ?"
           },
           {
             "id": "lqt-detail-pr3-s1",
-            "speaker": "Report",
-            "en": "Although the sluggish domestic economy is a factor, the primary cause of this worrying development is increasing competition in the retail clothing sector.",
-            "vi": "Mặc dù nền kinh tế trong nước trì trệ là một yếu tố, nguyên nhân chính của diễn biến đáng lo ngại này là sự cạnh tranh ngày càng gay gắt trong lĩnh vực bán lẻ may mặc."
+            "speaker": "Friend B",
+            "en": "I'd take your raincoat instead. It'll get very windy after three o'clock, and an umbrella could easily break.",
+            "vi": "Mình nghĩ cậu nên mang áo mưa thì hơn. Sau 3 giờ chiều trời sẽ rất nhiều gió, mang ô dễ bị gãy lắm."
+          },
+          {
+            "id": "lqt-detail-pr3-s2",
+            "speaker": "Friend A",
+            "en": "But the sky looks clear now.",
+            "vi": "Nhưng bây giờ bầu trời trông vẫn quang đãng mà."
+          },
+          {
+            "id": "lqt-detail-pr3-s3",
+            "speaker": "Friend B",
+            "en": "That will change by the time your lab finishes. And with a raincoat, your hands are free to carry your project box.",
+            "vi": "Trời sẽ đổi khác trước khi buổi thực hành phòng lab của cậu kết thúc đấy. Với lại mặc áo mưa thì tay cậu được rảnh để bê hộp dự án."
           }
         ],
         "questions": [
           {
             "id": "lqt-detail-pr3-q1",
             "num": 1,
-            "question": "What is the decreasing percentage of domestic sales?",
+            "question": "Why is the raincoat a better choice than the umbrella?",
             "options": [
               {
                 "letter": "A",
-                "text": "7 percent"
+                "text": "The project box needs to stay dry"
               },
               {
                 "letter": "B",
-                "text": "11 percent"
+                "text": "It is lighter than an umbrella"
               },
               {
                 "letter": "C",
-                "text": "17 percent"
+                "text": "The morning rain will be heavy"
               },
               {
                 "letter": "D",
-                "text": "70 percent"
+                "text": "It is better in the afternoon wind"
               }
             ],
-            "answer": "C",
+            "answer": "D",
             "evidenceSentenceIds": [
-              "lqt-detail-pr3-s0"
+              "lqt-detail-pr3-s1"
             ],
-            "explain": "Băng đọc rõ 'dropped by seventeen percent' (nhấn mạnh âm cuối -TEEN để phân biệt với seventy - 70%) → Chọn C."
+            "explain": "Lý do chính khiến áo mưa tốt hơn ô là: 'It'll get very windy after three o'clock, and an umbrella could easily break' (= phù hợp hơn khi chiều nổi gió mạnh). Mưa sáng nay chỉ nhẹ ('lightly' → loại C), còn hộp dự án chỉ là để rảnh tay cầm (loại A) → Chọn D."
           }
         ]
       }
@@ -1019,95 +1070,101 @@ window.VSTEP_LISTENING_QTYPES = [
     "shortName": "Địa điểm, Giờ & Cách thức",
     "name": "Dạng 04 — Địa điểm, Thời gian & Phương thức (Where, When & How)",
     "frequency": "Cao · Rất phổ biến ở Part 1 & Part 2",
-    "targetLevel": "B1 – B2",
-    "meaning": "Dạng câu hỏi kiểm tra vị trí chính xác (Where), mốc giờ sau khi thay đổi (When), hoặc cách thức thực hiện (How). Điểm khó của dạng này nằm ở từ đồng nghĩa địa danh/vật dụng (dustbins = wastebaskets; former suburbs = old suburbs) và câu đổi giờ hẹn phút chót.",
+    "targetLevel": "B1",
+    "meaning": "Dạng câu hỏi kiểm tra vị trí/ga dừng (Where / Which station), thời điểm chính xác (When), hoặc cách thức thực hiện để đạt điều kiện (How). Điểm mấu chốt là phân biệt các địa danh/mốc giờ bị phủ định ('won't stop at...', 'not when...') và hiểu đúng cách thức quy định.",
     "recognition": [
-      "Mở đầu trực tiếp bằng [[Where...]], [[When... / What time...]], [[How...]] hoặc [[What is ... phoning about?]]",
-      "Rất hay có cụm đảo ngược kỳ vọng thông thường: [[surprisingly they're not in the pond, but...]], [[I know we said 8 o'clock, but...]], [[houses in the centre are no bargain...]].",
-      "Chú ý phân biệt giữa [[ý định ban đầu (wanted to / meant to)]] và [[diễn biến thực tế sau đó]]."
+      "Mở đầu rõ ràng bằng [[Which station...?]], [[When should...?]], [[How can / will...?]] hoặc [[What change affects ...?]]",
+      "Trong băng thường có cấu trúc đối chiếu giữa 2 lựa chọn: [[will call at A and B, but it won't stop at C]], [[before you leave home, not when practice starts]], [[moved from the ground floor to the second floor]].",
+      "Với câu hỏi [[How]], đáp án thường tóm tắt cách làm thành 1 bước cụ thể: [[add the full amount at once ↔ pay the whole amount in one go]], [[present this slip at the front desk ↔ show the mailbox notice at reception]]."
     ],
     "sampleStems": [
-      "Where can visitors see ...?",
-      "Where are the cheapest houses to be found?",
-      "How did the man want to pay?",
-      "What is David supposed to do?"
+      "Which station will the train skip?",
+      "When should the students first put on sun cream?",
+      "What change affects the downstairs classes?",
+      "How will residents collect parcels under the new rule?"
     ],
     "steps": [
       {
-        "title": "Bước 1: Chú ý thì động từ & ý định trong câu hỏi",
-        "desc": "Ví dụ: 'How did the man WANT to pay?' hỏi cách ông ấy MUỐN trả (tiền mặt), KHÔNG phải cách khách sạn ép dùng (thẻ tín dụng)!"
+        "title": "Bước 1: Chú ý động từ phủ định / từ hạn định trong câu hỏi",
+        "desc": "Ví dụ: 'skip' (bỏ qua ga nào = won't stop at), 'FIRST put on' (thoa lần ĐẦU khi nào, không phải thoa lại buổi trưa!), 'under the NEW rule' (quy định MỚI)."
       },
       {
-        "title": "Bước 2: Bắt các từ đối lập chỉ vị trí thật",
-        "desc": "Khi nghe 'not right here in X, but over there near Y' hoặc 'no bargain in X... best place is Y' → đáp án nằm ngay ở vế Y."
+        "title": "Bước 2: Tách danh sách Địa điểm / Mốc giờ ngay khi nghe",
+        "desc": "Với tàu/xe: ghi rõ ga DỪNG ('call at West Park, Mill Road') tách khỏi ga BỎ QUA ('won't stop at Green Lane'). Với thời gian: tách 'before you leave home' khỏi 'by ten' và 'at lunchtime'."
       },
       {
-        "title": "Bước 3: Chuyển đổi nhanh từ đồng nghĩa Anh–Anh / Anh–Mỹ",
-        "desc": "'dustbins' (Anh–Anh) = 'wastebaskets' (Anh–Mỹ); 'established / former suburbs' = 'old suburbs'; 'bargains' = 'cheapest'."
+        "title": "Bước 3: Chuyển đổi nhanh các cặp từ đồng nghĩa không gian & cách thức",
+        "desc": "'ground floor → second floor' ↔ 'one level above'; 'front desk' = 'reception'; 'slip in your mailbox' = 'mailbox notice'; 'full amount at once' = 'whole amount in one go'."
       },
       {
-        "title": "Bước 4: Với câu đổi giờ, luôn ghi nhớ mốc giờ MỚI",
-        "desc": "Cấu trúc quen thuộc: 'I know we said [giờ cũ], but ... at about [giờ mới]' → gạch bỏ giờ cũ ngay lập tức."
+        "title": "Bước 4: Kiểm tra điều kiện loại trừ ở câu hỏi How",
+        "desc": "Khi người nói giải thích 'You can, but then you won't get any cashback' → gạch bỏ ngay cách nạp làm 2 lần!"
       }
     ],
     "traps": [
-      "Bẫy nhầm Anh–Anh / Anh–Mỹ: Băng đọc 'dustbins', đáp án ghi 'wastebaskets' — học sinh không biết đồng nghĩa dễ chọn nhầm 'pond' hay 'cages'!",
-      "Bẫy nhầm 'muốn làm' (want to) với 'bị buộc phải làm' (insisted on using credit card).",
-      "Bẫy chọn nơi nổi tiếng nhất ('city centre', 'leafy suburbs') thay vì nơi có 'real bargains' ('former/old suburbs')."
+      "Bẫy nhầm ga DỪNG với ga BỎ QUA: Nghe rõ 'West Park' và 'Mill Road' nhưng đó là ga tàu CÓ dừng; ga bị bỏ qua ('skip') nằm ngay sau 'but it won't stop at...'.",
+      "Bẫy nhầm mốc giờ lần 1 với lần 2: Câu hỏi hỏi khi nào thoa kem chống nắng LẦN ĐẦU ('first put on'), không phải lúc thoa lại vào buổi trưa ('again at lunchtime').",
+      "Bẫy đồng nghĩa tầng lầu / quầy lễ tân: 'second floor' (tầng trên tầng trệt) ↔ 'one level above'; 'front desk' ↔ 'reception'."
     ],
     "examples": [
       {
         "id": "lqt-loc-ex1",
         "num": 1,
-        "source": "VSTEP Owl - Đề Listening 20 - Part 1 (Câu 1)",
-        "title": "Hướng dẫn tham quan Công viên Động vật thành phố",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full01 - Part 1 (Câu 6)",
+        "title": "Thông báo ga tàu sẽ bỏ qua trên tuyến đi biển",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-loc-ex1.m4a",
-        "durationLabel": "0:34",
+        "durationLabel": "0:25",
         "transcript": [
           {
             "id": "lqt-loc-ex1-s0",
-            "speaker": "Guide",
-            "en": "Hi everyone, and welcome to City Wildlife Park. I’ll explain where things are and then you’re free to go wherever you want. In front of us are some empty cages where the rabbits live.",
-            "vi": "Chào mọi người, chào mừng đến Công viên Động vật Thành phố. Tôi sẽ chỉ vị trí các khu vực rồi mọi người tự do tham quan. Trước mặt chúng ta là những chiếc chuồng trống nơi đàn thỏ sinh sống."
+            "speaker": "Train Announcement",
+            "en": "The next train for the coast will leave from platform two as planned.",
+            "vi": "Chuyến tàu tiếp theo đi vùng biển sẽ khởi hành từ sân ga số 2 như kế hoạch."
           },
           {
             "id": "lqt-loc-ex1-s1",
-            "speaker": "Guide",
-            "en": "If you’re interested in ducks, surprisingly they’re not right here in the pond, but over there in one of their favourite places, near the dustbins. And we keep goats in the field here, together with some sheep.",
-            "vi": "Nếu bạn thích xem vịt, thật bất ngờ là chúng không ở ngay cái ao này đâu, mà ở đằng kia tại một trong những chỗ yêu thích của chúng, gần các thùng rác. Còn dê và cừu thì chúng tôi nuôi trên bãi cỏ này."
+            "speaker": "Train Announcement",
+            "en": "It will call at West Park and Mill Road, but it won't stop at Green Lane because work on the platform there isn't finished.",
+            "vi": "Tàu sẽ dừng đón khách tại ga West Park và Mill Road, nhưng sẽ không dừng tại ga Green Lane vì công việc sửa chữa sân ga ở đó chưa hoàn thành."
+          },
+          {
+            "id": "lqt-loc-ex1-s2",
+            "speaker": "Train Announcement",
+            "en": "Passengers for Green Lane can get off at Mill Road and use the bus outside the station.",
+            "vi": "Hành khách đến Green Lane có thể xuống tại ga Mill Road và đi xe buýt ngay bên ngoài nhà ga."
           }
         ],
         "questions": [
           {
             "id": "lqt-loc-ex1-q1",
             "num": 1,
-            "question": "Where can visitors see the ducks?",
+            "question": "Which station will the train skip?",
             "options": [
               {
                 "letter": "A",
-                "text": "in the cages"
+                "text": "Mill Road"
               },
               {
                 "letter": "B",
-                "text": "in the pond"
+                "text": "Green Lane"
               },
               {
                 "letter": "C",
-                "text": "near the wastebaskets"
+                "text": "West Park"
               },
               {
                 "letter": "D",
-                "text": "in the field"
+                "text": "The coastal station"
               }
             ],
-            "answer": "C",
+            "answer": "B",
             "evidenceSentenceIds": [
               "lqt-loc-ex1-s1"
             ],
             "analysisSteps": [
-              "Bước 1 (Chờ đúng đối tượng 'ducks'): 'cages' (A) là của thỏ; 'field' (D) là của dê và cừu.",
-              "Bước 2 (Bắt cấu trúc phủ định + đồng nghĩa): 'not right here in the pond (loại B), but ... near the dustbins'. Biết 'dustbins' = 'wastebaskets' (thùng rác) → Chọn C."
+              "Bước 1 (Hiểu đúng từ khóa 'skip' = bỏ qua / không dừng): Tàu 'will call at West Park and Mill Road' (có dừng → loại C, A).",
+              "Bước 2 (Bắt vế phủ định sau 'but'): 'but it won't stop at Green Lane' → Ga bị bỏ qua là Green Lane → Chọn B."
             ]
           }
         ]
@@ -1115,55 +1172,61 @@ window.VSTEP_LISTENING_QTYPES = [
       {
         "id": "lqt-loc-ex2",
         "num": 2,
-        "source": "VSTEP Owl - Đề Listening 20 - Part 1 (Câu 6)",
-        "title": "Chuyện thanh toán hóa đơn khách sạn trên Money Today",
+        "source": "Hapioclass VSTEP B1 - Đề vlu1010pmc - Part 1 (Câu 8)",
+        "title": "Nhắc nhở thời điểm thoa kem chống nắng trước buổi tập",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-loc-ex2.m4a",
-        "durationLabel": "0:28",
+        "durationLabel": "0:24",
         "transcript": [
           {
             "id": "lqt-loc-ex2-s0",
-            "speaker": "Host",
-            "en": "You’d think that paying a bill would be easy. On tonight’s Money Today, I’m looking at some of the difficulties there can be. The story starts with my own experience.",
-            "vi": "Hẳn bạn nghĩ thanh toán hóa đơn là chuyện dễ dàng. Trong chương trình Money Today tối nay, tôi sẽ nói về những rắc rối có thể xảy ra, bắt đầu từ chính trải nghiệm của tôi."
+            "speaker": "Coach",
+            "en": "It's cloudy and cool this morning, but the sun will be very strong by ten. So put on sun cream before you leave home, not when practice starts.",
+            "vi": "Sáng nay trời nhiều mây và mát mẻ, nhưng đến 10 giờ nắng sẽ rất gắt. Vì vậy hãy thoa kem chống nắng trước khi rời nhà, chứ không phải đợi lúc buổi tập bắt đầu."
           },
           {
             "id": "lqt-loc-ex2-s1",
-            "speaker": "Host",
-            "en": "Thinking it’d be simpler, I made the mistake of trying to pay a hotel bill in cash. Well, amazingly they insisted on me using a credit card. I didn’t have one with me, so I had to get onto my internet banking site using my mobile phone to get my card details.",
-            "vi": "Nghĩ rằng sẽ đơn giản hơn, tôi đã mắc sai lầm khi định thanh toán hóa đơn khách sạn bằng tiền mặt. Thật khó tin là họ khăng khăng đòi tôi dùng thẻ tín dụng. Tôi không mang thẻ nên phải mở ngân hàng trực tuyến trên điện thoại để lấy thông tin thẻ."
+            "speaker": "Student",
+            "en": "We usually stay in the shade. Is once enough?",
+            "vi": "Bọn em thường đứng trong bóng râm. Thoa một lần có đủ không ạ?"
+          },
+          {
+            "id": "lqt-loc-ex2-s2",
+            "speaker": "Coach",
+            "en": "No. Put it on again at lunchtime, and bring a hat for the breaks.",
+            "vi": "Không đâu. Hãy thoa lại vào giờ ăn trưa và mang theo mũ cho các giờ giải lao nữa."
           }
         ],
         "questions": [
           {
             "id": "lqt-loc-ex2-q1",
             "num": 1,
-            "question": "How did the man want to pay?",
+            "question": "When should the students first put on sun cream?",
             "options": [
               {
                 "letter": "A",
-                "text": "in cash"
+                "text": "Once the sun gets strong"
               },
               {
                 "letter": "B",
-                "text": "by credit card"
+                "text": "During their lunch break"
               },
               {
                 "letter": "C",
-                "text": "by cheque"
+                "text": "When their practice begins"
               },
               {
                 "letter": "D",
-                "text": "bank transfer"
+                "text": "Before leaving their homes"
               }
             ],
-            "answer": "A",
+            "answer": "D",
             "evidenceSentenceIds": [
-              "lqt-loc-ex2-s1"
+              "lqt-loc-ex2-s0"
             ],
             "analysisSteps": [
-              "Bước 1 (Đọc kỹ động từ 'WANT to pay'): Câu hỏi hỏi cách ông ấy MUỐN thanh toán ban đầu.",
-              "Bước 2 (Khớp câu bằng chứng): 'trying to pay a hotel bill in cash'. 'Credit card' (B) là thứ khách sạn ép dùng, không phải cách ông ấy muốn → Chọn A."
+              "Bước 1 (Khoanh từ giới hạn 'FIRST put on'): Huấn luyện viên nói trực tiếp: 'put on sun cream before you leave home, not when practice starts' → loại C và khớp D.",
+              "Bước 2 (Loại bẫy mốc giờ khác): Giờ trưa ('lunchtime' — B) là lúc thoa LẠI lần 2 ('again'); '10 o'clock' (A) là lúc nắng gắt → Chọn D."
             ]
           }
         ]
@@ -1173,159 +1236,178 @@ window.VSTEP_LISTENING_QTYPES = [
       {
         "id": "lqt-loc-pr1",
         "num": 1,
-        "source": "VSTEP Owl - Đề Listening 35 - Part 1 (Câu 2)",
-        "title": "Susan nhắn David đổi giờ hẹn tối nay",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full01 - Part 1 (Câu 8)",
+        "title": "Thông báo đổi phòng học tầng trệt lên tầng hai do mưa lớn",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-loc-pr1.m4a",
-        "durationLabel": "0:16",
+        "durationLabel": "0:23",
         "transcript": [
           {
             "id": "lqt-loc-pr1-s0",
-            "speaker": "Voicemail",
-            "en": "Hi David. It’s Susan here. It’s about meeting later on. I know we said eight o’clock at the Crown, but it looks like I’m stuck in the office for a while—we’ve got a bit of a problem.",
-            "vi": "Chào David, Susan đây. Chuyện cuộc hẹn lát nữa ấy mà. Mình biết bọn mình hẹn lúc 8 giờ ở quán The Crown, nhưng có vẻ mình bị kẹt ở văn phòng thêm chút nữa vì có chút trục trặc."
+            "speaker": "School Announcement",
+            "en": "Attention all students. Due to heavy rain expected this afternoon, all classes on the ground floor will be moved to the second floor.",
+            "vi": "Xin lưu ý tất cả sinh viên. Do dự báo có mưa lớn vào chiều nay, toàn bộ các lớp học ở tầng trệt sẽ được chuyển lên tầng hai."
           },
           {
             "id": "lqt-loc-pr1-s1",
-            "speaker": "Voicemail",
-            "en": "So if I don’t ring again, do you think you could come and get me at about nine?",
-            "vi": "Nên nếu mình không gọi lại nữa thì cậu đến đón mình lúc khoảng 9 giờ được không?"
+            "speaker": "School Announcement",
+            "en": "Please check your email for the updated room numbers. Students with afternoon classes should arrive a few minutes early to find their new classrooms.",
+            "vi": "Vui lòng kiểm tra email để xem số phòng học cập nhật. Sinh viên có tiết học buổi chiều nên đến sớm vài phút để tìm phòng mới."
+          },
+          {
+            "id": "lqt-loc-pr1-s2",
+            "speaker": "School Announcement",
+            "en": "Stay safe and keep your belongings dry.",
+            "vi": "Chúc các bạn giữ an toàn và bảo quản đồ đạc khô ráo."
           }
         ],
         "questions": [
           {
             "id": "lqt-loc-pr1-q1",
             "num": 1,
-            "question": "What is David supposed to do?",
+            "question": "What change affects the downstairs classes?",
             "options": [
               {
                 "letter": "A",
-                "text": "wait at the Crown at 8"
+                "text": "They are canceled for the afternoon."
               },
               {
                 "letter": "B",
-                "text": "meet Susan at 9 o'clock"
+                "text": "They continue through an online lesson."
               },
               {
                 "letter": "C",
-                "text": "ring Susan at the office"
+                "text": "They meet one level above instead."
               },
               {
                 "letter": "D",
-                "text": "meet Susan at 8 o'clock"
+                "text": "They start half an hour later."
               }
             ],
-            "answer": "B",
+            "answer": "C",
             "evidenceSentenceIds": [
-              "lqt-loc-pr1-s1"
+              "lqt-loc-pr1-s0"
             ],
-            "explain": "Giờ hẹn cũ 8 giờ bị hủy vì Susan kẹt việc ở văn phòng ('stuck in the office'), cô nhắn David đến gặp/đón lúc 9 giờ ('come and get me at about nine') → Chọn B."
+            "explain": "Câu thông báo nêu rõ vị trí mới: 'all classes on the ground floor will be moved to the second floor' (= chuyển lên học ở tầng trên thay thế / 'meet one level above instead') → Chọn C."
           }
         ]
       },
       {
         "id": "lqt-loc-pr2",
         "num": 2,
-        "source": "VSTEP Owl - Đề Listening 35 - Part 1 (Câu 8)",
-        "title": "Kinh nghiệm tìm mua nhà giá hợp lý tại London",
-        "level": "B1–B2",
+        "source": "Hapioclass VSTEP B1 - Đề vlu1010pmc - Part 1 (Câu 3)",
+        "title": "Cách nạp tiền điện thoại để nhận ưu đãi hoàn tiền 20%",
+        "level": "B1",
         "audioUrl": "./audio/listening/lqt-loc-pr2.m4a",
-        "durationLabel": "0:35",
+        "durationLabel": "0:28",
         "transcript": [
           {
             "id": "lqt-loc-pr2-s0",
-            "speaker": "Report",
-            "en": "If you want to buy a house in the London area and you’re on a limited budget, where’s the best place to look? Of course a central location is what many of us want, but houses in the centre are no bargain.",
-            "vi": "Nếu bạn muốn mua nhà ở khu vực London với ngân sách hạn chế, đâu là nơi tốt nhất để tìm? Tất nhiên nhiều người thích trung tâm, nhưng nhà ở trung tâm không hề rẻ."
+            "speaker": "Staff",
+            "en": "This weekend, you get 20% cashback on your first phone top-up of at least 100,000 dong.",
+            "vi": "Cuối tuần này, anh sẽ nhận được ưu đãi hoàn tiền 20% cho lần nạp điện thoại đầu tiên từ 100.000 đồng trở lên."
           },
           {
             "id": "lqt-loc-pr2-s1",
-            "speaker": "Report",
-            "en": "If you want to move out to the leafy suburbs you’ll also have to have a lot of money in the bank. To my mind, the best place to start is in the established or shall we say former suburbs. That’s where you’ll find the real bargains.",
-            "vi": "Nếu muốn chuyển ra các vùng ngoại ô xanh mát, bạn cũng phải có rất nhiều tiền. Theo tôi, nơi tốt nhất để bắt đầu là các khu ngoại ô cũ lâu đời ('established / former suburbs'). Đó mới là nơi có những món hời thực sự."
+            "speaker": "Customer",
+            "en": "I need 120,000. Can I top up 60,000 twice?",
+            "vi": "Tôi cần nạp 120.000 đồng. Tôi có thể nạp 60.000 đồng hai lần không?"
+          },
+          {
+            "id": "lqt-loc-pr2-s2",
+            "speaker": "Staff",
+            "en": "You can, but then you won't get any cashback. Each top-up must be at least 100,000. So it's better to add the full amount at once.",
+            "vi": "Được ạ, nhưng khi đó anh sẽ không nhận được hoàn tiền. Mỗi lần nạp phải từ 100.000 đồng trở lên. Vì vậy tốt nhất anh nên nạp trọn số tiền trong một lần."
           }
         ],
         "questions": [
           {
             "id": "lqt-loc-pr2-q1",
             "num": 1,
-            "question": "Where are the cheapest houses to be found?",
+            "question": "How can the customer get the cashback?",
             "options": [
               {
                 "letter": "A",
-                "text": "in the new suburbs"
+                "text": "Top up sixty thousand twice"
               },
               {
                 "letter": "B",
-                "text": "in the old suburbs"
+                "text": "Wait until next weekend"
               },
               {
                 "letter": "C",
-                "text": "in the City centre"
+                "text": "Ask for twenty percent off"
               },
               {
                 "letter": "D",
-                "text": "out of town"
+                "text": "Pay the whole amount in one go"
               }
             ],
-            "answer": "B",
+            "answer": "D",
             "evidenceSentenceIds": [
-              "lqt-loc-pr2-s1"
+              "lqt-loc-pr2-s2"
             ],
-            "explain": "Trung tâm ('no bargain') và ngoại ô xanh đắt đỏ ('a lot of money') đều bị loại. Nơi tìm được nhà giá hời nhất ('real bargains' = 'cheapest houses') là 'established / former suburbs' (= in the old suburbs) → Chọn B."
+            "explain": "Nếu nạp 60.000 hai lần sẽ không được hoàn tiền (loại A). Nhân viên chốt cách làm đúng: 'add the full amount at once' (= trả toàn bộ số tiền trong một lần / 'Pay the whole amount in one go') → Chọn D."
           }
         ]
       },
       {
         "id": "lqt-loc-pr3",
         "num": 3,
-        "source": "VSTEP Owl - Đề Listening 20 - Part 1 (Câu 7)",
-        "title": "Sarah Wright gọi báo dời ngày đến lấy đồ đã đặt",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full03 - Part 1 (Câu 8)",
+        "title": "Quy định mới về cách nhận bưu kiện tại chung cư",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-loc-pr3.m4a",
-        "durationLabel": "0:26",
+        "durationLabel": "0:28",
         "transcript": [
           {
             "id": "lqt-loc-pr3-s0",
-            "speaker": "Voicemail",
-            "en": "Hello, this is Sarah Wright. I arranged to collect a guitar I ordered. I was meant to come this afternoon, but there’s a problem.",
-            "vi": "Xin chào, tôi là Sarah Wright. Tôi đã hẹn đến lấy chiếc đàn guitar tôi đặt mua. Đáng lẽ chiều nay tôi qua nhưng có chút trục trặc."
+            "speaker": "Building Manager",
+            "en": "Next on today's agenda is the issue of package deliveries. As you know, our apartment building is introducing a new security rule. Delivery people will not be allowed beyond the lobby.",
+            "vi": "Nội dung tiếp theo trong chương trình họp hôm nay là vấn đề giao nhận bưu kiện. Như quý vị đã biết, tòa nhà chung cư đang áp dụng quy định an ninh mới: nhân viên giao hàng sẽ không được phép đi quá khu vực sảnh."
           },
           {
             "id": "lqt-loc-pr3-s1",
-            "speaker": "Voicemail",
-            "en": "I had to get a book from the library and I’ve just missed the bus so I won’t be able to get out to the shop before you close. I’ve got an appointment in the town centre to choose some new glasses tomorrow so I could come in and pick it up then. I hope that’s ok.",
-            "vi": "Tôi phải ghé thư viện lấy sách rồi lỡ mất chuyến xe buýt nên không kịp đến cửa hàng trước giờ đóng cửa. Ngày mai tôi có hẹn vào trung tâm chọn kính mới nên sẽ ghé lấy đàn lúc đó. Hy vọng không sao."
+            "speaker": "Building Manager",
+            "en": "To address this, beginning next month, our receptionist will receive parcels for you and place a slip in your mailbox.",
+            "vi": "Để giải quyết vấn đề này, bắt đầu từ tháng tới, lễ tân sẽ nhận bưu kiện giúp cư dân và bỏ một phiếu báo vào hòm thư của bạn."
+          },
+          {
+            "id": "lqt-loc-pr3-s2",
+            "speaker": "Building Manager",
+            "en": "You may present this slip at the front desk whenever it's convenient to collect your items.",
+            "vi": "Bạn có thể xuất trình phiếu báo này tại quầy lễ tân bất cứ lúc nào thuận tiện để nhận đồ."
           }
         ],
         "questions": [
           {
             "id": "lqt-loc-pr3-q1",
             "num": 1,
-            "question": "What is the woman phoning about?",
+            "question": "How will residents collect parcels under the new rule?",
             "options": [
               {
                 "letter": "A",
-                "text": "a guitar"
+                "text": "Show the mailbox notice at reception"
               },
               {
                 "letter": "B",
-                "text": "a book"
+                "text": "Meet delivery workers outside the lobby"
               },
               {
                 "letter": "C",
-                "text": "glasses"
+                "text": "Request direct delivery from the receptionist"
               },
               {
                 "letter": "D",
-                "text": "the library"
+                "text": "Collect packages beside their apartment door"
               }
             ],
             "answer": "A",
             "evidenceSentenceIds": [
-              "lqt-loc-pr3-s0"
+              "lqt-loc-pr3-s1",
+              "lqt-loc-pr3-s2"
             ],
-            "explain": "Ngay câu đầu cô nêu rõ lý do gọi: 'I arranged to collect a guitar I ordered'. Sách (B), thư viện (D) và kính mắt (C) chỉ là các việc riêng giải thích vì sao cô lỡ giờ hôm nay và qua vào ngày mai → Chọn A."
+            "explain": "Quy trình nhận bưu kiện mới gồm 2 bước: lễ tân bỏ phiếu báo vào hòm thư ('place a slip in your mailbox') và cư dân mang phiếu đó ra quầy lễ tân nhận đồ ('present this slip at the front desk' = 'Show the mailbox notice at reception') → Chọn A."
           }
         ]
       }
@@ -1336,102 +1418,109 @@ window.VSTEP_LISTENING_QTYPES = [
     "num": "05",
     "shortName": "Nhân vật, Nguyên nhân & Suy luận",
     "name": "Dạng 05 — Nhân vật, Nguyên nhân & Suy luận (Who, Why & Inference)",
-    "frequency": "Cao · Phân loại rõ mức B1 lên B2–C1",
-    "targetLevel": "B1–B2",
-    "meaning": "Dạng câu hỏi yêu cầu xác định danh tính/nghề nghiệp người nói hoặc đối tượng được nhắc tới (Who), lý do dẫn tới một sự kiện (Why), hoặc suy luận vai trò từ từ vựng đồng nghĩa trong băng (human resources = personnel officer; claims manager = claims director; gear = safety equipment).",
+    "frequency": "Cao · Phân loại rõ mức B1 lên B2",
+    "targetLevel": "B1",
+    "meaning": "Dạng câu hỏi yêu cầu suy luận vai trò/nghề nghiệp của người nói (giảng viên hướng dẫn, phát thanh viên giao thông...) hoặc xác định nguyên nhân dẫn tới một sự việc (hoãn phà do gió mạnh, hủy đơn đồ ăn vì giao quá trễ, phát hiện tin nhắn lừa đảo vì yêu cầu trả tiền trước).",
     "recognition": [
-      "Câu hỏi bắt đầu bằng [[Who is the caller / speaker / ...?]], [[Who are ... searching for?]], [[Why was ... cancelled?]], [[What does the speaker say about ...?]]",
-      "Băng hiếm khi dùng y nguyên chức danh trong đáp án mà đổi sang [[từ đồng nghĩa nghề nghiệp / chuyên môn]]: [[human resources ↔ personnel officer]], [[claims manager ↔ claims director]], [[spending cuts ↔ reduced spending]].",
-      "Trong một đoạn có thể xuất hiện [[2–3 nhân vật khác nhau]] (kẻ trộm giả danh nhân viên gas, người già, thư ký, đại diện công ty) nên phải nghe đúng vai của từng người."
+      "Câu hỏi bắt đầu bằng [[Who is ... most likely to be?]], [[What is ...'s likely professional role?]], [[What caused ...?]] hoặc [[Why does ...?]]",
+      "Với câu [[Who / Role]], băng hiếm khi nói thẳng chức danh mà đưa ra [[cụm từ manh mối nghề nghiệp]]: [[thesis draft + chapter two + next meeting → supervisor]], [[5:30 traffic update + stay tuned → radio traffic reporter]].",
+      "Với câu [[Why / Cause]], chú ý cụm nguyên nhân trực tiếp [[Due to...]], [[Because of...]], hoặc suy luận so sánh con số thời gian ([[70 minutes]] vs [[guests arrive in 40 minutes]])."
     ],
     "sampleStems": [
-      "Who is the caller?",
-      "Who is Sachiko Suzuki?",
-      "Why was the construction of ... cancelled?",
-      "Who are the police searching for?"
+      "Who is the man most likely to be?",
+      "What caused the ferry service disruption?",
+      "Why does Friend B say the message is not real?",
+      "What is Daniel Radcliffe's likely professional role?"
     ],
     "steps": [
       {
-        "title": "Bước 1: Nắm bộ từ đồng nghĩa chức danh & nguyên nhân hay ra thi",
-        "desc": "'human resources (HR)' = 'personnel officer'; 'claims manager' = 'claims director'; 'spending cuts' = 'reduced spending'; 'gear' = 'safety equipment'."
+        "title": "Bước 1: Thu thập 2–3 từ khóa manh mối bối cảnh với câu Who",
+        "desc": "Ghép các manh mối lại thay vì dựa vào 1 từ lẻ: 'finished reading your thesis draft' + 'send me the new version by Friday' + 'our next meeting' → chắc chắn là giảng viên hướng dẫn ('supervisor'), không phải thủ thư hay bạn học."
       },
       {
-        "title": "Bước 2: Tách bạch rõ AI làm hành động nào",
-        "desc": "Khi băng nói 'claims manager calling to arrange for a representative... call one of our secretaries' → người gọi là 'claims manager/director', KHÔNG phải representative hay secretary!"
+        "title": "Bước 2: Bắt cụm từ báo hiệu nguyên nhân rõ ràng",
+        "desc": "Nghe kỹ ngay sau 'Due to...' ('Due to high winds...'), 'Because of...' hoặc câu nguyên tắc khẳng định ('Real prizes never ask you to pay first.')."
       },
       {
-        "title": "Bước 3: Bắt cụm từ chỉ nguyên nhân (following / due to / because of)",
-        "desc": "Trong bản tin thời sự, nguyên nhân thường không dùng 'because' mà dùng từ học thuật như 'following government spending cuts' (= sau/do việc chính phủ cắt giảm chi tiêu)."
+        "title": "Bước 3: Đối chiếu nhanh logic số liệu ở câu suy luận",
+        "desc": "Nếu giao đồ ăn mất '70 minutes' mà khách đến nhà sau '40 minutes' → suy luận ngay lý do hủy đơn là đồ ăn sẽ đến quá muộn ('arrive too late')."
       },
       {
-        "title": "Bước 4: Tránh bẫy giả danh / phủ định",
-        "desc": "Ở tin cảnh báo lừa đảo: 'a thief who is posing as a gas board official. The thief, who is a well-dressed young man...' → cảnh sát truy tìm kẻ trộm ăn mặc bảnh bao, KHÔNG phải nhân viên gas thật!"
+        "title": "Bước 4: Loại các vai trò phụ chỉ được nhắc thoáng qua",
+        "desc": "Trong bản tin giao thông có nhắc 'emergency crews', 'Richmond Bridge', 'downtown traffic' → nhưng câu kết 'with your 5:30 traffic update ... Stay tuned' khẳng định người nói là phát thanh viên giao thông (radio traffic reporter)!"
       }
     ],
     "traps": [
-      "Bẫy nhầm các chức danh được nhắc cùng lúc trong 1 cuộc gọi ('claims manager' vs 'representative' vs 'secretary').",
-      "Bẫy 'posing as' (giả danh): Nghe thấy 'gas board official' nhưng kẻ bị truy nã thực ra là 'a well-dressed young man' giả dạng!",
-      "Bẫy không nhận ra từ đồng nghĩa ngắn gọn ('gear' = 'safety equipment'; 'following' = nguyên nhân dẫn đến)."
+      "Bẫy chọn nghề nghiệp chỉ xuất hiện như từ phụ: Nghe thấy 'books in the library' hay 'journal articles' nên chọn nhầm 'librarian', trong khi người đàn ông đang chấm 'thesis draft' (luận văn) → phải là 'supervisor'!",
+      "Bẫy nhầm người đưa tin với đối tượng trong tin: Phát thanh viên nhắc 'emergency crews' và 'bridge' nhưng bản thân ông ấy nói 'Stay tuned for more updates' → là 'radio traffic reporter'.",
+      "Bẫy chọn lý do sai trọng tâm: Khách hủy đơn không phải vì nhà hàng đóng cửa hay khách không đến, mà vì 70 phút giao hàng lâu hơn mốc 40 phút khách tới."
     ],
     "examples": [
       {
         "id": "lqt-infer-ex1",
         "num": 1,
-        "source": "VSTEP Owl - Đề Listening 35 - Part 1 (Câu 5)",
-        "title": "Cuộc gọi từ hãng bảo hiểm Royal Solihull",
-        "level": "B1–B2",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full01 - Part 1 (Câu 4)",
+        "title": "Trao đổi góp ý bản thảo luận văn với giảng viên hướng dẫn",
+        "level": "B1",
         "audioUrl": "./audio/listening/lqt-infer-ex1.m4a",
-        "durationLabel": "0:36",
+        "durationLabel": "0:26",
         "transcript": [
           {
             "id": "lqt-infer-ex1-s0",
-            "speaker": "Voicemail",
-            "en": "Hello, this is the claims manager from Royal Solihull Insurance. I’m ringing concerning your claim.",
-            "vi": "Xin chào, tôi là quản lý bộ phận bồi thường từ hãng Bảo hiểm Royal Solihull. Tôi gọi liên quan đến yêu cầu bồi thường của ông/bà."
+            "speaker": "Supervisor",
+            "en": "Lan, I've finished reading your thesis draft. Your main argument is clear, but chapter two needs more recent sources.",
+            "vi": "Lan à, thầy đã đọc xong bản thảo luận văn của em. Luận điểm chính khá rõ ràng, nhưng chương hai cần bổ sung thêm các nguồn tài liệu mới hơn."
           },
           {
             "id": "lqt-infer-ex1-s1",
-            "speaker": "Voicemail",
-            "en": "I was hoping to arrange for one of our representatives to call and discuss your recent burglary with you. We can’t arrange a payment until we’ve had this discussion.",
-            "vi": "Tôi muốn sắp xếp một đại diện của công ty đến trao đổi về vụ trộm gần đây. Chúng tôi chưa thể chi trả bồi thường cho đến khi có buổi trao đổi này."
+            "speaker": "Lan",
+            "en": "I see. Should I look for books in the library or would journal articles be better?",
+            "vi": "Em hiểu rồi ạ. Em nên tìm sách ở thư viện hay các bài báo khoa học sẽ tốt hơn ạ?"
           },
           {
             "id": "lqt-infer-ex1-s2",
-            "speaker": "Voicemail",
-            "en": "Would you like to call one of our secretaries on 01214285976 and we can fix up a time? Please don’t forget to quote the burglary reference number...",
-            "vi": "Ông/bà vui lòng gọi cho một trong các thư ký của chúng tôi theo số 01214285976 để chốt lịch hẹn, và đừng quên đọc mã hồ sơ vụ trộm nhé..."
+            "speaker": "Supervisor",
+            "en": "Articles from the last five years would be best. Send me the new version of that chapter by Friday, and we'll talk about it at our next meeting.",
+            "vi": "Các bài báo trong năm năm gần đây sẽ là tốt nhất. Hãy gửi cho thầy bản mới của chương đó trước thứ Sáu, rồi chúng ta sẽ trao đổi ở buổi gặp tới."
+          },
+          {
+            "id": "lqt-infer-ex1-s3",
+            "speaker": "Lan",
+            "en": "Thank you. I'll get started tonight.",
+            "vi": "Em cảm ơn thầy. Tối nay em sẽ bắt tay vào làm ngay ạ."
           }
         ],
         "questions": [
           {
             "id": "lqt-infer-ex1-q1",
             "num": 1,
-            "question": "Who is the caller?",
+            "question": "Who is the man most likely to be?",
             "options": [
               {
                 "letter": "A",
-                "text": "the claims director of an insurance firm"
+                "text": "A librarian helping her find journal articles"
               },
               {
                 "letter": "B",
-                "text": "a representative of an insurance firm"
+                "text": "A supervisor guiding her research project"
               },
               {
                 "letter": "C",
-                "text": "a secretary of an insurance firm"
+                "text": "An editor preparing her article for printing"
               },
               {
                 "letter": "D",
-                "text": "a burglar"
+                "text": "A classmate comparing his chapter with hers"
               }
             ],
-            "answer": "A",
+            "answer": "B",
             "evidenceSentenceIds": [
-              "lqt-infer-ex1-s0"
+              "lqt-infer-ex1-s0",
+              "lqt-infer-ex1-s2"
             ],
             "analysisSteps": [
-              "Bước 1 (Nghe lời xưng danh ở câu đầu tiên): 'this is the claims manager from Royal Solihull Insurance' ↔ 'the claims director of an insurance firm'.",
-              "Bước 2 (Loại 3 bẫy xuất hiện ở giữa & cuối): 'representatives' (B) là người sẽ được cử đến; 'secretaries' (C) là người khách cần gọi để đặt lịch; 'burglary' (D) là vụ trộm → Chọn A."
+              "Bước 1 (Gom manh mối nghề nghiệp): Người đàn ông đọc và nhận xét 'thesis draft' (bản thảo luận văn), yêu cầu bổ sung nguồn mới và dặn 'Send me the new version of that chapter by Friday' để trao đổi ở buổi hẹn kế tiếp.",
+              "Bước 2 (Loại bẫy lặp từ): 'library' & 'journal articles' chỉ do Lan hỏi gợi ý nguồn tìm tài liệu (loại A) → Người đàn ông là giảng viên hướng dẫn nghiên cứu ('supervisor') → Chọn B."
             ]
           }
         ]
@@ -1439,55 +1528,61 @@ window.VSTEP_LISTENING_QTYPES = [
       {
         "id": "lqt-infer-ex2",
         "num": 2,
-        "source": "VSTEP Owl - Đề Listening 35 - Part 1 (Câu 4)",
-        "title": "Bản tin tạm dừng dự án đường tránh Newbury",
-        "level": "B2",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full03 - Part 1 (Câu 3)",
+        "title": "Thông báo hoãn chuyến phà tại cảng San Francisco Tiburon",
+        "level": "B1",
         "audioUrl": "./audio/listening/lqt-infer-ex2.m4a",
-        "durationLabel": "0:23",
+        "durationLabel": "0:33",
         "transcript": [
           {
             "id": "lqt-infer-ex2-s0",
-            "speaker": "News Report",
-            "en": "Residents of Newbury upon Thames whose homes were bought by the government to make way for a planned bypass are to be offered their houses back again.",
-            "vi": "Người dân thị trấn Newbury upon Thames – những người từng được chính phủ mua lại nhà để nhường đất cho dự án đường tránh – sắp được đề nghị mua lại chính ngôi nhà của họ."
+            "speaker": "Harbor Announcement",
+            "en": "Welcome to the San Francisco Tiburon Ferry Harbor. Due to high winds, ferry service to the city is delayed.",
+            "vi": "Chào mừng quý khách đến với bến phà San Francisco Tiburon. Do gió lớn, dịch vụ phà vào thành phố hiện bị hoãn."
           },
           {
             "id": "lqt-infer-ex2-s1",
-            "speaker": "News Report",
-            "en": "Eleven families were moved out in 1991, but now the scheme has been put on hold following government spending cuts. Under a new law, the former residents are allowed to buy back their former houses at the price they were given on leaving.",
-            "vi": "Mười một hộ gia đình đã chuyển đi năm 1991, nhưng hiện dự án bị tạm dừng do chính phủ cắt giảm chi tiêu. Theo luật mới, cư dân cũ được phép mua lại nhà với đúng mức giá họ từng nhận khi rời đi."
+            "speaker": "Harbor Announcement",
+            "en": "The National Weather Service has issued an advisory for the Bay Area, so the 8:00 a.m. ferry departure is postponed until further notice. We apologize for the inconvenience.",
+            "vi": "Cơ quan Thời tiết Quốc gia đã phát cảnh báo cho khu vực Vịnh, vì vậy chuyến phà lúc 8 giờ sáng bị dời lại cho đến khi có thông báo mới. Chúng tôi xin lỗi vì sự bất tiện này."
+          },
+          {
+            "id": "lqt-infer-ex2-s2",
+            "speaker": "Harbor Announcement",
+            "en": "We are working with city officials to arrange alternate land transportation and will notify you once plans are confirmed.",
+            "vi": "Chúng tôi đang phối hợp với giới chức thành phố để sắp xếp phương tiện đường bộ thay thế và sẽ thông báo ngay khi kế hoạch được xác nhận."
           }
         ],
         "questions": [
           {
             "id": "lqt-infer-ex2-q1",
             "num": 1,
-            "question": "Why was the construction of the bypass cancelled?",
+            "question": "What caused the ferry service disruption?",
             "options": [
               {
                 "letter": "A",
-                "text": "the residents did not want to move their homes"
+                "text": "Routine engine maintenance"
               },
               {
                 "letter": "B",
-                "text": "there was another plan to build houses there"
+                "text": "Hazardous wind conditions"
               },
               {
                 "letter": "C",
-                "text": "the government reduced spending"
+                "text": "A shortage of harbor staff"
               },
               {
                 "letter": "D",
-                "text": "the bypass was of no use at all"
+                "text": "Congestion on nearby roads"
               }
             ],
-            "answer": "C",
+            "answer": "B",
             "evidenceSentenceIds": [
-              "lqt-infer-ex2-s1"
+              "lqt-infer-ex2-s0"
             ],
             "analysisSteps": [
-              "Bước 1 (Bắt cụm chỉ nguyên nhân học thuật 'following'): 'the scheme has been put on hold following government spending cuts'.",
-              "Bước 2 (Paraphrase): 'government spending cuts' = 'the government reduced spending' → Chọn C."
+              "Bước 1 (Bắt cụm nguyên nhân 'Due to'): Ngay câu thứ hai băng đọc rõ 'Due to high winds, ferry service to the city is delayed.'",
+              "Bước 2 (Khớp Paraphrase): 'high winds' + cảnh báo từ Cơ quan Thời tiết Quốc gia ↔ 'Hazardous wind conditions' → Chọn B."
             ]
           }
         ]
@@ -1497,159 +1592,197 @@ window.VSTEP_LISTENING_QTYPES = [
       {
         "id": "lqt-infer-pr1",
         "num": 1,
-        "source": "VSTEP Owl - Đề Listening 50 - Part 1 (Câu 2)",
-        "title": "Sachiko Suzuki gọi mời phỏng vấn tại Kitano Electronics",
+        "source": "Hapioclass VSTEP B1 - Đề vlu1010pmc - Part 1 (Câu 1)",
+        "title": "Nhận diện tin nhắn lừa đảo trúng thưởng điện thoại",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-infer-pr1.m4a",
-        "durationLabel": "0:17",
+        "durationLabel": "0:32",
         "transcript": [
           {
             "id": "lqt-infer-pr1-s0",
-            "speaker": "Voicemail",
-            "en": "Hello, Mr. Forrester. This is Sachiko Suzuki calling from human resources at Kitano Electronics.",
-            "vi": "Xin chào anh Forrester. Tôi là Sachiko Suzuki gọi từ phòng nhân sự của công ty Kitano Electronics."
+            "speaker": "Friend A",
+            "en": "I just got a text from City Phones saying I've won a new phone. I only need to pay a small delivery fee through this link.",
+            "vi": "Mình vừa nhận được tin nhắn từ City Phones báo mình trúng một chiếc điện thoại mới. Mình chỉ cần trả một khoản phí giao hàng nhỏ qua đường link này thôi."
           },
           {
             "id": "lqt-infer-pr1-s1",
-            "speaker": "Voicemail",
-            "en": "If you are available, we would like you to come in for an interview on Friday at 9 o'clock. Please give me a call and let me know if you can come at this time.",
-            "vi": "Nếu anh rảnh, chúng tôi muốn mời anh đến phỏng vấn vào 9 giờ sáng thứ Sáu. Vui lòng gọi lại cho tôi biết anh có thể đến giờ đó không nhé."
+            "speaker": "Friend B",
+            "en": "Don't click it. Real prizes never ask you to pay first. Open the shop's own app and check there.",
+            "vi": "Đừng bấm vào đó. Giải thưởng thật không bao giờ bắt bạn trả tiền trước đâu. Cứ mở chính ứng dụng của cửa hàng ra kiểm tra xem."
+          },
+          {
+            "id": "lqt-infer-pr1-s2",
+            "speaker": "Friend A",
+            "en": "Okay. The app doesn't show any competition at all.",
+            "vi": "Được rồi. Trên ứng dụng không hề hiện cuộc thi nào cả."
+          },
+          {
+            "id": "lqt-infer-pr1-s3",
+            "speaker": "Friend B",
+            "en": "Then it's a trick. Just delete the message.",
+            "vi": "Vậy là lừa đảo rồi. Xóa tin nhắn đó đi thôi."
           }
         ],
         "questions": [
           {
             "id": "lqt-infer-pr1-q1",
             "num": 1,
-            "question": "Who is Sachiko Suzuki?",
+            "question": "Why does Friend B say the message is not real?",
             "options": [
               {
                 "letter": "A",
-                "text": "A job applicant"
+                "text": "The shop's app is not working"
               },
               {
                 "letter": "B",
-                "text": "A receptionist"
+                "text": "It wants payment before any prize"
               },
               {
                 "letter": "C",
-                "text": "A client"
+                "text": "It came from an unknown number"
               },
               {
                 "letter": "D",
-                "text": "A personnel officer"
+                "text": "The delivery fee is too high"
               }
             ],
-            "answer": "D",
+            "answer": "B",
             "evidenceSentenceIds": [
-              "lqt-infer-pr1-s0"
+              "lqt-infer-pr1-s1"
             ],
-            "explain": "Cô tự giới thiệu gọi từ 'human resources' (phòng nhân sự) và mời ứng viên đến phỏng vấn → tương đương 'A personnel officer' (nhân viên nhân sự). Chọn D."
+            "explain": "Friend B chỉ thẳng dấu hiệu tin nhắn giả: 'Real prizes never ask you to pay first' (= yêu cầu trả tiền trước khi nhận thưởng / 'It wants payment before any prize') → Chọn B."
           }
         ]
       },
       {
         "id": "lqt-infer-pr2",
         "num": 2,
-        "source": "VSTEP Owl - Đề Listening 35 - Part 1 (Câu 6)",
-        "title": "Cảnh sát cảnh báo kẻ trộm giả danh nhân viên công ty gas",
-        "level": "B1–B2",
+        "source": "Hapioclass VSTEP B1 - Đề rv1123fb-full03 - Part 1 (Câu 2)",
+        "title": "Bản tin cập nhật tình hình giao thông lúc 5 giờ 30",
+        "level": "B1",
         "audioUrl": "./audio/listening/lqt-infer-pr2.m4a",
         "durationLabel": "0:28",
         "transcript": [
           {
             "id": "lqt-infer-pr2-s0",
-            "speaker": "Police Warning",
-            "en": "Police are asking old age pensioners to be on the lookout for a thief who is posing as a gas board official. The thief, who is a well-dressed young man, calls at pensioners’ homes and tells them he is checking for gas leaks.",
-            "vi": "Cảnh sát đang kêu gọi người cao tuổi hưởng lương hưu cảnh giác với một tên trộm giả danh nhân viên công ty gas. Tên trộm – một thanh niên ăn mặc bảnh bao – gõ cửa nhà người già nói rằng đang kiểm tra rò rỉ gas."
+            "speaker": "Traffic Reporter",
+            "en": "Good afternoon. This is Daniel Radcliffe with your 5:30 traffic update. Traffic on Ocean View Highway is delayed an hour due to a three-car accident.",
+            "vi": "Chào buổi chiều. Tôi là Daniel Radcliffe cùng bản tin cập nhật giao thông lúc 5 giờ 30. Giao thông trên cao tốc Ocean View bị chậm một giờ do vụ tai nạn liên hoàn ba ô tô."
           },
           {
             "id": "lqt-infer-pr2-s1",
-            "speaker": "Police Warning",
-            "en": "While in the house, he steals any money he can find. Police have issued a special message advising them that gas board officials always wear a uniform and carry an official identity card.",
-            "vi": "Khi vào trong nhà, hắn lấy trộm mọi tiền bạc tìm thấy. Cảnh sát nhắc nhở nhân viên gas thật luôn mặc đồng phục và mang thẻ định danh chính thức."
+            "speaker": "Traffic Reporter",
+            "en": "Emergency crews are on their way, so if you haven't left work yet, please avoid the highway.",
+            "vi": "Đội cứu hộ đang trên đường tới hiện trường, nên nếu bạn chưa rời nơi làm việc thì hãy tránh tuyến cao tốc này."
+          },
+          {
+            "id": "lqt-infer-pr2-s2",
+            "speaker": "Traffic Reporter",
+            "en": "Meanwhile, the Richmond Bridge is clear, and downtown traffic is heavy but improves after Mission Street. Stay tuned for more updates later.",
+            "vi": "Trong khi đó, cầu Richmond thông thoáng, còn giao thông khu trung tâm khá đông nhưng sẽ đỡ hơn sau phố Mission. Hãy tiếp tục theo dõi để nghe thêm các bản tin cập nhật sau."
           }
         ],
         "questions": [
           {
             "id": "lqt-infer-pr2-q1",
             "num": 1,
-            "question": "Who are the police searching for?",
+            "question": "What is Daniel Radcliffe's likely professional role?",
             "options": [
               {
                 "letter": "A",
-                "text": "a gas board official"
+                "text": "An emergency crew dispatcher"
               },
               {
                 "letter": "B",
-                "text": "a well-dressed man"
+                "text": "A radio traffic reporter"
               },
               {
                 "letter": "C",
-                "text": "an old age pensioner"
+                "text": "A downtown police officer"
               },
               {
                 "letter": "D",
-                "text": "a witness"
+                "text": "A bridge maintenance worker"
               }
             ],
             "answer": "B",
             "evidenceSentenceIds": [
-              "lqt-infer-pr2-s0"
+              "lqt-infer-pr2-s0",
+              "lqt-infer-pr2-s2"
             ],
-            "explain": "Tên trộm chỉ giả danh ('posing as') nhân viên gas (loại A), nạn nhân là người già (loại C); mô tả nhận dạng đối tượng bị truy tìm là 'a well-dressed young man' → Chọn B."
+            "explain": "Các cụm đặc trưng của phát thanh viên radio đưa tin giao thông: 'with your 5:30 traffic update' và câu kết 'Stay tuned for more updates later' → Chọn B."
           }
         ]
       },
       {
         "id": "lqt-infer-pr3",
         "num": 3,
-        "source": "VSTEP Owl - Đề Listening 50 - Part 1 (Câu 8)",
-        "title": "Thông báo an toàn buổi trượt patin đầu mùa",
+        "source": "Hapioclass VSTEP B1 - Đề vlu1010pmc - Part 1 (Câu 6)",
+        "title": "Khách hàng hủy đơn đặt đồ ăn vì giao hàng quá chậm",
         "level": "B1",
         "audioUrl": "./audio/listening/lqt-infer-pr3.m4a",
-        "durationLabel": "0:15",
+        "durationLabel": "0:33",
         "transcript": [
           {
             "id": "lqt-infer-pr3-s0",
-            "speaker": "Announcement",
-            "en": "This weekend is the first outing of the in-line skating club for this season. Remember, you are not allowed to skate with the club unless you wear an approved safety helmet.",
-            "vi": "Cuối tuần này là buổi đi trượt đầu mùa của câu lạc bộ trượt patin. Hãy nhớ bạn không được phép tham gia nếu không đội mũ bảo hiểm đạt chuẩn."
+            "speaker": "Customer",
+            "en": "The app said my food would arrive in 25 minutes, but no driver has been found yet.",
+            "vi": "Ứng dụng báo đồ ăn của tôi sẽ tới trong 25 phút, nhưng đến giờ vẫn chưa tìm được tài xế."
           },
           {
             "id": "lqt-infer-pr3-s1",
-            "speaker": "Announcement",
-            "en": "You can ask Rea, the safety coordinator, if you are unsure about your gear.",
-            "vi": "Bạn có thể hỏi Rea, điều phối viên an toàn, nếu không chắc chắn về trang bị bảo hộ của mình."
+            "speaker": "Agent",
+            "en": "I'm sorry. Because of the flooding, it will now take about 70 minutes. You can cancel for free.",
+            "vi": "Tôi rất xin lỗi. Do ngập lụt nên giờ sẽ mất khoảng 70 phút. Chị có thể hủy đơn miễn phí ạ."
+          },
+          {
+            "id": "lqt-infer-pr3-s2",
+            "speaker": "Customer",
+            "en": "My guests arrive in 40 minutes. Could I pick it up myself?",
+            "vi": "Khách của tôi 40 phút nữa là đến rồi. Tôi có thể tự qua lấy không?"
+          },
+          {
+            "id": "lqt-infer-pr3-s3",
+            "speaker": "Agent",
+            "en": "I'm afraid the road to the restaurant is closed.",
+            "vi": "Tôi e là con đường dẫn tới nhà hàng đang bị phong tỏa ạ."
+          },
+          {
+            "id": "lqt-infer-pr3-s4",
+            "speaker": "Customer",
+            "en": "Then I'll cancel and cook something at home.",
+            "vi": "Vậy tôi sẽ hủy đơn và tự nấu món gì đó ở nhà."
           }
         ],
         "questions": [
           {
             "id": "lqt-infer-pr3-q1",
             "num": 1,
-            "question": "What does the speaker say about Rea?",
+            "question": "Why does the customer cancel the order?",
             "options": [
               {
                 "letter": "A",
-                "text": "She can answer questions about safety equipment."
+                "text": "The food would arrive too late"
               },
               {
                 "letter": "B",
-                "text": "She can teach people how to skate."
+                "text": "The restaurant has closed early"
               },
               {
                 "letter": "C",
-                "text": "She can provide a safety helmet."
+                "text": "Collecting it would be cheaper"
               },
               {
                 "letter": "D",
-                "text": "She can skate with others."
+                "text": "Her guests are not coming"
               }
             ],
             "answer": "A",
             "evidenceSentenceIds": [
-              "lqt-infer-pr3-s1"
+              "lqt-infer-pr3-s1",
+              "lqt-infer-pr3-s2"
             ],
-            "explain": "Câu cuối nêu rõ vai trò của Rea: 'ask Rea, the safety coordinator, if you are unsure about your gear' ('gear' = 'safety equipment') → Chọn A."
+            "explain": "Giao hàng mất khoảng 70 phút trong khi khách đến nhà chỉ sau 40 phút ('My guests arrive in 40 minutes'), lại không thể tự qua lấy vì đường bị chặn → đồ ăn sẽ đến quá muộn ('The food would arrive too late') → Chọn A."
           }
         ]
       }
