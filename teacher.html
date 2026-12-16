@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-  <title>Trang Giáo Viên — Quản lý Học viên (VSTEP Reading)</title>
+  <title>Trang Giáo Viên — Quản lý Học viên (VSTEP Reading &amp; Listening)</title>
   <link rel="icon" href="data:," />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,24 +13,61 @@
     href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700;800&family=Lexend:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles.css?v=20261128d" />
+  <link rel="stylesheet" href="./styles.css?v=20261216a" />
 </head>
 <body>
   <div id="teacher-app"></div>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="./supabase-config.js?v=20261128d"></script>
-  <script src="./supabase-client.js?v=20261128d"></script>
-  <script src="./vstep-reading-data.js?v=20261128d"></script>
+  <script src="./supabase-config.js?v=20261216a"></script>
+  <script src="./supabase-client.js?v=20261216a"></script>
+  <script src="./vstep-reading-data.js?v=20261216a"></script>
+  <script src="./vstep-question-types-data.js?v=20261216a"></script>
+  <script src="./vstep-listening-data.js?v=20261216a"></script>
   <script>
     (function () {
       const CLOUD = window.VstepReadingCloud;
-      const TESTS = window.VSTEP_READING_TESTS || [];
+      const READING_TESTS = window.VSTEP_READING_TESTS || [];
+      const READING_QTYPES = window.VSTEP_QUESTION_TYPES || [];
+      const LISTENING_QTYPES = window.VSTEP_LISTENING_QTYPES || [];
+      const LISTENING_PARTS = window.VSTEP_LISTENING_PARTS || [];
+      const LISTENING_TOTAL_UNITS = LISTENING_QTYPES.length + LISTENING_PARTS.length;
       const escapeHtml = CLOUD.escapeHtml;
 
-      const testById = {};
-      TESTS.forEach(t => {
-        testById[t.id] = t;
+      const catalogById = {};
+      READING_TESTS.forEach(t => {
+        catalogById[t.id] = { id: t.id, title: t.title, skill: "reading" };
       });
+      READING_QTYPES.forEach(qt => {
+        const id = `qtype-${qt.id}`;
+        catalogById[id] = { id, title: `Dạng ${qt.num}: ${qt.shortName}`, skill: "reading" };
+      });
+      LISTENING_QTYPES.forEach(lq => {
+        const id = `ls-qtype-${lq.id}`;
+        catalogById[id] = { id, title: `Listening Dạng ${lq.num}: ${lq.shortName}`, skill: "listening" };
+      });
+      LISTENING_PARTS.forEach(lp => {
+        const id = `ls-part-${lp.id}`;
+        catalogById[id] = { id, title: `Listening ${lp.shortName}`, skill: "listening" };
+      });
+
+      function getSubmissionSkill(row) {
+        const tid = String((row && row.test_id) || "");
+        const pid = String((row && row.part_id) || "");
+        if (pid === "ls-practice" || tid.startsWith("ls-qtype-") || tid.startsWith("ls-part-")) {
+          return "listening";
+        }
+        return "reading";
+      }
+
+      function calcScoreStats(list) {
+        if (!list || list.length === 0) return { count: 0, avg10: null, best10: null };
+        const sum = list.reduce((s, x) => s + x.score10, 0);
+        return {
+          count: list.length,
+          avg10: Math.round((sum / list.length) * 10) / 10,
+          best10: Math.max(...list.map(x => x.score10))
+        };
+      }
 
       const LEVEL_FILTER_OPTIONS = [
         { value: "all", label: "Tất cả trình độ" },
@@ -65,6 +102,7 @@
         submissions: [],
         submissionsByStudentId: {},
         draftFeedbackBySubId: {},
+        filterSkill: "all",
         filterClass: "all",
         filterLevel: "all",
         filterTest: "all",
@@ -188,7 +226,7 @@
             tState.dbError =
               "Bảng public.reading_submissions chưa được tạo trên Supabase (" +
               subsRes.error.message +
-              "). Vui lòng chạy file supabase-setup.sql trong Supabase SQL Editor để đồng bộ điểm Reading của học viên.";
+              "). Vui lòng chạy file supabase-setup.sql trong Supabase SQL Editor để đồng bộ điểm Reading & Listening của học viên.";
           }
 
           const rawProfiles = Array.isArray(profilesRes.data) ? profilesRes.data : [];
@@ -225,7 +263,8 @@
             if (isHiddenAdminAccount(prof.email, prof.full_name, prof.id)) return;
 
             const parsedProf = parsedById[row.user_id] || CLOUD.parseFullNameAndClass(prof.full_name || "");
-            const testObj = testById[row.test_id];
+            const skill = getSubmissionSkill(row);
+            const catalogObj = catalogById[row.test_id];
             const score = Number(row.score || 0);
             const total = Number(row.total || 40);
             const score10 =
@@ -239,8 +278,9 @@
               studentName: parsedProf.fullName || prof.email || "Học viên",
               studentClass: parsedProf.className || "",
               studentEmail: prof.email || "",
+              skill,
               testId: row.test_id,
-              testTitle: (testObj && testObj.title) || row.test_title || row.test_id,
+              testTitle: (catalogObj && catalogObj.title) || row.test_title || row.test_id,
               partId: row.part_id || "full",
               partTitle: row.part_title || (row.part_id === "full" ? "Full Test (40 câu)" : row.part_id),
               score,
@@ -267,13 +307,12 @@
           tState.students = profiles.map(p => {
             const parsedProf = parsedById[p.id] || CLOUD.parseFullNameAndClass(p.full_name || "");
             const mySubs = submissionsByStudentId[p.id] || [];
-            const avg10 =
-              mySubs.length > 0
-                ? Math.round((mySubs.reduce((sum, s) => sum + s.score10, 0) / mySubs.length) * 10) / 10
-                : null;
-            const best10 =
-              mySubs.length > 0 ? Math.max(...mySubs.map(s => s.score10)) : null;
-            const completedTests = new Set(mySubs.filter(s => s.partId === "full").map(s => s.testId)).size;
+            const readingSubs = mySubs.filter(s => s.skill === "reading");
+            const listeningSubs = mySubs.filter(s => s.skill === "listening");
+            const allStats = calcScoreStats(mySubs);
+            const readingStats = calcScoreStats(readingSubs);
+            const listeningStats = calcScoreStats(listeningSubs);
+            const completedTests = new Set(readingSubs.filter(s => s.partId === "full").map(s => s.testId)).size;
             return {
               id: p.id,
               name: parsedProf.fullName || p.email,
@@ -283,10 +322,16 @@
               authProvider: p.auth_provider || "email",
               createdAt: CLOUD.formatDateTime(p.created_at),
               lastActiveAt: CLOUD.formatDateTime(p.last_active_at),
-              submittedCount: mySubs.length,
+              submittedCount: allStats.count,
               completedTests,
-              avg10,
-              best10
+              avg10: allStats.avg10,
+              best10: allStats.best10,
+              readingCount: readingStats.count,
+              readingAvg10: readingStats.avg10,
+              readingBest10: readingStats.best10,
+              listeningCount: listeningStats.count,
+              listeningAvg10: listeningStats.avg10,
+              listeningBest10: listeningStats.best10
             };
           });
 
@@ -344,7 +389,7 @@
         const label = studentName ? `${studentName} (${studentEmail || ""})` : studentEmail || studentId;
         if (
           !confirm(
-            `Bạn có chắc muốn XOÁ VĨNH VIỄN tài khoản "${label}"?\n\nToàn bộ dữ liệu Reading, Writing và Speaking dùng chung tài khoản này trên Supabase sẽ bị xoá khỏi hệ thống.`
+            `Bạn có chắc muốn XOÁ VĨNH VIỄN tài khoản "${label}"?\n\nToàn bộ dữ liệu Reading, Listening, Writing và Speaking dùng chung tài khoản này trên Supabase sẽ bị xoá khỏi hệ thống.`
           )
         ) {
           return;
@@ -406,6 +451,11 @@
       // ======================================================================
       // FILTERING & CSV EXPORT
       // ======================================================================
+      function matchesSkillFilter(skill) {
+        if (tState.filterSkill === "all") return true;
+        return skill === tState.filterSkill;
+      }
+
       function matchesClassFilter(clsName) {
         if (tState.filterClass === "all") return true;
         if (tState.filterClass === "unassigned") return !clsName;
@@ -423,15 +473,21 @@
           .filter(st => matchesLevelFilter(st.targetLevel))
           .map(st => {
             const subs = (tState.submissionsByStudentId[st.id] || []).filter(sub => {
+              if (!matchesSkillFilter(sub.skill)) return false;
               if (tState.filterTest !== "all" && sub.testId !== tState.filterTest) return false;
               if (tState.filterBand !== "all" && sub.vstepBand !== tState.filterBand) return false;
               return true;
             });
-            const avg10 =
-              subs.length > 0
-                ? Math.round((subs.reduce((s, x) => s + x.score10, 0) / subs.length) * 10) / 10
-                : null;
-            return { ...st, scopedSubs: subs, scopedAvg10: avg10 };
+            const scopedStats = calcScoreStats(subs);
+            const scopedReading = calcScoreStats(subs.filter(s => s.skill === "reading"));
+            const scopedListening = calcScoreStats(subs.filter(s => s.skill === "listening"));
+            return {
+              ...st,
+              scopedSubs: subs,
+              scopedAvg10: scopedStats.avg10,
+              scopedReading,
+              scopedListening
+            };
           })
           .filter(st =>
             tState.filterTest === "all" && tState.filterBand === "all" ? true : st.scopedSubs.length > 0
@@ -443,6 +499,7 @@
         return list.filter(sub => {
           if (!studentId && !matchesClassFilter(sub.studentClass)) return false;
           if (!matchesLevelFilter(sub.targetLevel)) return false;
+          if (!matchesSkillFilter(sub.skill)) return false;
           if (tState.filterTest !== "all" && sub.testId !== tState.filterTest) return false;
           if (tState.filterBand !== "all" && sub.vstepBand !== tState.filterBand) return false;
           return true;
@@ -451,9 +508,10 @@
 
       function hasActiveFilters(isDetail) {
         if (isDetail) {
-          return tState.filterTest !== "all" || tState.filterBand !== "all";
+          return tState.filterSkill !== "all" || tState.filterTest !== "all" || tState.filterBand !== "all";
         }
         return (
+          tState.filterSkill !== "all" ||
           tState.filterClass !== "all" ||
           tState.filterLevel !== "all" ||
           tState.filterTest !== "all" ||
@@ -472,7 +530,8 @@
           "Lớp",
           "Email",
           "Mục tiêu",
-          "Đề thi",
+          "Kỹ năng",
+          "Đề / Bài luyện",
           "Phần thi",
           "Số câu đúng",
           "Tổng câu",
@@ -490,6 +549,7 @@
               sub.studentClass || "—",
               sub.studentEmail,
               sub.targetLevel,
+              sub.skill === "listening" ? "Listening" : "Reading",
               sub.testTitle,
               sub.partTitle,
               sub.score,
@@ -508,7 +568,8 @@
         const url = URL.createObjectURL(blob);
         const a = document.createElement("a");
         a.href = url;
-        a.download = `bao-cao-vstep-reading-${new Date().toISOString().slice(0, 10)}.csv`;
+        const skillSuffix = tState.filterSkill === "all" ? "reading-listening" : tState.filterSkill;
+        a.download = `bao-cao-vstep-${skillSuffix}-${new Date().toISOString().slice(0, 10)}.csv`;
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
@@ -522,6 +583,25 @@
         return className
           ? `<span class="class-badge-pill">${escapeHtml(className)}</span>`
           : `<span class="class-badge-pill unassigned">—</span>`;
+      }
+
+      function renderSkillBadge(skill) {
+        return skill === "listening"
+          ? `<span class="skill-pill listening">🎧 Listening</span>`
+          : `<span class="skill-pill reading">📖 Reading</span>`;
+      }
+
+      function renderSkillScoreCell(stats, emptyText) {
+        if (!stats || stats.count === 0) {
+          return `<span style="color:#A1A1AA;font-size:12.5px;">${emptyText || "Chưa làm"}</span>`;
+        }
+        const band = CLOUD.getVstepBandFromScore10(stats.avg10);
+        return `
+          <div class="teacher-skill-cell">
+            <strong>${stats.count}</strong> bài
+            <span class="${getBandPillClass(band.code)}">${stats.avg10.toFixed(1)}/10 - ${escapeHtml(band.code)}</span>
+          </div>
+        `;
       }
 
       function renderCheckingAuthView() {
@@ -568,13 +648,13 @@
           <div class="auth-wrapper">
             <div class="auth-card-box">
               <div style="margin-bottom:10px;">
-                <span class="auth-badge-tag green">TRANG GIÁO VIÊN - VSTEP READING</span>
+                <span class="auth-badge-tag green">TRANG GIÁO VIÊN - VSTEP READING &amp; LISTENING</span>
               </div>
               <h1 style="font-size:22px;font-weight:900;color:#18181B;margin-bottom:6px;">
                 Đăng nhập Quản trị Giáo viên
               </h1>
               <p style="font-size:13.5px;color:#52525B;line-height:1.55;margin-bottom:16px;">
-                Đăng nhập bằng tài khoản <strong>Giáo viên</strong> để quản lý học viên theo lớp, xem điểm bài đọc VSTEP Reading (thang 0–10) và xuất báo cáo.
+                Đăng nhập bằng tài khoản <strong>Giáo viên</strong> để quản lý học viên theo lớp, xem điểm bài luyện VSTEP Reading &amp; Listening (thang 0–10) và xuất báo cáo.
               </p>
 
               ${
@@ -645,13 +725,63 @@
         `;
       }
 
-      function renderSharedFilterBar(countLabel, isDetail) {
+      function renderTestFilterOptions() {
+        const showReading = tState.filterSkill !== "listening";
+        const showListening = tState.filterSkill !== "reading";
+        const allLabel =
+          tState.filterSkill === "reading"
+            ? "Tất cả đề & dạng Reading"
+            : tState.filterSkill === "listening"
+              ? `Tất cả ${LISTENING_TOTAL_UNITS} bài Listening`
+              : "Tất cả đề & bài luyện";
+        let html = `<option value="all" ${tState.filterTest === "all" ? "selected" : ""}>${escapeHtml(allLabel)}</option>`;
+        if (showReading && READING_TESTS.length > 0) {
+          html += `<optgroup label="📖 Đề VSTEP Reading (${READING_TESTS.length} đề)">${READING_TESTS.map(
+            t => `<option value="${escapeHtml(t.id)}" ${tState.filterTest === t.id ? "selected" : ""}>${escapeHtml(t.title)}</option>`
+          ).join("")}</optgroup>`;
+        }
+        if (showReading && READING_QTYPES.length > 0) {
+          html += `<optgroup label="📖 Dạng câu hỏi Reading (${READING_QTYPES.length} dạng)">${READING_QTYPES.map(qt => {
+            const id = `qtype-${qt.id}`;
+            return `<option value="${escapeHtml(id)}" ${tState.filterTest === id ? "selected" : ""}>Dạng ${escapeHtml(qt.num)}: ${escapeHtml(qt.shortName)}</option>`;
+          }).join("")}</optgroup>`;
+        }
+        if (showListening && LISTENING_QTYPES.length > 0) {
+          html += `<optgroup label="🎧 Dạng câu hỏi Listening (${LISTENING_QTYPES.length} dạng)">${LISTENING_QTYPES.map(lq => {
+            const id = `ls-qtype-${lq.id}`;
+            return `<option value="${escapeHtml(id)}" ${tState.filterTest === id ? "selected" : ""}>Listening Dạng ${escapeHtml(lq.num)}: ${escapeHtml(lq.shortName)}</option>`;
+          }).join("")}</optgroup>`;
+        }
+        if (showListening && LISTENING_PARTS.length > 0) {
+          html += `<optgroup label="🎧 3 Part Listening">${LISTENING_PARTS.map(lp => {
+            const id = `ls-part-${lp.id}`;
+            return `<option value="${escapeHtml(id)}" ${tState.filterTest === id ? "selected" : ""}>Listening ${escapeHtml(lp.shortName)}</option>`;
+          }).join("")}</optgroup>`;
+        }
+        return html;
+      }
+
+      function renderSharedFilterBar(countLabel, isDetail, skillCounts) {
         const showReset = hasActiveFilters(isDetail);
+        const sc = skillCounts || { all: tState.submissions.length, reading: 0, listening: 0 };
         return `
           <div class="teacher-filter-bar">
             <div class="teacher-filter-top">
               <div style="font-size:13.5px;font-weight:700;color:#18181B;">${countLabel}</div>
-              ${showReset ? `<button type="button" class="teacher-reset-filter-btn" id="btn-reset-filters">↺ Đặt lại bộ lọc</button>` : ""}
+              <div style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;">
+                <div class="level-switch-group" role="tablist" aria-label="Lọc theo kỹ năng">
+                  <button type="button" class="level-switch-btn ${tState.filterSkill === "all" ? "active" : ""}" data-filter-skill="all">
+                    Tất cả (${sc.all})
+                  </button>
+                  <button type="button" class="level-switch-btn ${tState.filterSkill === "reading" ? "active" : ""}" data-filter-skill="reading">
+                    📖 Reading (${sc.reading})
+                  </button>
+                  <button type="button" class="level-switch-btn ${tState.filterSkill === "listening" ? "active" : ""}" data-filter-skill="listening">
+                    🎧 Listening (${sc.listening})
+                  </button>
+                </div>
+                ${showReset ? `<button type="button" class="teacher-reset-filter-btn" id="btn-reset-filters">↺ Đặt lại bộ lọc</button>` : ""}
+              </div>
             </div>
             <div class="teacher-filter-controls">
               ${
@@ -668,9 +798,8 @@
                 `
                   : ""
               }
-              <select id="sel-filter-test" class="form-input teacher-filter-item" aria-label="Lọc theo đề thi">
-                <option value="all" ${tState.filterTest === "all" ? "selected" : ""}>Tất cả ${TESTS.length} đề thi</option>
-                ${TESTS.map(t => `<option value="${escapeHtml(t.id)}" ${tState.filterTest === t.id ? "selected" : ""}>${escapeHtml(t.title)}</option>`).join("")}
+              <select id="sel-filter-test" class="form-input teacher-filter-item" aria-label="Lọc theo đề thi hoặc bài luyện">
+                ${renderTestFilterOptions()}
               </select>
               <select id="sel-filter-band" class="form-input teacher-filter-item" aria-label="Lọc theo kết quả Band">
                 ${BAND_FILTER_OPTIONS.map(o => `<option value="${escapeHtml(o.value)}" ${tState.filterBand === o.value ? "selected" : ""}>${escapeHtml(o.label)}</option>`).join("")}
@@ -682,9 +811,18 @@
 
       function renderStudentsTableSection() {
         const filteredStudents = getFilteredStudents();
+        const classLevelSubs = tState.submissions.filter(
+          sub => matchesClassFilter(sub.studentClass) && matchesLevelFilter(sub.targetLevel)
+        );
+        const skillCounts = {
+          all: classLevelSubs.length,
+          reading: classLevelSubs.filter(s => s.skill === "reading").length,
+          listening: classLevelSubs.filter(s => s.skill === "listening").length
+        };
         const filterBarHtml = renderSharedFilterBar(
           `Danh sách học viên — <strong>${filteredStudents.length}</strong> / ${tState.students.length}`,
-          false
+          false,
+          skillCounts
         );
 
         if (filteredStudents.length === 0) {
@@ -696,6 +834,9 @@
           `;
         }
 
+        const isAllSkill = tState.filterSkill === "all";
+        const skillLabel = tState.filterSkill === "listening" ? "Listening" : "Reading";
+
         return `
           ${filterBarHtml}
           <div class="teacher-table-wrap">
@@ -704,8 +845,11 @@
                 <tr>
                   <th>Học viên</th>
                   <th>Lớp</th>
-                  <th>Số lượt nộp bài</th>
-                  <th>Điểm TB (thang 10)</th>
+                  ${
+                    isAllSkill
+                      ? `<th>📖 Reading</th><th>🎧 Listening</th>`
+                      : `<th>Số lượt nộp ${skillLabel}</th><th>Điểm TB ${skillLabel}</th>`
+                  }
                   <th style="text-align:right;">Thao tác</th>
                 </tr>
               </thead>
@@ -724,16 +868,30 @@
                         </div>
                       </td>
                       <td data-label="Lớp">${renderClassBadge(st.className)}</td>
-                      <td data-label="Số lượt nộp">
-                        <strong>${st.scopedSubs.length}</strong> bài <span style="color:#71717A;font-size:12px;">(${st.completedTests} Full Test)</span>
-                      </td>
-                      <td data-label="Điểm TB">
-                        ${
-                          st.scopedAvg10 !== null
-                            ? `<span class="${getBandPillClass(avgBand.code)}">${st.scopedAvg10.toFixed(1)}/10 - ${escapeHtml(avgBand.code)}</span>`
-                            : `<span style="color:#A1A1AA;font-size:12.5px;">Chưa làm bài</span>`
-                        }
-                      </td>
+                      ${
+                        isAllSkill
+                          ? `
+                            <td data-label="Reading">${renderSkillScoreCell(st.scopedReading, "Chưa làm")}</td>
+                            <td data-label="Listening">${renderSkillScoreCell(st.scopedListening, "Chưa làm")}</td>
+                          `
+                          : `
+                            <td data-label="Số lượt nộp">
+                              <strong>${st.scopedSubs.length}</strong> bài
+                              ${
+                                tState.filterSkill === "reading"
+                                  ? `<span style="color:#71717A;font-size:12px;">(${st.completedTests} Full Test)</span>`
+                                  : `<span style="color:#71717A;font-size:12px;">(${st.listeningCount}/${LISTENING_TOTAL_UNITS} bài)</span>`
+                              }
+                            </td>
+                            <td data-label="Điểm TB">
+                              ${
+                                st.scopedAvg10 !== null
+                                  ? `<span class="${getBandPillClass(avgBand.code)}">${st.scopedAvg10.toFixed(1)}/10 - ${escapeHtml(avgBand.code)}</span>`
+                                  : `<span style="color:#A1A1AA;font-size:12.5px;">Chưa làm bài</span>`
+                              }
+                            </td>
+                          `
+                      }
                       <td data-label="Thao tác" class="td-actions-right">
                         <button type="button" class="top-pill-btn student-view-subs-btn" data-view-student-subs="${escapeHtml(st.id)}">
                           Xem kết quả (${st.scopedSubs.length}) →
@@ -750,7 +908,19 @@
       }
 
       function renderStudentSubmissionsSection(studentObj) {
+        const allMySubs = tState.submissionsByStudentId[studentObj.id] || [];
         const studentSubs = getFilteredSubmissionsForStudent(studentObj.id);
+        const skillCounts = {
+          all: allMySubs.length,
+          reading: allMySubs.filter(s => s.skill === "reading").length,
+          listening: allMySubs.filter(s => s.skill === "listening").length
+        };
+        const skillScopeText =
+          tState.filterSkill === "reading"
+            ? "VSTEP Reading"
+            : tState.filterSkill === "listening"
+              ? "VSTEP Listening"
+              : "Reading &amp; Listening";
         return `
           <div class="student-drilldown-bar">
             <button type="button" class="nb-back-btn" id="btn-back-to-students">
@@ -767,24 +937,26 @@
           </div>
 
           ${renderSharedFilterBar(
-            `Kết quả VSTEP Reading của <strong>${escapeHtml(studentObj.name)}</strong> — <strong>${studentSubs.length}</strong> lượt nộp`,
-            true
+            `Kết quả ${skillScopeText} của <strong>${escapeHtml(studentObj.name)}</strong> — <strong>${studentSubs.length}</strong> lượt nộp`,
+            true,
+            skillCounts
           )}
 
           ${
             studentSubs.length === 0
-              ? `<div style="padding:36px 20px;text-align:center;border:2px dashed #D4D4D8;background:#FFFFFF;color:#52525B;border-radius:10px;"><p style="font-size:15px;font-weight:700;">Học viên chưa có lượt nộp Reading nào khớp bộ lọc.</p></div>`
+              ? `<div style="padding:36px 20px;text-align:center;border:2px dashed #D4D4D8;background:#FFFFFF;color:#52525B;border-radius:10px;"><p style="font-size:15px;font-weight:700;">Học viên chưa có lượt nộp ${skillScopeText} nào khớp bộ lọc.</p></div>`
               : studentSubs
                   .map(sub => {
                     const fbVal =
                       tState.draftFeedbackBySubId[sub.submissionId] != null
                         ? tState.draftFeedbackBySubId[sub.submissionId]
                         : sub.teacherFeedback;
-                    const partKeys = Object.keys(sub.partScores || {});
+                    const partKeys = Object.keys(sub.partScores || {}).filter(pk => /^p\d+$/i.test(pk));
                     return `
                     <div class="submission-review-card">
                       <div class="submission-review-top">
                         <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px;">
+                          ${renderSkillBadge(sub.skill)}
                           <span class="class-badge-pill">${escapeHtml(sub.testTitle)}</span>
                           <span style="font-size:12.5px;font-weight:700;color:#18181B;background:#FAF8F3;border:1px solid #E4E4E7;padding:2px 8px;border-radius:5px;">
                             ${escapeHtml(sub.partTitle)}
@@ -873,7 +1045,11 @@
                   </div>
                   <div class="student-info-row">
                     <span class="student-info-label">Lượt nộp Reading</span>
-                    <span class="student-info-value"><strong>${st.submittedCount}</strong> lượt (${st.completedTests} Full Test)${st.best10 !== null ? ` - Cao nhất: <strong>${st.best10.toFixed(1)}/10</strong>` : ""}</span>
+                    <span class="student-info-value"><strong>${st.readingCount}</strong> lượt (${st.completedTests} Full Test)${st.readingBest10 !== null ? ` - Cao nhất: <strong>${st.readingBest10.toFixed(1)}/10</strong>` : ""}</span>
+                  </div>
+                  <div class="student-info-row">
+                    <span class="student-info-label">Lượt nộp Listening</span>
+                    <span class="student-info-value"><strong>${st.listeningCount}</strong>/${LISTENING_TOTAL_UNITS} bài${st.listeningBest10 !== null ? ` - Cao nhất: <strong>${st.listeningBest10.toFixed(1)}/10</strong>` : ""}</span>
                   </div>
                   <div class="student-info-row">
                     <span class="student-info-label">Ngày tham gia</span>
@@ -910,10 +1086,21 @@
       }
 
       function renderTeacherDashboard() {
-        const avgAll =
-          tState.submissions.length > 0
-            ? (tState.submissions.reduce((s, x) => s + x.score10, 0) / tState.submissions.length).toFixed(1)
-            : "—";
+        const readingStats = calcScoreStats(tState.submissions.filter(s => s.skill === "reading"));
+        const listeningStats = calcScoreStats(tState.submissions.filter(s => s.skill === "listening"));
+        const scopedAllStats =
+          tState.filterSkill === "reading"
+            ? readingStats
+            : tState.filterSkill === "listening"
+              ? listeningStats
+              : calcScoreStats(tState.submissions);
+        const avgLabel =
+          tState.filterSkill === "reading"
+            ? "Điểm TB Reading"
+            : tState.filterSkill === "listening"
+              ? "Điểm TB Listening"
+              : "Điểm TB toàn hệ thống";
+        const avgDisplay = scopedAllStats.avg10 !== null ? scopedAllStats.avg10.toFixed(1) : "—";
         const selectedStudentObj = tState.selectedStudentId
           ? tState.students.find(s => s.id === tState.selectedStudentId)
           : null;
@@ -929,7 +1116,7 @@
                     </span>
                     <div class="ej-sb-logo-text">
                       <span class="ej-sb-logo-main">Quản lý Học viên</span>
-                      <span class="ej-sb-logo-sub">VSTEP Reading</span>
+                      <span class="ej-sb-logo-sub">Reading &amp; Listening</span>
                     </div>
                   </button>
                 </div>
@@ -956,18 +1143,26 @@
                   : ""
               }
 
-              <div class="teacher-stats-grid teacher-stats-3col">
+              <div class="teacher-stats-grid teacher-stats-4col">
                 <div class="teacher-stat-card">
                   <div class="teacher-stat-label">Tổng số học viên</div>
                   <div class="teacher-stat-value">${tState.students.length}</div>
+                  <div class="teacher-stat-sub">Tổng ${tState.submissions.length} lượt nộp</div>
                 </div>
                 <div class="teacher-stat-card">
-                  <div class="teacher-stat-label">Lượt nộp bài Reading</div>
-                  <div class="teacher-stat-value" style="color:#15803D;">${tState.submissions.length}</div>
+                  <div class="teacher-stat-label">📖 Bài nộp Reading</div>
+                  <div class="teacher-stat-value" style="color:#15803D;">${readingStats.count}</div>
+                  <div class="teacher-stat-sub">${readingStats.avg10 !== null ? `TB ${readingStats.avg10.toFixed(1)}/10` : "Chưa có bài"}</div>
                 </div>
                 <div class="teacher-stat-card">
-                  <div class="teacher-stat-label">Điểm TB toàn hệ thống</div>
-                  <div class="teacher-stat-value" style="color:#B45309;">${avgAll}${avgAll !== "—" ? "/10" : ""}</div>
+                  <div class="teacher-stat-label">🎧 Bài nộp Listening</div>
+                  <div class="teacher-stat-value" style="color:#0369A1;">${listeningStats.count}</div>
+                  <div class="teacher-stat-sub">${listeningStats.avg10 !== null ? `TB ${listeningStats.avg10.toFixed(1)}/10` : "Chưa có bài"}</div>
+                </div>
+                <div class="teacher-stat-card">
+                  <div class="teacher-stat-label">${avgLabel}</div>
+                  <div class="teacher-stat-value" style="color:#B45309;">${avgDisplay}${avgDisplay !== "—" ? "/10" : ""}</div>
+                  <div class="teacher-stat-sub">${scopedAllStats.count > 0 ? `${scopedAllStats.count} lượt nộp` : "Chưa có dữ liệu"}</div>
                 </div>
               </div>
 
@@ -1087,9 +1282,22 @@
         bindSel("sel-filter-test", "filterTest");
         bindSel("sel-filter-band", "filterBand");
 
+        document.querySelectorAll("[data-filter-skill]").forEach(btn => {
+          btn.onclick = () => {
+            const nextSkill = btn.getAttribute("data-filter-skill") || "all";
+            tState.filterSkill = nextSkill;
+            if (tState.filterTest !== "all" && nextSkill !== "all") {
+              const cat = catalogById[tState.filterTest];
+              if (cat && cat.skill !== nextSkill) tState.filterTest = "all";
+            }
+            renderTeacherApp();
+          };
+        });
+
         const btnReset = document.getElementById("btn-reset-filters");
         if (btnReset) {
           btnReset.onclick = () => {
+            tState.filterSkill = "all";
             tState.filterClass = "all";
             tState.filterLevel = "all";
             tState.filterTest = "all";

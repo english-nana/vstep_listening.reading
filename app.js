@@ -4674,14 +4674,16 @@
       const rec = ensureListeningPartState(lq.id);
       const prog = getListeningPartProgress(lq);
       const isDone = isListeningUnitCompleted(lq);
-      return { unit: lq, rec, prog, isDone };
+      const cloud = cloudState.submissionsByKey[`ls-qtype-${lq.id}__ls-practice`];
+      return { unit: lq, rec, prog, isDone, cloud };
     }).filter(x => x.isDone || x.prog.checkedExCount > 0);
 
     const lsPartList = LISTENING_PARTS.map(lp => {
       const rec = ensureListeningPartState(lp.id);
       const prog = getListeningPartProgress(lp);
       const isDone = isListeningUnitCompleted(lp);
-      return { unit: lp, rec, prog, isDone };
+      const cloud = cloudState.submissionsByKey[`ls-part-${lp.id}__ls-practice`];
+      return { unit: lp, rec, prog, isDone, cloud };
     }).filter(x => x.isDone || x.prog.checkedExCount > 0);
 
     return `
@@ -4709,8 +4711,9 @@
           ${lsQtList.length > 0 ? `
             <h2 class="wr-history-group-title">🎯 5 Dạng Câu Hỏi Listening (${lsQtList.length}/${LISTENING_QTYPES.length})</h2>
             <div class="ej-history-list" style="margin-bottom:22px;">
-              ${lsQtList.map(({ unit, rec, prog, isDone }) => {
+              ${lsQtList.map(({ unit, rec, prog, isDone, cloud }) => {
                 const pct = prog.totalQ ? Math.round((prog.correctQ / prog.totalQ) * 100) : 0;
+                const fb = cloud && cloud.teacher_feedback ? cloud.teacher_feedback.trim() : "";
                 return `
                   <div class="ej-history-card">
                     <div class="ej-history-left">
@@ -4721,6 +4724,7 @@
                       </div>
                       <div class="ej-history-title">${escapeHtml(unit.name)}</div>
                       ${rec.submittedAt ? `<div class="ej-history-meta">Cập nhật lúc ${escapeHtml(formatDateTime(rec.submittedAt))}</div>` : ""}
+                      ${fb ? `<div style="margin-top:6px;font-size:12.8px;color:#166534;background:#F0FDF4;border:1px solid #86EFAC;padding:6px 9px;border-radius:6px;">👨‍🏫 <strong>Nhận xét GV:</strong> ${escapeHtml(fb)}</div>` : ""}
                     </div>
                     <button type="button" class="nb-back-btn" data-open-ls-qtype="${escapeHtml(unit.id)}">
                       Xem lại &amp; Nghe lại →
@@ -4734,8 +4738,9 @@
           ${lsPartList.length > 0 ? `
             <h2 class="wr-history-group-title">🎧 3 Part Listening (${lsPartList.length}/${LISTENING_PARTS.length})</h2>
             <div class="ej-history-list">
-              ${lsPartList.map(({ unit, rec, prog, isDone }) => {
+              ${lsPartList.map(({ unit, rec, prog, isDone, cloud }) => {
                 const pct = prog.totalQ ? Math.round((prog.correctQ / prog.totalQ) * 100) : 0;
+                const fb = cloud && cloud.teacher_feedback ? cloud.teacher_feedback.trim() : "";
                 return `
                   <div class="ej-history-card">
                     <div class="ej-history-left">
@@ -4746,6 +4751,7 @@
                       </div>
                       <div class="ej-history-title">${escapeHtml(unit.name)}</div>
                       ${rec.submittedAt ? `<div class="ej-history-meta">Cập nhật lúc ${escapeHtml(formatDateTime(rec.submittedAt))}</div>` : ""}
+                      ${fb ? `<div style="margin-top:6px;font-size:12.8px;color:#166534;background:#F0FDF4;border:1px solid #86EFAC;padding:6px 9px;border-radius:6px;">👨‍🏫 <strong>Nhận xét GV:</strong> ${escapeHtml(fb)}</div>` : ""}
                     </div>
                     <button type="button" class="nb-back-btn" data-open-ls-part="${escapeHtml(unit.id)}">
                       Xem lại &amp; Nghe lại →
@@ -5549,6 +5555,7 @@
           const unitProg = getListeningPartProgress(activePart);
           if (unitProg.isDone) {
             lsRec.submitted = true;
+            lsRec.submittedAt = new Date().toISOString();
             stu.completedListeningIds[activePart.id] = true;
             const isLsQt = Boolean(LS_QT_BY_ID[activePart.id]);
             const score10 = computeVstepScore10(unitProg.correctQ, unitProg.totalQ || 1);
@@ -6337,7 +6344,8 @@
               stu.listeningPractice[lsId] = {
                 answers: row.answers_json || {},
                 checkedEx: checkedMap,
-                submitted: true
+                submitted: true,
+                submittedAt: row.submitted_at || row.updated_at || ""
               };
             }
           }

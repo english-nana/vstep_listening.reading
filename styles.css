@@ -5520,6 +5520,24 @@ button, input, select, textarea {
     gap: 8px;
   }
 
+  .teacher-stats-4col {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px;
+  }
+
+  .teacher-stats-4col .teacher-stat-card {
+    padding: 10px 10px;
+  }
+
+  .teacher-stats-4col .teacher-stat-label {
+    font-size: 10.5px;
+    line-height: 1.3;
+  }
+
+  .teacher-stats-4col .teacher-stat-value {
+    font-size: 20px;
+  }
+
   .teacher-stats-3col .teacher-stat-card {
     padding: 10px 10px;
   }
@@ -5739,6 +5757,50 @@ button, input, select, textarea {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
   margin-bottom: 16px;
+}
+
+.teacher-stats-4col {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.teacher-stat-sub {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #71717A;
+  margin-top: 4px;
+}
+
+.skill-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 5px;
+  border: 1.5px solid #18181B;
+  white-space: nowrap;
+}
+
+.skill-pill.reading {
+  background: #FEF3C7;
+  color: #92400E;
+  border-color: #D97706;
+}
+
+.skill-pill.listening {
+  background: #E0F2FE;
+  color: #075985;
+  border-color: #0284C7;
+}
+
+.teacher-skill-cell {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
 }
 
 .teacher-filter-top {
