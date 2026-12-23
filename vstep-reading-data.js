@@ -15,7 +15,7 @@ window.VSTEP_READING_THEORY = {
     {
       "big": "4 Part",
       "title": "Độ khó tăng dần từ B1 → B2 → C1",
-      "desc": "Part 1 (câu 1–10) chủ đề quen thuộc mức B1; Part 2 & 3 học thuật trung bình mức B1–B2; Part 4 chuyên sâu mức B2–C1."
+      "desc": "Part 1 (câu 1–10) chủ đề quen thuộc; Part 2 & 3 học thuật trung bình; Part 4 chuyên sâu."
     },
     {
       "big": "Thang 0–10",

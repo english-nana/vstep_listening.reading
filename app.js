@@ -331,8 +331,9 @@
     currentQuestionTypeId: "", // "" = overview of 8 types, else qt.id
     currentListeningPartId: "", // "" = overview of 3 parts, else "part-1" | "part-2" | "part-3"
     currentListeningQtId: "",   // "" = overview of 5 listening qtypes, else ls-qt-*
-    lsStudioItemByPart: {},     // partId -> active single track in focused Part 2/3 studio
+    lsStudioItemByPart: {},     // partId -> active single track/set in focused Part 1/2/3 studio
     lsStudioTheoryByPart: {},   // partId -> boolean (theory subview open)
+    lsPart1TrackBySet: {},      // setId -> active track index (0..7) for 8-track Part 1 sets
     sbLsSkillCollapsed: false,
     sbRdSkillCollapsed: false,
     lsTranscriptOpen: {},      // itemId -> boolean (hidden by default)
@@ -2212,7 +2213,6 @@
       const lsPartsGroupLocked = strictOn && !lsQtStats.allDone;
       const lsDoneUnits = lsQtStats.doneCount + lsPartStats.doneCount;
       const lsTotalUnits = LISTENING_QTYPES.length + LISTENING_PARTS.length;
-      const lsPct = lsTotalUnits ? Math.min(100, Math.round((lsDoneUnits / lsTotalUnits) * 100)) : 0;
       const lsSubmittedCount = [...LISTENING_QTYPES, ...LISTENING_PARTS].filter(u => {
         const p = getListeningPartProgress(u);
         return isListeningUnitCompleted(u) || p.checkedExCount > 0;
@@ -2324,15 +2324,6 @@
           </nav>
 
           <div class="vs-sb-footer">
-            <div class="vs-sb-progress-card">
-              <div class="vs-sb-progress-top">
-                <span>Tiến độ Listening</span>
-                <strong>${lsDoneUnits}/${lsTotalUnits} bài</strong>
-              </div>
-              <div class="vs-sb-progress-track">
-                <div class="vs-sb-progress-fill" style="width:${lsPct}%;"></div>
-              </div>
-            </div>
             <button type="button" class="vs-sb-collapse-footer-btn" id="ej-sidebar-collapse-btn" title="Thu gọn / mở rộng menu">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="11 17 6 12 11 7"/><polyline points="18 17 13 12 18 7"/></svg>
               <span class="ej-sb-label">Thu gọn menu</span>
@@ -2349,7 +2340,6 @@
     const testsGroupLocked = strictOn && !qtStats.allDone;
     const rdDoneUnits = qtStats.doneCount + testStats.doneCount;
     const rdTotalUnits = QUESTION_TYPES.length + TESTS.length;
-    const rdPct = rdTotalUnits ? Math.min(100, Math.round((rdDoneUnits / rdTotalUnits) * 100)) : 0;
     const rdSubmittedCount = qtStats.doneCount + donePassages;
     const rdPrimaryNav = testsGroupLocked ? "question-types" : "home";
 
@@ -2465,15 +2455,6 @@
         </nav>
 
         <div class="vs-sb-footer">
-          <div class="vs-sb-progress-card">
-            <div class="vs-sb-progress-top">
-              <span>Tiến độ Reading</span>
-              <strong>${rdDoneUnits}/${rdTotalUnits} bài</strong>
-            </div>
-            <div class="vs-sb-progress-track">
-              <div class="vs-sb-progress-fill" style="width:${rdPct}%;"></div>
-            </div>
-          </div>
           <button type="button" class="vs-sb-collapse-footer-btn" id="ej-sidebar-collapse-btn" title="Thu gọn / mở rộng menu">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="11 17 6 12 11 7"/><polyline points="18 17 13 12 18 7"/></svg>
             <span class="ej-sb-label">Thu gọn menu</span>
@@ -3039,10 +3020,7 @@
             aria-expanded="${isBodyOpen ? "true" : "false"}"
             title="${isBodyOpen ? "Bấm để ẩn transcript" : "Bấm để hiện transcript"}"
           ><span class="ls-p3-tr-title">Transcript</span></button>
-          <div class="ls-p3-tr-tip">
-            <span class="ls-p3-tip-ico" aria-hidden="true">💡</span>
-            <span>Bấm <strong>▷ mốc thời gian</strong> để tua file nghe tới đúng câu đó · Bấm trực tiếp vào câu để hiện nghĩa tiếng Việt <span style="color:#991B1B;">màu đỏ đậm</span> kế bên.</span>
-          </div>
+          <p class="ls-p3-tr-tip">Bấm <strong>▷ mốc thời gian</strong> để tua file nghe tới đúng câu đó · Bấm trực tiếp vào câu để hiện nghĩa.</p>
         </div>
         <div class="ls-p3-script-box" data-ls-p3-script-box="${escapeHtml(item.id)}">
           ${rowsHtml}
@@ -3051,7 +3029,13 @@
     `;
   }
 
-  function renderPart3StudioHtml(unit) {
+  function renderPart3StudioHtml(unit, mode) {
+    const isQtMode = mode === "qtype";
+    const unitList = isQtMode ? LISTENING_QTYPES : LISTENING_PARTS;
+    const backNav = isQtMode ? "listening-qtypes" : "listening-home";
+    const backLabel = isQtMode ? `Tất cả ${LISTENING_QTYPES.length} Dạng Câu Hỏi Listening` : "Tất cả 3 Part Listening";
+    const shortBackLabel = isQtMode ? "← 5 dạng câu hỏi" : "← Danh sách Part";
+    const heroPill = isQtMode ? `DẠNG ${escapeHtml(unit.num)} / 0${LISTENING_QTYPES.length}` : `PART ${escapeHtml(unit.num)} / 03`;
     const examples = unit.examples || [];
     const exercises = unit.exercises || [];
     const allItems = [
@@ -3075,12 +3059,12 @@
         <main class="home-container">
           <div style="margin-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
             <button type="button" class="nb-back-btn" data-ls-p3-theory-toggle="0">← Quay lại ${escapeHtml(activeEntry.shortLabel)}</button>
-            <button type="button" class="nb-back-btn" data-sb-nav="listening-home">Tất cả 3 Part Listening</button>
+            <button type="button" class="nb-back-btn" data-sb-nav="${backNav}">${backLabel}</button>
           </div>
           <section class="qt-hero-card">
             <div class="qt-hero-badges">
-              <span class="qt-meta-pill yellow">PART ${escapeHtml(unit.num)} / 03</span>
-              <span class="qt-meta-pill">${escapeHtml(unit.examMeta || "")}</span>
+              <span class="qt-meta-pill yellow">${heroPill}</span>
+              <span class="qt-meta-pill">${escapeHtml(unit.frequency || unit.examMeta || "")}</span>
             </div>
             <h1 class="home-h1" style="margin-bottom:8px;">${escapeHtml(unit.name)}</h1>
             <p class="home-desc" style="margin-bottom:0;">${escapeHtml(unit.meaning)}</p>
@@ -3120,6 +3104,16 @@
 
     const rec = ensureListeningPartState(unit.id);
     const qList = ex.questions || [];
+    const trackList = Array.isArray(ex.tracks) && ex.tracks.length > 0 ? ex.tracks : null;
+    const activeTrackIdx = trackList
+      ? Math.max(0, Math.min(trackList.length - 1, state.lsPart1TrackBySet[ex.id] || 0))
+      : 0;
+    const activeTrack = trackList ? trackList[activeTrackIdx] : ex;
+    const shownQList = trackList ? qList.filter(q => q.trackId === activeTrack.id) : qList;
+    const transcriptTarget = trackList
+      ? { id: activeTrack.id, audioUrl: activeTrack.audioUrl, transcript: activeTrack.transcript || [], questions: shownQList }
+      : ex;
+
     const isChecked = isExample
       ? Boolean(state.lsExampleAnalysisOpen[ex.id])
       : Boolean(rec.submitted || rec.checkedEx[ex.id]);
@@ -3133,12 +3127,30 @@
         }).length
       : 0;
 
-    const aud = listeningAudioMap[ex.id];
+    const aud = listeningAudioMap[activeTrack.id];
     const isPlaying = Boolean(aud && !aud.paused && !aud.ended);
     const curSec = aud ? (aud.currentTime || 0) : 0;
     const durSec = aud && isFinite(aud.duration) && aud.duration > 0 ? aud.duration : 0;
     const pct = durSec > 0 ? Math.min(100, Math.round((curSec / durSec) * 1000) / 10) : 0;
-    const durText = durSec > 0 ? formatAudioTime(durSec) : (ex.durationLabel || "0:00");
+    const durText = durSec > 0 ? formatAudioTime(durSec) : (activeTrack.durationLabel || "0:00");
+
+    const subBarHtml = trackList ? `
+      <div class="ls-p1-subbar">
+        <div class="ls-p1-q-pills">
+          ${trackList.map((tr, i) => {
+            const q = qList.find(x => x.trackId === tr.id);
+            const picked = q ? String((isExample ? state.lsExampleSelections[q.id] : rec.answers[q.id]) || "").toUpperCase() : "";
+            const cls = [
+              "ls-p1-q-pill",
+              i === activeTrackIdx ? "active" : "",
+              isChecked && q ? (picked === q.answer ? "is-ok" : "is-bad") : (picked ? "is-answered" : "")
+            ].filter(Boolean).join(" ");
+            return `<button type="button" class="${cls}" data-ls-p1-track-set="${escapeHtml(ex.id)}" data-ls-p1-track-idx="${i}" title="${escapeHtml(tr.title || `Câu ${i + 1}`)}">${i + 1}</button>`;
+          }).join("")}
+        </div>
+        <span class="ls-p1-sub-label">Câu ${activeTrackIdx + 1}/${trackList.length}${activeTrack.title ? ` · ${escapeHtml(activeTrack.title)}` : ""}</span>
+      </div>
+    ` : "";
 
     const isEntryDone = entry => entry.kind === "example"
       ? Boolean(state.lsExampleAnalysisOpen[entry.item.id])
@@ -3157,7 +3169,7 @@
         ? `<button type="button" class="ls-p3-cta-btn" ${isExample ? `data-ls-check-example="${escapeHtml(ex.id)}"` : `data-ls-check-ex="${escapeHtml(ex.id)}"`}>✓ Kiểm tra</button>`
         : `<span class="ls-p3-progress-txt">${answeredCount}/${qList.length} câu</span>`;
 
-    const questionsHtml = qList.map(q => {
+    const questionsHtml = shownQList.map(q => {
       const picked = String((isExample ? state.lsExampleSelections[q.id] : rec.answers[q.id]) || "").toUpperCase();
       const isRight = isChecked && picked === q.answer;
       const qidAttr = isExample ? "data-ls-ex-qid" : "data-ls-pr-qid";
@@ -3195,16 +3207,31 @@
       `;
     }).join("");
 
-    const unitIdx = LISTENING_PARTS.findIndex(x => x.id === unit.id);
-    const nextPartUnit = unitIdx >= 0 && unitIdx < LISTENING_PARTS.length - 1 ? LISTENING_PARTS[unitIdx + 1] : null;
-    const nextPartLock = nextPartUnit ? getListeningPartLockInfo(nextPartUnit) : { locked: false };
-    const rdQtStats = getReadingQTypesUnlockStats();
-    const rdTarget = isStrictProgressionActive() && !rdQtStats.allDone ? "question-types" : "home";
+    const unitIdx = unitList.findIndex(x => x.id === unit.id);
+    const nextUnit = unitIdx >= 0 && unitIdx < unitList.length - 1 ? unitList[unitIdx + 1] : null;
+    const nextUnitLock = !isQtMode && nextUnit ? getListeningPartLockInfo(nextUnit) : { locked: false };
+    const nextUnitAttr = isQtMode ? "data-open-ls-qtype" : "data-open-ls-part";
+    const lsQtStats = isQtMode ? getListeningQTypesUnlockStats() : null;
+    const rdQtStats = !isQtMode ? getReadingQTypesUnlockStats() : null;
+    const rdTarget = !isQtMode && isStrictProgressionActive() && !rdQtStats.allDone ? "question-types" : "home";
     const endNavBtn = nextEntry
       ? `<button type="button" class="ls-p3-cta-btn" data-ls-p3-select-item="${escapeHtml(nextEntry.item.id)}">Bài tiếp: ${escapeHtml(nextEntry.shortLabel)} →</button>`
-      : nextPartUnit
-        ? `<button type="button" class="${nextPartLock.locked ? "ls-p3-flat-btn" : "ls-p3-cta-btn"}" data-open-ls-part="${escapeHtml(nextPartUnit.id)}" title="${escapeHtml(nextPartLock.locked ? nextPartLock.reason : "")}">${nextPartLock.locked ? "🔒 " : ""}Sang ${escapeHtml(nextPartUnit.shortName)} →</button>`
-        : `<button type="button" class="ls-p3-cta-btn" data-sb-nav="${rdTarget}">Sang học Reading →</button>`;
+      : nextUnit
+        ? `<button type="button" class="${nextUnitLock.locked ? "ls-p3-flat-btn" : "ls-p3-cta-btn"}" ${nextUnitAttr}="${escapeHtml(nextUnit.id)}" title="${escapeHtml(nextUnitLock.locked ? nextUnitLock.reason : "")}">${nextUnitLock.locked ? "🔒 " : ""}Sang ${escapeHtml(nextUnit.shortName)} →</button>`
+        : isQtMode
+          ? (isStrictProgressionActive() && !lsQtStats.allDone
+              ? `<button type="button" class="ls-p3-flat-btn" data-sb-nav="listening-home">🔒 Hoàn thành đủ ${lsQtStats.totalCount} dạng (${lsQtStats.doneCount}/${lsQtStats.totalCount})</button>`
+              : `<button type="button" class="ls-p3-cta-btn" data-sb-nav="listening-home">Sang luyện theo 3 Part →</button>`)
+          : `<button type="button" class="ls-p3-cta-btn" data-sb-nav="${rdTarget}">Sang học Reading →</button>`;
+
+    const leftNavBtn = trackList && activeTrackIdx > 0
+      ? `<button type="button" class="ls-p3-flat-btn" data-ls-p1-track-set="${escapeHtml(ex.id)}" data-ls-p1-track-idx="${activeTrackIdx - 1}">← Câu ${activeTrackIdx}</button>`
+      : prevEntry
+        ? `<button type="button" class="ls-p3-flat-btn" data-ls-p3-select-item="${escapeHtml(prevEntry.item.id)}">← ${escapeHtml(prevEntry.shortLabel)}</button>`
+        : `<button type="button" class="ls-p3-flat-btn" data-sb-nav="${backNav}">${shortBackLabel}</button>`;
+    const rightNavBtn = trackList && activeTrackIdx < trackList.length - 1
+      ? `<button type="button" class="ls-p3-cta-btn" data-ls-p1-track-set="${escapeHtml(ex.id)}" data-ls-p1-track-idx="${activeTrackIdx + 1}">Câu tiếp: ${activeTrackIdx + 2} →</button>`
+      : endNavBtn;
 
     return `
       <div class="ls-p3-studio">
@@ -3224,13 +3251,13 @@
           </div>
         </div>
 
-        <div class="ls-p3-audiobar" data-ls-player="${escapeHtml(ex.id)}" data-ls-audio-url="${escapeHtml(ex.audioUrl)}">
-          <button type="button" class="ls-p3-play-circle ${isPlaying ? "playing" : ""}" data-ls-play="${escapeHtml(ex.id)}" data-ls-url="${escapeHtml(ex.audioUrl)}" data-ls-compact-play="1" aria-label="${isPlaying ? "Tạm dừng" : "Phát audio"}">${isPlaying ? "⏸" : "▶"}</button>
-          <span class="ls-p3-time" data-ls-time="${escapeHtml(ex.id)}">${formatAudioTime(curSec)} / ${escapeHtml(durText)}</span>
-          <div class="ls-seek-track ls-p3-seek" data-ls-seek-track="${escapeHtml(ex.id)}" role="slider" tabindex="0" aria-label="Thanh tua audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}">
+        <div class="ls-p3-audiobar" data-ls-player="${escapeHtml(activeTrack.id)}" data-ls-audio-url="${escapeHtml(activeTrack.audioUrl)}">
+          <button type="button" class="ls-p3-play-circle ${isPlaying ? "playing" : ""}" data-ls-play="${escapeHtml(activeTrack.id)}" data-ls-url="${escapeHtml(activeTrack.audioUrl)}" data-ls-compact-play="1" aria-label="${isPlaying ? "Tạm dừng" : "Phát audio"}">${isPlaying ? "⏸" : "▶"}</button>
+          <span class="ls-p3-time" data-ls-time="${escapeHtml(activeTrack.id)}">${formatAudioTime(curSec)} / ${escapeHtml(durText)}</span>
+          <div class="ls-seek-track ls-p3-seek" data-ls-seek-track="${escapeHtml(activeTrack.id)}" role="slider" tabindex="0" aria-label="Thanh tua audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}">
             <div class="ls-seek-rail ls-p3-rail">
-              <div class="ls-seek-fill ls-p3-fill" data-ls-seek-fill="${escapeHtml(ex.id)}" style="width:${pct}%"></div>
-              <div class="ls-seek-thumb ls-p3-thumb" data-ls-seek-thumb="${escapeHtml(ex.id)}" style="left:${pct}%"></div>
+              <div class="ls-seek-fill ls-p3-fill" data-ls-seek-fill="${escapeHtml(activeTrack.id)}" style="width:${pct}%"></div>
+              <div class="ls-seek-thumb ls-p3-thumb" data-ls-seek-thumb="${escapeHtml(activeTrack.id)}" style="left:${pct}%"></div>
             </div>
           </div>
           <span class="ls-p3-nav-sep" aria-hidden="true"></span>
@@ -3239,21 +3266,21 @@
           </div>
         </div>
 
+        ${subBarHtml}
+
         <div class="ls-p3-studio-split">
           <section class="ls-p3-pane ls-p3-pane-q" aria-label="Câu hỏi ${escapeHtml(unit.shortName)}">
             <div class="ls-p3-pane-inner">
               ${questionsHtml}
               <div class="ls-p3-bottom-nav">
-                ${prevEntry
-                  ? `<button type="button" class="ls-p3-flat-btn" data-ls-p3-select-item="${escapeHtml(prevEntry.item.id)}">← ${escapeHtml(prevEntry.shortLabel)}</button>`
-                  : `<button type="button" class="ls-p3-flat-btn" data-sb-nav="listening-home">← Danh sách Part</button>`}
-                ${endNavBtn}
+                ${leftNavBtn}
+                ${rightNavBtn}
               </div>
             </div>
           </section>
           <section class="ls-p3-pane ls-p3-pane-tr" aria-label="Transcript có timestamps">
             <div class="ls-p3-pane-inner">
-              ${renderPart3TranscriptPaneHtml(ex, isChecked)}
+              ${renderPart3TranscriptPaneHtml(transcriptTarget, isChecked)}
             </div>
           </section>
         </div>
@@ -3263,7 +3290,9 @@
 
   function renderListeningUnitDetailHtml(unit, mode) {
     const isQtMode = mode === "qtype";
-    if (!isQtMode && (unit.id === "part-2" || unit.id === "part-3")) return renderPart3StudioHtml(unit);
+    if (isQtMode || unit.id === "part-1" || unit.id === "part-2" || unit.id === "part-3") {
+      return renderPart3StudioHtml(unit, mode);
+    }
     const list = isQtMode ? LISTENING_QTYPES : LISTENING_PARTS;
     const activeIdx = list.findIndex(x => x.id === unit.id);
     const prevUnit = activeIdx > 0 ? list[activeIdx - 1] : null;
@@ -5340,9 +5369,12 @@
     const isPractice = state.view === "practice";
     const isSkillsHub = state.view === "skills-hub";
     const isPart3Studio =
-      state.view === "listening-home" &&
-      (state.currentListeningPartId === "part-2" || state.currentListeningPartId === "part-3") &&
-      !state.lsStudioTheoryByPart[state.currentListeningPartId];
+      (state.view === "listening-home" &&
+        (state.currentListeningPartId === "part-1" || state.currentListeningPartId === "part-2" || state.currentListeningPartId === "part-3") &&
+        !state.lsStudioTheoryByPart[state.currentListeningPartId]) ||
+      (state.view === "listening-qtypes" &&
+        Boolean(state.currentListeningQtId && LS_QT_BY_ID[state.currentListeningQtId]) &&
+        !state.lsStudioTheoryByPart[state.currentListeningQtId]);
     const layoutClasses = [
       "app-layout",
       state.sidebarCollapsed ? "sidebar-collapsed" : "",
@@ -5666,7 +5698,8 @@
     if (activeListeningUnit) {
       const activePart = activeListeningUnit;
       const lsRec = ensureListeningPartState(activePart.id);
-      const allItems = [...(activePart.examples || []), ...(activePart.exercises || [])];
+      const allItems = [...(activePart.examples || []), ...(activePart.exercises || [])]
+        .flatMap(x => Array.isArray(x.tracks) ? [x, ...x.tracks] : [x]);
 
       const syncActiveScriptRow = (itemId, currentSec, forceIdx) => {
         const box = document.querySelector(`[data-ls-p3-script-box="${CSS.escape(itemId)}"]`);
@@ -5878,6 +5911,17 @@
         };
       });
 
+      document.querySelectorAll("[data-ls-p1-track-set]").forEach(btn => {
+        btn.onclick = () => {
+          const setId = btn.getAttribute("data-ls-p1-track-set");
+          const idx = parseInt(btn.getAttribute("data-ls-p1-track-idx") || "0", 10);
+          if (!setId || isNaN(idx) || state.lsPart1TrackBySet[setId] === idx) return;
+          stopAllListeningAudio();
+          state.lsPart1TrackBySet[setId] = idx;
+          renderApp(true);
+        };
+      });
+
       document.querySelectorAll("[data-ls-p3-select-item]").forEach(btn => {
         btn.onclick = () => {
           const itemId = btn.getAttribute("data-ls-p3-select-item");
@@ -5994,7 +6038,10 @@
         btn.onclick = () => {
           const itemId = btn.getAttribute("data-ls-retry-example");
           const ex = (activePart.examples || []).find(x => x.id === itemId);
-          if (ex) (ex.questions || []).forEach(q => { delete state.lsExampleSelections[q.id]; });
+          if (ex) {
+            (ex.questions || []).forEach(q => { delete state.lsExampleSelections[q.id]; });
+            (ex.tracks || []).forEach(t => { delete state.lsTranscriptOpen[t.id]; });
+          }
           delete state.lsExampleAnalysisOpen[itemId];
           delete state.lsTranscriptOpen[itemId];
           renderApp();
@@ -6054,7 +6101,10 @@
         btn.onclick = () => {
           const exId = btn.getAttribute("data-ls-retry-ex");
           const ex = (activePart.exercises || []).find(x => x.id === exId);
-          if (ex) (ex.questions || []).forEach(q => { delete lsRec.answers[q.id]; });
+          if (ex) {
+            (ex.questions || []).forEach(q => { delete lsRec.answers[q.id]; });
+            (ex.tracks || []).forEach(t => { delete state.lsTranscriptOpen[t.id]; });
+          }
           delete lsRec.checkedEx[exId];
           lsRec.submitted = false;
           state.lsTranscriptOpen[exId] = false;
@@ -6868,6 +6918,10 @@
       if (previewView === "listening-home") {
         state.view = "listening-home";
         if (previewPart && LS_PART_BY_ID[previewPart]) state.currentListeningPartId = previewPart;
+      } else if (previewView === "listening-qtypes") {
+        state.view = "listening-qtypes";
+        const previewQt = params.get("qt");
+        if (previewQt && LS_QT_BY_ID[previewQt]) state.currentListeningQtId = previewQt;
       }
       reloadStoreForAccount();
       renderApp();
