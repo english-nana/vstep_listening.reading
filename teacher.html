@@ -254,6 +254,8 @@
 
           subRows.forEach(row => {
             if (!row || hiddenAdminIds.has(row.user_id)) return;
+            // Per-item VD/BT sync rows are for Class Manager granular tracking only
+            if (String(row.part_id || "").startsWith("ls-item-")) return;
             const prof = profileById[row.user_id] || {
               id: row.user_id,
               full_name: "Học viên",

@@ -6025,11 +6025,47 @@
         };
       });
 
+      function syncListeningItemToCloud(unit, ex, kind) {
+        if (!unit || !ex) return;
+        const qList = ex.questions || [];
+        const answersMap = kind === "example" ? state.lsExampleSelections : ensureListeningPartState(unit.id).answers;
+        const itemAnswers = {};
+        let score = 0;
+        qList.forEach(q => {
+          const picked = String((answersMap && answersMap[q.id]) || "").toUpperCase();
+          if (picked) itemAnswers[q.id] = picked;
+          if (picked === String(q.answer || "").toUpperCase()) score++;
+        });
+        const total = qList.length;
+        const score10 = computeVstepScore10(score, total || 1);
+        const band = getVstepBand(score10);
+        const isLsQt = Boolean(LS_QT_BY_ID[unit.id]);
+        const list = kind === "example" ? (unit.examples || []) : (unit.exercises || []);
+        const idx = list.findIndex(x => x.id === ex.id);
+        const shortTag = `${kind === "example" ? "VD" : "BT"} ${idx >= 0 ? idx + 1 : ""}`.trim();
+        syncSubmissionToCloud({
+          testId: isLsQt ? `ls-qtype-${unit.id}` : `ls-part-${unit.id}`,
+          testTitle: isLsQt
+            ? `Listening Dạng ${unit.num}: ${unit.shortName}`
+            : `Listening ${unit.shortName}`,
+          partId: `ls-item-${ex.id}`,
+          partTitle: `${shortTag}: ${ex.title || ex.id}`,
+          score,
+          total,
+          score10,
+          vstepBand: band.code,
+          answers: itemAnswers,
+          partScores: { item: { id: ex.id, kind, score, total } }
+        });
+      }
+
       document.querySelectorAll("[data-ls-check-example]").forEach(btn => {
         btn.onclick = () => {
           const itemId = btn.getAttribute("data-ls-check-example");
           state.lsExampleAnalysisOpen[itemId] = true;
           state.lsTranscriptOpen[itemId] = true;
+          const ex = (activePart.examples || []).find(x => x.id === itemId);
+          if (ex) syncListeningItemToCloud(activePart, ex, "example");
           renderApp();
         };
       });
@@ -6069,6 +6105,8 @@
           const exId = btn.getAttribute("data-ls-check-ex");
           lsRec.checkedEx[exId] = true;
           state.lsTranscriptOpen[exId] = true;
+          const ex = (activePart.exercises || []).find(x => x.id === exId);
+          if (ex) syncListeningItemToCloud(activePart, ex, "exercise");
           const unitProg = getListeningPartProgress(activePart);
           if (unitProg.isDone) {
             lsRec.submitted = true;
@@ -6852,6 +6890,24 @@
               submittedAt: row.submitted_at || row.updated_at || "",
               partScores: row.part_scores_json || {}
             };
+          }
+        } else if (String(row.part_id || "").startsWith("ls-item-") && (String(row.test_id || "").startsWith("ls-qtype-") || String(row.test_id || "").startsWith("ls-part-"))) {
+          const lsId = String(row.test_id).replace(/^ls-(?:qtype|part)-/, "");
+          const lsUnit = LS_QT_BY_ID[lsId] || LS_PART_BY_ID[lsId];
+          const exId = String(row.part_id).slice("ls-item-".length);
+          if (lsUnit && exId) {
+            if ((lsUnit.examples || []).some(e => e.id === exId)) {
+              if (!state.lsExampleAnalysisOpen[exId]) {
+                state.lsExampleAnalysisOpen[exId] = true;
+                Object.assign(state.lsExampleSelections, row.answers_json || {});
+              }
+            } else if ((lsUnit.exercises || []).some(e => e.id === exId)) {
+              const rec = ensureListeningPartState(lsId);
+              if (!rec.checkedEx[exId]) {
+                rec.checkedEx[exId] = true;
+                Object.assign(rec.answers, row.answers_json || {});
+              }
+            }
           }
         } else if (row.part_id === "ls-practice" && (String(row.test_id || "").startsWith("ls-qtype-") || String(row.test_id || "").startsWith("ls-part-"))) {
           const lsId = String(row.test_id).replace(/^ls-(?:qtype|part)-/, "");
